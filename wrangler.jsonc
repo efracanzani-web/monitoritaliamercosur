@@ -1,0 +1,34 @@
+{
+  // Monitor Italia–Mercosur: sito statico servito da Cloudflare Workers (static assets)
+  // + un piccolo Worker (src/worker.js) per l'abbonamento gratuito al report mensile in PDF.
+  "name": "monitoritaliamercosur",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Solo queste rotte passano dal Worker; tutto il resto resta statico.
+    "run_worker_first": ["/api/*", "/mensile/*"]
+  },
+  // Iscritti al report mensile. Finché non c'è il namespace, il sito funziona
+  // e il modulo risponde che l'iscrizione non è ancora attiva.
+  // Per attivarlo: Cloudflare → Storage & Databases → KV → Create (nome: MONITOR_SUBSCRIBERS),
+  // poi togliere i commenti qui sotto e incollare l'id.
+  // "kv_namespaces": [
+  //   { "binding": "SUBSCRIBERS", "id": "INCOLLARE-QUI-L-ID" }
+  // ],
+  "vars": {
+    "SITE": "https://monitoritaliamercosur.org",
+    "MAIL_FROM": "Monitor Italia–Mercosur <report@monitoritaliamercosur.org>",
+    // Email inviate al massimo per giorno (piano gratuito di Resend: 100/giorno).
+    "MAX_PER_RUN": "95",
+    // Chi riceve l'avviso quando gli iscritti si avvicinano al limite del piano gratuito.
+    "NOTIFY_EMAIL": "e.fracanzani@gmail.com"
+  },
+  // Ogni giorno alle 12:23 UTC (9:23 a Buenos Aires) controlla se c'è un PDF mensile da inviare.
+  "triggers": { "crons": ["23 12 * * *"] }
+  // Secret da impostare (non vanno nel repository):
+  //   RESEND_API_KEY  (con il dominio monitoritaliamercosur.org verificato in Resend)
+  //   ADMIN_PASSWORD  (per scaricare /api/admin/suscriptores.csv)
+}

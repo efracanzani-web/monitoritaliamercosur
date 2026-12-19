@@ -1,0 +1,324 @@
+{
+ "updated": "2026-12-19",
+ "quick": [
+  6,
+  0,
+  3,
+  9,
+  1
+ ],
+ "items": [
+  {
+   "t": "stat",
+   "c": "IT",
+   "n": "ISTAT · Coeweb",
+   "u": "https://www.coeweb.istat.it",
+   "o": 1,
+   "d": {
+    "it": "Export e import italiano per paese e prodotto",
+    "es": "Exportación e importación italiana por país y producto",
+    "pt": "Exportação e importação italiana por país e produto"
+   }
+  },
+  {
+   "t": "stat",
+   "c": "UE",
+   "n": "Eurostat · Comext",
+   "u": "https://ec.europa.eu/eurostat/comext/newxtweb/",
+   "o": 1,
+   "d": {
+    "it": "Commercio estero dei paesi UE",
+    "es": "Comercio exterior de los países de la UE",
+    "pt": "Comércio exterior dos países da UE"
+   }
+  },
+  {
+   "t": "stat",
+   "c": "AR",
+   "n": "INDEC",
+   "u": "https://www.indec.gob.ar",
+   "o": 1,
+   "d": {
+    "it": "Interscambio commerciale argentino",
+    "es": "Intercambio comercial argentino",
+    "pt": "Intercâmbio comercial argentino"
+   }
+  },
+  {
+   "t": "stat",
+   "c": "BR",
+   "n": "Comex Stat",
+   "u": "https://comexstat.mdic.gov.br",
+   "o": 1,
+   "d": {
+    "it": "Commercio estero del Brasile",
+    "es": "Comercio exterior de Brasil",
+    "pt": "Comércio exterior do Brasil"
+   }
+  },
+  {
+   "t": "stat",
+   "c": "UY",
+   "n": "Uruguay XXI",
+   "u": "https://www.uruguayxxi.gub.uy",
+   "o": 1,
+   "d": {
+    "it": "Export uruguaiano e opportunità",
+    "es": "Exportación uruguaya y oportunidades",
+    "pt": "Exportação uruguaia e oportunidades"
+   }
+  },
+  {
+   "t": "stat",
+   "c": "",
+   "n": "ITC Trade Map",
+   "u": "https://www.trademap.org",
+   "o": 0,
+   "d": {
+    "it": "Flussi commerciali mondiali per prodotto",
+    "es": "Flujos comerciales mundiales por producto",
+    "pt": "Fluxos comerciais mundiais por produto"
+   }
+  },
+  {
+   "t": "dazi",
+   "c": "UE",
+   "n": "Access2Markets",
+   "u": "https://trade.ec.europa.eu/access-to-markets/it/content/accordo-di-partenariato-ue-mercosur-e-accordo-commerciale-interinale",
+   "o": 1,
+   "d": {
+    "it": "Dazi, regole di origine e procedure dell'accordo",
+    "es": "Aranceles, reglas de origen y trámites del acuerdo",
+    "pt": "Tarifas, regras de origem e procedimentos do acordo"
+   }
+  },
+  {
+   "t": "dazi",
+   "c": "IT",
+   "n": "Agenzia delle Dogane",
+   "u": "https://www.adm.gov.it",
+   "o": 1,
+   "d": {
+    "it": "Dogane italiane e origine preferenziale",
+    "es": "Aduanas italianas y origen preferencial",
+    "pt": "Aduanas italianas e origem preferencial"
+   }
+  },
+  {
+   "t": "dazi",
+   "c": "BR",
+   "n": "Siscomex",
+   "u": "https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-uniao-europeia",
+   "o": 1,
+   "d": {
+    "it": "Scheda dell'accordo per gli operatori brasiliani",
+    "es": "Ficha del acuerdo para operadores brasileños",
+    "pt": "Página do acordo para operadores brasileiros"
+   }
+  },
+  {
+   "t": "norme",
+   "c": "UE",
+   "n": "RASFF Window",
+   "u": "https://webgate.ec.europa.eu/rasff-window/",
+   "o": 1,
+   "d": {
+    "it": "Allerte alimentari nell'UE",
+    "es": "Alertas alimentarias en la UE",
+    "pt": "Alertas alimentares na UE"
+   }
+  },
+  {
+   "t": "norme",
+   "c": "UE",
+   "n": "EUR-Lex",
+   "u": "https://eur-lex.europa.eu",
+   "o": 1,
+   "d": {
+    "it": "Testi giuridici dell'UE",
+    "es": "Textos jurídicos de la UE",
+    "pt": "Textos jurídicos da UE"
+   }
+  },
+  {
+   "t": "norme",
+   "c": "AR",
+   "n": "SENASA",
+   "u": "https://www.argentina.gob.ar/senasa",
+   "o": 1,
+   "d": {
+    "it": "Sanità agroalimentare argentina",
+    "es": "Sanidad agroalimentaria argentina",
+    "pt": "Sanidade agroalimentar argentina"
+   }
+  },
+  {
+   "t": "ist",
+   "c": "IT",
+   "n": "Farnesina · Diplomazia economica",
+   "u": "https://www.esteri.it/it/sala_stampa/archivionotizie/diplomazia-economica/2026/10/accordo-ue-mercosur-cosa-cambia-per-le-imprese-italiane/",
+   "o": 1,
+   "d": {
+    "it": "Cosa cambia per le imprese italiane",
+    "es": "Qué cambia para las empresas italianas",
+    "pt": "O que muda para as empresas italianas"
+   }
+  },
+  {
+   "t": "ist",
+   "c": "UE",
+   "n": "Consiglio dell'UE",
+   "u": "https://www.consilium.europa.eu/it/policies/eu-mercosur-agreements-explained/",
+   "o": 1,
+   "d": {
+    "it": "Gli accordi UE–Mercosur spiegati",
+    "es": "Los acuerdos UE–Mercosur explicados",
+    "pt": "Os acordos UE–Mercosul explicados"
+   }
+  },
+  {
+   "t": "ist",
+   "c": "UE",
+   "n": "Parlamento europeo · OEIL",
+   "u": "https://oeil.europarl.europa.eu",
+   "o": 1,
+   "d": {
+    "it": "Iter delle procedure al Parlamento",
+    "es": "Trámite de los procedimientos en el Parlamento",
+    "pt": "Tramitação dos procedimentos no Parlamento"
+   }
+  },
+  {
+   "t": "ist",
+   "c": "UE",
+   "n": "CESE · Gruppo consultivo interno",
+   "u": "https://www.eesc.europa.eu/en/sections-other-bodies/other/eu-mercosur-domestic-advisory-group-dag",
+   "o": 1,
+   "d": {
+    "it": "La società civile europea sull'accordo",
+    "es": "La sociedad civil europea sobre el acuerdo",
+    "pt": "A sociedade civil europeia sobre o acordo"
+   }
+  },
+  {
+   "t": "ist",
+   "c": "UY",
+   "n": "Cancillería de Uruguay",
+   "u": "https://www.gub.uy/ministerio-relaciones-exteriores/politicas-y-gestion/acuerdo-asociacion-mercosur-union-europea",
+   "o": 1,
+   "d": {
+    "it": "Testi e sintesi dell'accordo",
+    "es": "Textos y síntesis del acuerdo",
+    "pt": "Textos e síntese do acordo"
+   }
+  },
+  {
+   "t": "ist",
+   "c": "IT",
+   "n": "Assocamerestero",
+   "u": "https://www.assocamerestero.it",
+   "o": 0,
+   "d": {
+    "it": "Rete delle Camere di commercio italiane all'estero",
+    "es": "Red de Cámaras de Comercio Italianas en el exterior",
+    "pt": "Rede de Câmaras de Comércio Italianas no exterior"
+   }
+  },
+  {
+   "t": "studi",
+   "c": "",
+   "n": "BID · Accordo Mercosur–UE",
+   "u": "https://publications.iadb.org/en/node/38411",
+   "o": 0,
+   "d": {
+    "it": "Disposizioni e portata dell'accordo",
+    "es": "Disposiciones y alcance del acuerdo",
+    "pt": "Disposições e alcance do acordo"
+   }
+  },
+  {
+   "t": "studi",
+   "c": "IT",
+   "n": "Confindustria · Guida operativa",
+   "u": "https://ambbuenosaires.esteri.it/wp-content/uploads/2026/07/Guida-Mercosur-Confindustria.pdf",
+   "o": 0,
+   "d": {
+    "it": "Guida all'accordo per le imprese italiane",
+    "es": "Guía del acuerdo para empresas italianas",
+    "pt": "Guia do acordo para empresas italianas"
+   }
+  },
+  {
+   "t": "studi",
+   "c": "IT",
+   "n": "Assolombarda · Desk Mercosur",
+   "u": "https://www.assolombarda.it/servizi/desk-mercosur/informazioni",
+   "o": 0,
+   "d": {
+    "it": "Aggiornamenti per le imprese",
+    "es": "Actualizaciones para empresas",
+    "pt": "Atualizações para empresas"
+   }
+  },
+  {
+   "t": "studi",
+   "c": "IT",
+   "n": "ICE · Approfondimento UE–Mercosur",
+   "u": "https://www.ice.it/it/sites/default/files/inline-files/MITR%20-%20Approfondimento%20UE-Mercosur.pdf",
+   "o": 1,
+   "d": {
+    "it": "Analisi dell'Agenzia ICE",
+    "es": "Análisis de la Agencia ICE",
+    "pt": "Análise da Agência ICE"
+   }
+  },
+  {
+   "t": "prom",
+   "c": "IT",
+   "n": "ICE · Agenzia",
+   "u": "https://www.ice.it",
+   "o": 1,
+   "d": {
+    "it": "Promozione e fiere per le imprese italiane",
+    "es": "Promoción y ferias para empresas italianas",
+    "pt": "Promoção e feiras para empresas italianas"
+   }
+  },
+  {
+   "t": "prom",
+   "c": "IT",
+   "n": "SACE",
+   "u": "https://www.sace.it",
+   "o": 1,
+   "d": {
+    "it": "Assicurazione e mappa dei rischi",
+    "es": "Seguros y mapa de riesgos",
+    "pt": "Seguros e mapa de riscos"
+   }
+  },
+  {
+   "t": "prom",
+   "c": "IT",
+   "n": "SIMEST",
+   "u": "https://www.simest.it",
+   "o": 1,
+   "d": {
+    "it": "Finanziamenti per l'internazionalizzazione",
+    "es": "Financiamiento para la internacionalización",
+    "pt": "Financiamento para a internacionalização"
+   }
+  },
+  {
+   "t": "prom",
+   "c": "AR",
+   "n": "Cámara de Comercio Italiana en Argentina",
+   "u": "https://www.cciargentina.org.ar",
+   "o": 0,
+   "d": {
+    "it": "Rete d'affari italo-argentina",
+    "es": "Red de negocios ítalo-argentina",
+    "pt": "Rede de negócios ítalo-argentina"
+   }
+  }
+ ]
+}

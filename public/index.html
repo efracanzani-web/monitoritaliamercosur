@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monitor Italia–Mercosur</title>
+<meta name="description" content="Monitor Italia–Mercosur: notizie, ratifica, cronologia e risorse sul ruolo dell'Italia nell'accordo UE–Mercosur, in italiano, spagnolo e portoghese.">
+<meta property="og:title" content="Monitor Italia–Mercosur">
+<meta property="og:description" content="L'Italia nell'accordo UE–Mercosur: imprese, istituzioni e notizie">
+<meta property="og:url" content="https://monitoritaliamercosur.org/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%230C2A4D'/%3E%3Cpath d='M18 70 A32 32 0 0 1 31 44' fill='none' stroke='%23009246' stroke-width='9'/%3E%3Cpath d='M33.5 42 A32 32 0 0 1 66.5 42' fill='none' stroke='%23fff' stroke-width='9'/%3E%3Cpath d='M69 44 A32 32 0 0 1 82 70' fill='none' stroke='%23CE2B37' stroke-width='9'/%3E%3Cline x1='50' y1='70' x2='67' y2='49' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='70' r='6' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0C2A4D;--bg:light-dark(#ffffff,#10161f);--panel:light-dark(#f3f5f8,#18212d);--ink:light-dark(#16202c,#e8edf3);--mute:light-dark(#5b6573,#9aa6b4);--line:light-dark(#dde2e8,#2a3646);--acc:light-dark(#185FA5,#7fb6ec);--ok:light-dark(#0C447C,#8cc2f2);--wait:light-dark(#8a4b0b,#f0b36b);--waitbg:light-dark(#fbf0e1,#2c2214);--okbg:light-dark(#e6f1fb,#14263a);--g:#009246;--r:#CE2B37}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+a{color:var(--acc)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.scroll{overflow-x:auto}
+button,input,select{font:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.tag{font-size:13px;color:var(--acc);font-weight:500}
+.small{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--navy);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:22px 0 14px;flex-wrap:wrap}
+.brand{display:flex;gap:16px;align-items:center;text-decoration:none;color:#fff}
+.brand svg{width:78px;flex:none}
+.brand .k{font-size:12px;letter-spacing:.28em;color:#b9c8da}
+.brand .n{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(26px,4vw,38px);line-height:1.05}
+.claim{color:#B5D4F4;font-size:14px;margin:8px 0 0}
+.langs{display:flex;gap:4px}
+.langs button{background:none;border:1px solid #3d5a7c;color:#cfdbea;border-radius:6px;padding:8px 12px;cursor:pointer;min-height:40px}
+.langs button[aria-pressed=true]{background:#fff;color:var(--navy);border-color:#fff;font-weight:600}
+nav{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto;border-top:1px solid #23446b;padding:4px 0}
+nav a{flex:none;color:#dbe5f1;text-decoration:none;padding:10px 12px;border-radius:6px;white-space:nowrap;font-size:15px}
+nav a[aria-current=page]{background:#173b66;color:#fff}
+</style>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <a class="brand" href="#home">
+    <svg viewBox="0 0 108 84" aria-hidden="true"><path d="M14 72 A40 40 0 0 1 30.4 39.6" fill="none" stroke="#009246" stroke-width="10"/><path d="M33.5 37.3 A40 40 0 0 1 74.5 37.3" fill="none" stroke="#ffffff" stroke-width="10"/><path d="M77.6 39.6 A40 40 0 0 1 94 72" fill="none" stroke="#CE2B37" stroke-width="10"/><line x1="54" y1="72" x2="76" y2="46" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/><circle cx="54" cy="72" r="6.5" fill="#ffffff"/></svg>
+    <span><span class="k">MONITOR</span><br><span class="n">Italia–Mercosur</span></span>
+   </a>
+   <div class="langs" role="group" aria-label="Lingua">
+    <button data-l="it">IT</button><button data-l="es">ES</button><button data-l="pt">PT</button>
+   </div>
+  </div>
+  <p class="claim" id="claim"></p>
+  <nav id="nav" aria-label="Sezioni"></nav>
+ </div>
+</header>
+
+<style>
+.status{background:var(--panel);border-bottom:1px solid var(--line)}
+.status .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--line);padding:0}
+.st{background:var(--panel);padding:10px 16px;text-decoration:none;color:inherit;display:block}
+.st b{display:block;font-size:15px;font-weight:600;margin-top:2px}
+.st .ok{color:var(--ok)}.st .wait{color:var(--wait)}
+</style>
+<div class="status"><div class="wrap" id="status"></div></div>
+
+<style>
+main.wrap{padding-top:32px;padding-bottom:48px}
+.view{display:none}.view.on{display:block}
+.week{border-left:4px solid var(--navy);padding:4px 0 4px 18px;margin:0 0 28px}
+:root[data-theme=dark] .week,.week{border-left-color:light-dark(#0C2A4D,#7fb6ec)}
+.week h2{font-size:15px;font-family:Inter,sans-serif;font-weight:600;color:var(--mute);margin-bottom:6px}
+.week p{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(19px,2.4vw,23px);line-height:1.4;margin:0;max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin:0 0 32px}
+.fig{background:var(--panel);border-radius:10px;padding:16px 18px}
+.fig .v{font-family:"Source Serif 4",Georgia,serif;font-size:38px;line-height:1;color:light-dark(#0C2A4D,#cfe3f7)}
+.fig .l{font-size:14px;margin-top:8px}
+.fig .s{font-size:13px;color:var(--mute);margin-top:6px}
+.grid2{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:32px}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.lead h3{font-size:clamp(24px,3vw,32px);margin:6px 0 10px}
+.lead p{margin:0 0 8px;max-width:62ch}
+.item{padding:14px 0;border-top:1px solid var(--line)}
+.item h3{font-size:19px;margin:4px 0 6px}
+.item p{margin:0 0 6px;font-size:15px;color:light-dark(#2f3a47,#c4ccd6)}
+.ex{display:inline-block;font-size:12px;background:var(--waitbg);color:var(--wait);border-radius:4px;padding:1px 6px;margin-left:6px;font-weight:500}
+.sec-h{display:flex;justify-content:space-between;align-items:baseline;margin:34px 0 6px;gap:12px}
+.sec-h h2{font-size:24px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:24px}
+.cols h3.c{font-family:Inter,sans-serif;font-size:14px;font-weight:600;color:var(--acc);border-bottom:2px solid currentColor;padding-bottom:6px;margin-bottom:2px}
+.mini{padding:10px 0;border-bottom:1px solid var(--line)}
+.mini a{color:var(--ink);text-decoration:none;font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.3}
+.mini a:hover{text-decoration:underline}
+.agenda li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.agenda ul{list-style:none;margin:0;padding:0}
+.agenda .d{font-family:"Source Serif 4",Georgia,serif;font-size:20px;color:light-dark(#0C2A4D,#cfe3f7);line-height:1.1}
+.quick{display:flex;flex-wrap:wrap;gap:8px}
+.quick a{border:1px solid var(--line);border-radius:999px;padding:9px 14px;text-decoration:none;color:var(--ink);font-size:14px}
+.quick a:hover{border-color:var(--acc)}
+.cta{background:var(--navy);color:#fff;border-radius:12px;padding:22px 24px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-top:36px}
+.cta h2{font-size:24px}.cta p{margin:6px 0 0;color:#c9d7e8;max-width:56ch}
+.btn{background:#fff;color:var(--navy);border:0;border-radius:8px;padding:12px 18px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block;min-height:44px}
+.btn.alt{background:var(--navy);color:#fff}
+</style>
+<main class="wrap">
+
+<section class="view" id="v-home">
+ <div class="week"><h2 id="weekH"></h2><p id="weekP"></p></div>
+ <div class="figs" id="figs"></div>
+ <div id="lastWeek"></div>
+ <div class="grid2">
+  <div id="featured"></div>
+  <aside class="agenda"><div class="sec-h" style="margin-top:0"><h2 id="agH"></h2></div><ul id="agenda"></ul></aside>
+ </div>
+ <div class="sec-h"><h2 id="latestH"></h2><a href="#notizie" id="allLink"></a></div>
+ <div class="cols" id="bySec"></div>
+ <div class="sec-h"><h2 id="quickH"></h2><a href="#risorse" id="allRes"></a></div>
+ <div class="quick" id="quick"></div>
+ <div class="cta"><div><h2 id="ctaH"></h2><p id="ctaP"></p></div><a class="btn" href="#report" id="ctaB"></a></div>
+</section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.pagehead h1{font-size:clamp(30px,4vw,44px);margin-bottom:8px}
+.pagehead p{color:var(--mute);margin:0;max-width:66ch}
+</style>
+<section class="view" id="v-notizie">
+ <div class="pagehead"><h1 id="nH"></h1><p id="nP"></p></div>
+ <div class="filters"><label for="wk" class="small" id="wkL"></label> <select id="wk" class="chip" style="min-width:220px"></select></div>
+ <div class="filters" id="fSec"></div>
+ <div class="filters" id="fCty"></div>
+ <div id="newsList"></div>
+</section>
+
+<style>
+table{border-collapse:collapse;width:100%;margin-top:18px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+.pill{display:inline-block;border-radius:4px;padding:2px 8px;font-size:13px;font-weight:500}
+.pill.ok{background:var(--okbg);color:var(--ok)}.pill.wait{background:var(--waitbg);color:var(--wait)}
+.grp td{background:var(--panel);font-weight:600;font-size:14px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.stack tr.grp td{padding-inline-start:0}.stack tr.grp td::before{content:none}}
+</style>
+<section class="view" id="v-ratifica">
+ <div class="pagehead"><h1 id="rH"></h1><p id="rP"></p></div>
+ <table class="stack"><thead><tr><th id="thI"></th><th id="thS"></th><th id="thD"></th></tr></thead><tbody id="ratBody"></tbody></table>
+</section>
+
+<style>
+.tl{list-style:none;margin:24px 0 0;padding:0;border-left:3px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 22px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid light-dark(#0C2A4D,#7fb6ec)}
+.tl li.it::before{border-color:var(--g)}
+.tl .d{font-size:14px;color:var(--mute);font-weight:500}
+.tl h3{font-size:20px;margin:2px 0 4px}
+.tl p{margin:0;max-width:64ch}
+</style>
+<section class="view" id="v-cronologia">
+ <div class="pagehead"><h1 id="cH"></h1><p id="cP"></p></div>
+ <ol class="tl" id="tl"></ol>
+</section>
+
+<style>
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:8px}
+.rc{border:1px solid var(--line);border-radius:10px;padding:14px 16px;text-decoration:none;color:var(--ink);display:block}
+.rc:hover{border-color:var(--acc)}
+.rc b{font-size:16px;display:block;margin:2px 0 4px}
+.rc .m{font-size:12px;color:var(--mute)}
+.off{font-size:11px;background:var(--okbg);color:var(--ok);padding:1px 6px;border-radius:4px;margin-left:6px}
+</style>
+<section class="view" id="v-risorse">
+ <div class="pagehead"><h1 id="reH"></h1><p id="reP"></p></div>
+ <div class="filters" id="fType"></div>
+ <div class="filters" id="fRc"></div>
+ <div class="res" id="resList"></div>
+</section>
+
+<style>
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px 18px;max-width:760px;margin-top:22px}
+.form label{display:block;font-size:14px;font-weight:500;margin-bottom:4px}
+.form input,.form select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:16px;min-height:44px}
+.form .full{grid-column:1/-1}
+.err{color:#b3261e;font-size:13px;min-height:1em}
+.done{background:var(--okbg);color:var(--ok);border-radius:8px;padding:14px 16px;margin-top:16px;max-width:760px;display:none}
+.lw{background:var(--panel);border-radius:10px;padding:16px 18px;margin:0 0 24px}.lw h2{font-size:20px;margin-bottom:6px}
+.empty{color:var(--mute);font-size:15px;padding:10px 0}
+</style>
+<section class="view" id="v-report">
+ <div class="pagehead"><h1 id="fH"></h1><p id="fP"></p></div>
+ <form class="form" id="form" novalidate>
+  <div><label for="f-nome" id="lNome"></label><input id="f-nome" autocomplete="given-name" required></div>
+  <div><label for="f-cognome" id="lCognome"></label><input id="f-cognome" autocomplete="family-name" required></div>
+  <div><label for="f-email" id="lEmail"></label><input id="f-email" type="email" autocomplete="email" required></div>
+  <div><label for="f-cell" id="lCell"></label><input id="f-cell" type="tel" autocomplete="tel" required></div>
+  <div><label for="f-paese" id="lPaese"></label><select id="f-paese" autocomplete="country" required></select></div>
+  <div><label for="f-citta" id="lCitta"></label><input id="f-citta" autocomplete="address-level2" required></div>
+  <div><label for="f-org" id="lOrg"></label><input id="f-org" autocomplete="organization"></div>
+  <div><label for="f-sett" id="lSett"></label><select id="f-sett" required></select></div>
+  <div><label for="f-lpdf" id="lLpdf"></label><select id="f-lpdf" required><option value="it">Italiano</option><option value="es">Español</option><option value="pt">Português</option></select></div>
+  <div style="position:absolute;left:-9999px" aria-hidden="true"><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+  <div class="full"><p class="small" id="consent"></p><p class="err" id="ferr" role="alert"></p><button class="btn alt" type="submit" id="fBtn"></button></div>
+ </form>
+ <div class="done" id="done"></div>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);background:var(--panel);padding:28px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+footer b{color:var(--ink);display:block;margin-bottom:6px}
+footer p{margin:0}
+</style>
+<footer><div class="wrap">
+ <div><b>Monitor Italia–Mercosur</b><p id="ftA"></p></div>
+ <div><b id="ftEh"></b><p id="ftE"></p></div>
+ <div><b id="ftPh"></b><p><a href="mailto:info@monitoritaliamercosur.org">info@monitoritaliamercosur.org</a> · <a href="/privacy.html" id="ftPriv"></a></p></div>
+</div></footer>
+
+<script>
+{
+const T={
+it:{claim:"L'Italia nell'accordo UE–Mercosur: imprese, istituzioni e notizie",nav:["Home","Notizie","Ratifica","Cronologia","Risorse","Report mensile"],
+ weekH:"Questa settimana in 3 righe",lastWeekH:"La settimana scorsa in 5 notizie",
+ agH:"Agenda",agEmpty:"Nessun evento in calendario per ora.",latestH:"Ultime per sezione",all:"Vedi tutte →",quickH:"Risorse più usate",allRes:"Tutte le risorse →",
+ ctaH:"Il report mensile in PDF",ctaP:"Ogni mese, gratis per email: stato dell'accordo, cifre Italia–Mercosur e le notizie più importanti, in italiano, spagnolo o portoghese.",ctaB:"Iscriviti",
+ nH:"Notizie",nP:"Aggiornate ogni giorno e raccolte per settimana, da lunedì a domenica. Filtra per sezione e paese.",wkL:"Settimana",weekOf:(a,b)=>`dal ${a} al ${b}`,allF:"Tutte",src:"Fonte",empty:"Nessuna notizia con questi filtri.",emptyWeek:"Le notizie della settimana arrivano nel corso della giornata.",
+ rH:"Ratifica",rP:"Dove si trova l'accordo in ogni istituzione e paese. L'accordo interinale (iTA) richiede solo l'UE; l'accordo di partenariato (EMPA) anche i 27 parlamenti nazionali.",thI:"Istituzione / paese",thS:"Stato",thD:"Data e note",
+ cH:"Cronologia",cP:"Le tappe principali, con in verde quelle in cui l'Italia è stata protagonista.",
+ reH:"Risorse",reP:"Statistiche, dazi, norme, novità istituzionali e studi. Filtra per tipo e paese. Le fonti ufficiali sono segnalate.",off:"ufficiale",
+ fH:"Report mensile in PDF",fP:"Gratis per chi si registra. Lo ricevi via email all'inizio di ogni mese, nella lingua che scegli. Dopo l'invio ti arriva un'email per confermare.",
+ lNome:"Nome",lCognome:"Cognome",lEmail:"Email",lCell:"Cellulare",lPaese:"Paese",lCitta:"Città",lOrg:"Impresa o organizzazione (facoltativo)",lSett:"Settore",lLpdf:"Lingua del PDF",fBtn:"Ricevi il report",
+ consent:"Useremo questi dati solo per inviarti il report e, se serve, contattarti sulla tua iscrizione. Non li cediamo a nessuno e puoi cancellarti quando vuoi.",privacy:"Privacy",other:"Altro paese",
+ ferr:"Compila tutti i campi obbligatori con un'email valida.",sending:"Invio in corso…",
+ m:{sent:"Fatto! Controlla la tua casella e conferma con il link che ti abbiamo inviato.",already:"Questo indirizzo è già iscritto.",pending:"Ti abbiamo già inviato l'email di conferma: controlla anche lo spam.",invalid_email:"Indirizzo email non valido.",invalid_phone:"Numero di cellulare non valido.",missing_fields:"Compila tutti i campi obbligatori.",not_configured:"L'iscrizione sarà attiva a breve. Riprova tra qualche giorno.",error:"Non è stato possibile completare l'iscrizione. Riprova più tardi."},
+ ftA:"Portale indipendente sul ruolo dell'Italia nell'attuazione dell'accordo UE–Mercosur.",ftEh:"Criterio editoriale",ftE:"Sintesi proprie con link alla fonte originale. Nessuna presa di posizione: diamo spazio a tutte le voci.",ftPh:"Contatti"},
+es:{claim:"Italia en el acuerdo UE–Mercosur: empresas, instituciones y noticias",nav:["Inicio","Noticias","Ratificación","Cronología","Recursos","Informe mensual"],
+ weekH:"Esta semana en 3 líneas",lastWeekH:"La semana pasada en 5 noticias",
+ agH:"Agenda",agEmpty:"Por ahora no hay eventos en agenda.",latestH:"Lo último por sección",all:"Ver todas →",quickH:"Recursos más usados",allRes:"Todos los recursos →",
+ ctaH:"El informe mensual en PDF",ctaP:"Cada mes, gratis por correo: estado del acuerdo, cifras Italia–Mercosur y las noticias más importantes, en italiano, español o portugués.",ctaB:"Suscribirme",
+ nH:"Noticias",nP:"Se actualizan cada día y se agrupan por semana, de lunes a domingo. Filtrá por sección y país.",wkL:"Semana",weekOf:(a,b)=>`del ${a} al ${b}`,allF:"Todas",src:"Fuente",empty:"No hay noticias con estos filtros.",emptyWeek:"Las noticias de la semana llegan durante el día.",
+ rH:"Ratificación",rP:"En qué punto está el acuerdo en cada institución y país. El acuerdo interino (iTA) solo requiere a la UE; el acuerdo de asociación (EMPA), también a los 27 parlamentos nacionales.",thI:"Institución / país",thS:"Estado",thD:"Fecha y notas",
+ cH:"Cronología",cP:"Las etapas principales; en verde, aquellas en las que Italia fue protagonista.",
+ reH:"Recursos",reP:"Estadísticas, aranceles, normas, novedades institucionales y estudios. Filtrá por tipo y país. Las fuentes oficiales están señaladas.",off:"oficial",
+ fH:"Informe mensual en PDF",fP:"Gratis para quien se registra. Lo recibís por correo a principio de cada mes, en el idioma que elijas. Después del envío te llega un correo para confirmar.",
+ lNome:"Nombre",lCognome:"Apellido",lEmail:"Correo",lCell:"Celular",lPaese:"País",lCitta:"Ciudad",lOrg:"Empresa u organización (opcional)",lSett:"Sector",lLpdf:"Idioma del PDF",fBtn:"Recibir el informe",
+ consent:"Usaremos estos datos solo para enviarte el informe y, si hace falta, contactarte por tu suscripción. No los compartimos con nadie y podés darte de baja cuando quieras.",privacy:"Privacidad",other:"Otro país",
+ ferr:"Completá todos los campos obligatorios con un correo válido.",sending:"Enviando…",
+ m:{sent:"¡Listo! Revisá tu correo y confirmá con el enlace que te enviamos.",already:"Esta dirección ya está suscripta.",pending:"Ya te enviamos el correo de confirmación: revisá también el spam.",invalid_email:"Dirección de correo no válida.",invalid_phone:"Número de celular no válido.",missing_fields:"Completá todos los campos obligatorios.",not_configured:"La suscripción estará activa en breve. Probá de nuevo en unos días.",error:"No pudimos completar la suscripción. Probá más tarde."},
+ ftA:"Portal independiente sobre el rol de Italia en la implementación del acuerdo UE–Mercosur.",ftEh:"Criterio editorial",ftE:"Síntesis propias con enlace a la fuente original. Sin tomar partido: damos espacio a todas las voces.",ftPh:"Contacto"},
+pt:{claim:"A Itália no acordo UE–Mercosul: empresas, instituições e notícias",nav:["Início","Notícias","Ratificação","Cronologia","Recursos","Relatório mensal"],
+ weekH:"Esta semana em 3 linhas",lastWeekH:"A semana passada em 5 notícias",
+ agH:"Agenda",agEmpty:"Por enquanto não há eventos na agenda.",latestH:"Últimas por seção",all:"Ver todas →",quickH:"Recursos mais usados",allRes:"Todos os recursos →",
+ ctaH:"O relatório mensal em PDF",ctaP:"Todo mês, grátis por e-mail: estado do acordo, números Itália–Mercosul e as notícias mais importantes, em italiano, espanhol ou português.",ctaB:"Inscrever-me",
+ nH:"Notícias",nP:"Atualizadas todos os dias e agrupadas por semana, de segunda a domingo. Filtre por seção e país.",wkL:"Semana",weekOf:(a,b)=>`de ${a} a ${b}`,allF:"Todas",src:"Fonte",empty:"Nenhuma notícia com estes filtros.",emptyWeek:"As notícias da semana chegam ao longo do dia.",
+ rH:"Ratificação",rP:"Em que ponto está o acordo em cada instituição e país. O acordo interino (iTA) requer apenas a UE; o acordo de parceria (EMPA), também os 27 parlamentos nacionais.",thI:"Instituição / país",thS:"Situação",thD:"Data e notas",
+ cH:"Cronologia",cP:"As principais etapas; em verde, aquelas em que a Itália foi protagonista.",
+ reH:"Recursos",reP:"Estatísticas, tarifas, normas, novidades institucionais e estudos. Filtre por tipo e país. As fontes oficiais estão indicadas.",off:"oficial",
+ fH:"Relatório mensal em PDF",fP:"Grátis para quem se cadastra. Você o recebe por e-mail no início de cada mês, no idioma que escolher. Depois do envio chega um e-mail para confirmar.",
+ lNome:"Nome",lCognome:"Sobrenome",lEmail:"E-mail",lCell:"Celular",lPaese:"País",lCitta:"Cidade",lOrg:"Empresa ou organização (opcional)",lSett:"Setor",lLpdf:"Idioma do PDF",fBtn:"Receber o relatório",
+ consent:"Usaremos estes dados apenas para enviar o relatório e, se necessário, contatar você sobre a inscrição. Não os compartilhamos e você pode cancelar quando quiser.",privacy:"Privacidade",other:"Outro país",
+ ferr:"Preencha todos os campos obrigatórios com um e-mail válido.",sending:"Enviando…",
+ m:{sent:"Pronto! Verifique sua caixa de entrada e confirme pelo link que enviamos.",already:"Este endereço já está inscrito.",pending:"Já enviamos o e-mail de confirmação: verifique também o spam.",invalid_email:"Endereço de e-mail inválido.",invalid_phone:"Número de celular inválido.",missing_fields:"Preencha todos os campos obrigatórios.",not_configured:"A inscrição estará ativa em breve. Tente de novo em alguns dias.",error:"Não foi possível concluir a inscrição. Tente mais tarde."},
+ ftA:"Portal independente sobre o papel da Itália na implementação do acordo UE–Mercosul.",ftEh:"Critério editorial",ftE:"Sínteses próprias com link para a fonte original. Sem tomar partido: damos espaço a todas as vozes.",ftPh:"Contato"}};
+
+const VIEWS=["home","notizie","ratifica","cronologia","risorse","report"];
+const LANGS=["it","es","pt"];
+const SEC={pol:{it:"Politica e istituzioni",es:"Política e instituciones",pt:"Política e instituições"},eco:{it:"Economia e commercio",es:"Economía y comercio",pt:"Economia e comércio"},imp:{it:"Imprese",es:"Empresas",pt:"Empresas"},ana:{it:"Analisi",es:"Análisis",pt:"Análise"}};
+const FLOW={exp:{it:"export",es:"exportación",pt:"exportação"},inv:{it:"investimento",es:"inversión",pt:"investimento"},all:{it:"alleanza",es:"alianza",pt:"aliança"}};
+const RT={stat:{it:"Statistiche",es:"Estadísticas",pt:"Estatísticas"},dazi:{it:"Dazi e dogane",es:"Aranceles y aduanas",pt:"Tarifas e aduanas"},norme:{it:"Sanità e norme",es:"Sanidad y normas",pt:"Sanidade e normas"},ist:{it:"Istituzioni",es:"Instituciones",pt:"Instituições"},studi:{it:"Studi",es:"Estudios",pt:"Estudos"},prom:{it:"Promozione e investimenti",es:"Promoción e inversiones",pt:"Promoção e investimentos"}};
+const SECTORS={agro:{it:"Agroalimentare",es:"Agroalimentos",pt:"Agroalimentos"},ind:{it:"Industria e macchinari",es:"Industria y maquinaria",pt:"Indústria e máquinas"},auto:{it:"Automotive",es:"Automotriz",pt:"Automotivo"},ener:{it:"Energia e minerario",es:"Energía y minería",pt:"Energia e mineração"},serv:{it:"Servizi",es:"Servicios",pt:"Serviços"},pub:{it:"Istituzione pubblica",es:"Institución pública",pt:"Instituição pública"},cam:{it:"Camera o associazione",es:"Cámara o asociación",pt:"Câmara ou associação"},acad:{it:"Università o ricerca",es:"Academia o investigación",pt:"Academia ou pesquisa"},media:{it:"Media",es:"Medios",pt:"Mídia"},otro:{it:"Privato o altro",es:"Particular u otro",pt:"Particular ou outro"}};
+const COUNTRIES=["AR","BR","UY","PY","IT","CL","ES","DE","FR","PT","CH","GB","US","MX"];
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https?:\/\//.test(String(u))?u:"#";
+const pick=(o,l)=>o?(o[l]||o.it||""):"";
+let L="it";try{const s=localStorage.getItem("mim-lang");if(LANGS.includes(s))L=s;else{const b=(navigator.language||"").slice(0,2);if(LANGS.includes(b))L=b}}catch(e){}
+let fs="all",fc="all",ft="all",frc="all";
+const D={site:null,news:null,agenda:{events:[]},res:{items:[],quick:[]},weeks:[],week:null,prev:null};
+
+const fmtDate=(iso,full)=>{try{return new Date(iso+"T12:00:00").toLocaleDateString(L==="it"?"it-IT":L==="es"?"es-AR":"pt-BR",full?{day:"numeric",month:"long",year:"numeric"}:{day:"numeric",month:"short"})}catch(e){return iso}};
+const tags=n=>{const x=SEC[n.section]?pick(SEC[n.section],L):"";const f=n.flow?n.flow.from+" → "+n.flow.to+" · "+pick(FLOW[n.flow.type],L):(n.countries||[]).join(" · ");return '<span class="tag">'+esc(x+" · "+f)+'</span>'};
+const item=(n,cls)=>'<article class="'+cls+'">'+tags(n)+'<h3><a style="color:inherit;text-decoration:none" href="'+esc(safeUrl(n.url))+'">'+esc(pick(n.title,L))+'</a></h3><p>'+esc(pick(n.summary,L))+'</p><span class="small">'+esc(fmtDate(n.date,true))+' · '+T[L].src+': <a href="'+esc(safeUrl(n.url))+'">'+esc(n.source)+'</a></span></article>';
+const byDate=a=>a.slice().sort((x,y)=>(y.lead?1:0)-(x.lead?1:0)||(y.date>x.date?1:y.date<x.date?-1:0));
+const recent=a=>a.slice().sort((x,y)=>y.date>x.date?1:y.date<x.date?-1:0);
+
+function chips(el,list,cur,on){el.innerHTML=list.map(([v,l])=>'<button class="chip" aria-pressed="'+(v===cur)+'" data-v="'+esc(v)+'">'+esc(l)+'</button>').join('');el.onclick=e=>{const b=e.target.closest("button");if(b)on(b.dataset.v)}}
+
+function renderNews(){
+ const t=T[L],w=D.week;
+ chips($("fSec"),[["all",t.allF]].concat(Object.keys(SEC).map(k=>[k,SEC[k][L]])),fs,v=>{fs=v;renderNews()});
+ chips($("fCty"),[["all",t.allF],["IT","IT"],["UE","UE"],["AR","AR"],["BR","BR"],["UY","UY"],["PY","PY"]],fc,v=>{fc=v;renderNews()});
+ if(!w){$("newsList").innerHTML="";return}
+ const list=byDate((w.items||[]).filter(n=>(fs==="all"||n.section===fs)&&(fc==="all"||(n.countries||[]).includes(fc))));
+ $("newsList").innerHTML=list.map(n=>item(n,"item")).join('')||'<p class="empty">'+((w.items||[]).length?t.empty:t.emptyWeek)+'</p>';
+}
+function renderWeeks(){
+ const t=T[L];
+ $("wk").innerHTML=D.weeks.map(k=>{const cur=D.news&&D.news.week===k;const lab=cur?t.weekOf(fmtDate(D.news.start),fmtDate(D.news.end)):k;return '<option value="'+esc(k)+'">'+esc(lab)+'</option>'}).join('');
+ if(D.week)$("wk").value=D.week.week;
+}
+async function loadWeek(k){
+ if(D.news&&k===D.news.week){D.week=D.news;renderNews();return}
+ try{const r=await fetch("/data/archive/"+encodeURIComponent(k)+".json");D.week=await r.json()}catch(e){D.week=null}
+ renderNews();
+}
+function renderRes(){
+ const t=T[L];
+ chips($("fType"),[["all",t.allF]].concat(Object.keys(RT).map(k=>[k,RT[k][L]])),ft,v=>{ft=v;renderRes()});
+ chips($("fRc"),[["all",t.allF],["IT","IT"],["UE","UE"],["AR","AR"],["BR","BR"],["UY","UY"]],frc,v=>{frc=v;renderRes()});
+ $("resList").innerHTML=D.res.items.filter(r=>(ft==="all"||r.t===ft)&&(frc==="all"||r.c===frc)).map(r=>'<a class="rc" href="'+esc(safeUrl(r.u))+'"><span class="m">'+esc(pick(RT[r.t],L))+(r.c?' · '+esc(r.c):'')+'</span>'+(r.o?'<span class="off">'+t.off+'</span>':'')+'<b>'+esc(r.n)+'</b><span class="small">'+esc(pick(r.d,L))+'</span></a>').join('');
+}
+
+function render(){
+ const t=T[L];document.documentElement.lang=L;
+ document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+ for(const k of ["claim","weekH","agH","latestH","quickH","ctaH","ctaP","ctaB","nH","nP","wkL","rH","rP","thI","thS","thD","cH","cP","reH","reP","fH","fP","lNome","lCognome","lEmail","lCell","lPaese","lCitta","lOrg","lSett","lLpdf","fBtn","consent","ftA","ftEh","ftE","ftPh"])$(k).textContent=t[k];
+ $("ftPriv").textContent=t.privacy;$("allLink").textContent=t.all;$("allRes").textContent=t.allRes;
+ $("nav").innerHTML=VIEWS.map((v,i)=>'<a href="#'+v+'">'+esc(t.nav[i])+'</a>').join('');
+ const S=D.site;
+ if(S){
+  $("status").innerHTML=S.status.map(s=>'<a class="st" href="#ratifica"><span class="small">'+esc(pick(s.l,L))+'</span><b class="'+(s.c==="ok"?"ok":"wait")+'">'+esc(pick(s.v,L))+'</b></a>').join('');
+  $("figs").innerHTML=S.figs.map(f=>'<div class="fig"><div class="v">'+esc(f.v)+'</div><div class="l">'+esc(pick(f.l,L))+'</div><div class="s">'+(f.u?'<a href="'+esc(safeUrl(f.u))+'">'+esc(f.s)+'</a>':esc(f.s))+'</div></div>').join('');
+  $("ratBody").innerHTML=S.ratifica.map(r=>r.g?'<tr class="grp"><td colspan="3">'+esc(pick(r.g,L))+'</td></tr>':'<tr><td>'+esc(pick(r.n,L))+'</td><td><span class="pill '+(r.c==="ok"?"ok":"wait")+'">'+esc(pick(r.s,L))+'</span></td><td>'+esc(pick(r.d,L))+'</td></tr>').join('');
+  $("tl").innerHTML=S.cronologia.map(e=>'<li class="'+(e.it?'it':'')+'"><span class="d">'+esc(e.d)+'</span><h3>'+esc(pick(e.t,L))+'</h3><p>'+esc(pick(e.p,L))+'</p></li>').join('');
+ }
+ const N=D.news,items=N?N.items||[]:[];
+ $("weekP").textContent=N?pick(N.summary,L):"";
+ const lw=$("lastWeek");
+ if(N&&items.length<3&&D.prev&&(D.prev.items||[]).length){lw.innerHTML='<div class="lw"><h2>'+esc(t.lastWeekH)+'</h2>'+byDate(D.prev.items).slice(0,5).map(n=>'<div class="mini"><a href="'+esc(safeUrl(n.url))+'">'+esc(pick(n.title,L))+'</a></div>').join('')+'</div>'}else lw.innerHTML="";
+ const ord=byDate(items);
+ $("featured").innerHTML=ord.length?item(ord[0],"lead")+ord.slice(1,4).map(n=>item(n,"item")).join(''):'<p class="empty">'+esc(t.emptyWeek)+'</p>';
+ const today=new Date().toISOString().slice(0,10);
+ const ev=(D.agenda.events||[]).filter(e=>e.date>=today).sort((a,b)=>a.date>b.date?1:-1).slice(0,5);
+ $("agenda").innerHTML=ev.length?ev.map(e=>'<li><span class="d">'+esc(fmtDate(e.date))+'</span><span>'+(e.url?'<a href="'+esc(safeUrl(e.url))+'" style="color:inherit">'+esc(pick(e.title,L))+'</a>':esc(pick(e.title,L)))+(e.place?'<br><span class="small">'+esc(e.place)+'</span>':'')+'</span></li>').join(''):'<li style="display:block" class="empty">'+esc(t.agEmpty)+'</li>';
+ $("bySec").innerHTML=Object.keys(SEC).map(k=>'<div><h3 class="c">'+esc(SEC[k][L])+'</h3>'+(recent(items.filter(n=>n.section===k)).slice(0,3).map(n=>'<div class="mini"><a href="'+esc(safeUrl(n.url))+'">'+esc(pick(n.title,L))+'</a></div>').join('')||'<p class="empty">—</p>')+'</div>').join('');
+ $("quick").innerHTML=(D.res.quick||[]).map(i=>D.res.items[i]).filter(Boolean).map(r=>'<a href="'+esc(safeUrl(r.u))+'">'+esc(r.n)+'</a>').join('');
+ let names=null;try{names=new Intl.DisplayNames([L],{type:"region"})}catch(e){}
+ const cv=$("f-paese").value;$("f-paese").innerHTML='<option value=""></option>'+COUNTRIES.map(c=>'<option value="'+c+'">'+esc(names?names.of(c):c)+'</option>').join('')+'<option value="XX">'+esc(t.other)+'</option>';$("f-paese").value=cv;
+ const sv=$("f-sett").value;$("f-sett").innerHTML='<option value=""></option>'+Object.keys(SECTORS).map(k=>'<option value="'+k+'">'+esc(SECTORS[k][L])+'</option>').join('');$("f-sett").value=sv;
+ if(!$("f-lpdf").dataset.touched)$("f-lpdf").value=L;
+ renderWeeks();renderNews();renderRes();route();
+}
+function route(){
+ let v=location.hash.slice(1);if(!VIEWS.includes(v))v="home";
+ VIEWS.forEach(x=>$("v-"+x).classList.toggle("on",x===v));
+ document.querySelectorAll("#nav a").forEach(a=>{if(a.getAttribute("href")==="#"+v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+}
+addEventListener("hashchange",()=>{route();scrollTo(0,0)});
+document.querySelector(".langs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;L=b.dataset.l;try{localStorage.setItem("mim-lang",L)}catch(x){}render()});
+$("wk").addEventListener("change",e=>loadWeek(e.target.value));
+$("f-lpdf").addEventListener("change",e=>e.target.dataset.touched="1");
+$("form").addEventListener("submit",async e=>{
+ e.preventDefault();
+ const t=T[L],req=["f-nome","f-cognome","f-email","f-cell","f-paese","f-citta","f-sett","f-lpdf"];
+ const bad=req.some(i=>!$(i).value.trim())||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("f-email").value.trim());
+ $("ferr").textContent=bad?t.ferr:"";
+ if(bad)return;
+ const btn=$("fBtn");btn.disabled=true;btn.textContent=t.sending;
+ let msg=t.m.error,ok=false;
+ try{
+  const r=await fetch("/api/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:$("f-email").value.trim(),lang:$("f-lpdf").value,first_name:$("f-nome").value,last_name:$("f-cognome").value,phone:$("f-cell").value,country:$("f-paese").value,city:$("f-citta").value,org:$("f-org").value,sector:$("f-sett").value,website:$("f-web").value})});
+  const d=await r.json().catch(()=>({}));
+  if(d.ok){ok=true;msg=t.m[d.status]||t.m.sent}else msg=t.m[d.error]||t.m.error;
+ }catch(x){}
+ btn.disabled=false;btn.textContent=t.fBtn;
+ if(ok){$("done").textContent=msg;$("done").style.display="block";$("form").reset();$("ferr").textContent=""}else $("ferr").textContent=msg;
+});
+$("form").addEventListener("input",()=>$("ferr").textContent="");
+
+const get=async u=>{try{const r=await fetch(u,{cache:"no-cache"});return r.ok?await r.json():null}catch(e){return null}};
+render();
+(async()=>{
+ const [site,news,agenda,res,idx]=await Promise.all([get("/data/site.json"),get("/data/news.json"),get("/data/agenda.json"),get("/data/risorse.json"),get("/data/archive/index.json")]);
+ D.site=site;D.news=news;D.week=news;if(agenda)D.agenda=agenda;if(res)D.res=res;
+ D.weeks=(idx&&idx.weeks)||(news?[news.week]:[]);
+ if(news&&!D.weeks.includes(news.week))D.weeks.unshift(news.week);
+ if(news&&(news.items||[]).length<3){const p=D.weeks.find(k=>k<news.week);if(p)D.prev=await get("/data/archive/"+p+".json")}
+ render();
+})();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

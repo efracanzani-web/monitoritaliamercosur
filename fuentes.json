@@ -1,0 +1,496 @@
+{
+ "updated": "2026-12-19",
+ "note": "Fonti del Monitor Italia–Mercosur. Vedi REDACCION.md per l'uso. I domini vuoti sono da completare.",
+ "sources": [
+  {
+   "group": "istituzionale",
+   "name": "Farnesina · Diplomazia economica",
+   "domain": "esteri.it",
+   "country": "IT",
+   "notes": "Comunicati, newsletter DEI, ambasciate e consolati (amb*/cons*.esteri.it)"
+  },
+  {
+   "group": "istituzionale",
+   "name": "Agenzia ICE",
+   "domain": "ice.it",
+   "country": "IT",
+   "notes": "News dalla rete ITA, eventi, missioni"
+  },
+  {
+   "group": "istituzionale",
+   "name": "SACE",
+   "domain": "sace.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "SIMEST",
+   "domain": "simest.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "MIMIT",
+   "domain": "mimit.gov.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "MASAF",
+   "domain": "masaf.gov.it",
+   "country": "IT",
+   "notes": "Agricoltura, salvaguardie, IG"
+  },
+  {
+   "group": "istituzionale",
+   "name": "Camera dei deputati",
+   "domain": "camera.it",
+   "country": "IT",
+   "notes": "Dossier, ratifica EMPA"
+  },
+  {
+   "group": "istituzionale",
+   "name": "Senato",
+   "domain": "senato.it",
+   "country": "IT",
+   "notes": "Dossier, ratifica EMPA"
+  },
+  {
+   "group": "istituzionale",
+   "name": "Commissione europea · DG Trade",
+   "domain": "policy.trade.ec.europa.eu",
+   "country": "UE",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "Commissione europea",
+   "domain": "commission.europa.eu",
+   "country": "UE",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "Consiglio dell'UE",
+   "domain": "consilium.europa.eu",
+   "country": "UE",
+   "notes": "Comunicati e documenti (data.consilium.europa.eu)"
+  },
+  {
+   "group": "istituzionale",
+   "name": "Parlamento europeo",
+   "domain": "europarl.europa.eu",
+   "country": "UE",
+   "notes": "Stampa, commissione INTA, OEIL"
+  },
+  {
+   "group": "istituzionale",
+   "name": "Corte di giustizia UE",
+   "domain": "curia.europa.eu",
+   "country": "UE",
+   "notes": "Parere sull'accordo"
+  },
+  {
+   "group": "istituzionale",
+   "name": "CESE · Gruppo consultivo interno",
+   "domain": "eesc.europa.eu",
+   "country": "UE",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "Access2Markets",
+   "domain": "trade.ec.europa.eu",
+   "country": "UE",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "Mercosur",
+   "domain": "mercosur.int",
+   "country": "MERCOSUR",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "Parlasur",
+   "domain": "parlamentomercosur.org",
+   "country": "MERCOSUR",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "Cancillería Argentina",
+   "domain": "cancilleria.gob.ar",
+   "country": "AR",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "Gobierno de Argentina",
+   "domain": "argentina.gob.ar",
+   "country": "AR",
+   "notes": "SENASA e ministeri"
+  },
+  {
+   "group": "istituzionale",
+   "name": "Itamaraty / Governo do Brasil",
+   "domain": "gov.br",
+   "country": "BR",
+   "notes": "MRE, MDIC, MAPA, Siscomex"
+  },
+  {
+   "group": "istituzionale",
+   "name": "Cancillería Uruguay",
+   "domain": "gub.uy",
+   "country": "UY",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "Uruguay XXI",
+   "domain": "uruguayxxi.gub.uy",
+   "country": "UY",
+   "notes": ""
+  },
+  {
+   "group": "istituzionale",
+   "name": "Cancillería Paraguay",
+   "domain": "mre.gov.py",
+   "country": "PY",
+   "notes": ""
+  },
+  {
+   "group": "agenzia",
+   "name": "ANSA",
+   "domain": "ansa.it",
+   "country": "IT",
+   "notes": "Include ANSA Latina"
+  },
+  {
+   "group": "agenzia",
+   "name": "Agenzia Nova",
+   "domain": "agenzianova.com",
+   "country": "IT",
+   "notes": "Molta copertura America Latina"
+  },
+  {
+   "group": "agenzia",
+   "name": "Italpress",
+   "domain": "italpress.com",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "agenzia",
+   "name": "Adnkronos",
+   "domain": "adnkronos.com",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Il Sole 24 Ore",
+   "domain": "ilsole24ore.com",
+   "country": "IT",
+   "notes": "Paywall: titolo, sintesi e link"
+  },
+  {
+   "group": "media",
+   "name": "Milano Finanza",
+   "domain": "milanofinanza.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Eunews",
+   "domain": "eunews.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Euronews Italia",
+   "domain": "it.euronews.com",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Soldionline",
+   "domain": "soldionline.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "El Cronista",
+   "domain": "cronista.com",
+   "country": "AR",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Ámbito",
+   "domain": "ambito.com",
+   "country": "AR",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "La Nación",
+   "domain": "lanacion.com.ar",
+   "country": "AR",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Clarín",
+   "domain": "clarin.com",
+   "country": "AR",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Infobae",
+   "domain": "infobae.com",
+   "country": "AR",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Perfil",
+   "domain": "perfil.com",
+   "country": "AR",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Valor Econômico",
+   "domain": "valor.globo.com",
+   "country": "BR",
+   "notes": "Paywall"
+  },
+  {
+   "group": "media",
+   "name": "Folha de S.Paulo",
+   "domain": "folha.uol.com.br",
+   "country": "BR",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Estadão",
+   "domain": "estadao.com.br",
+   "country": "BR",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Agência Brasil",
+   "domain": "agenciabrasil.ebc.com.br",
+   "country": "BR",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "El Observador",
+   "domain": "elobservador.com.uy",
+   "country": "UY",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "El País Uruguay",
+   "domain": "elpais.com.uy",
+   "country": "UY",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "Última Hora",
+   "domain": "ultimahora.com",
+   "country": "PY",
+   "notes": ""
+  },
+  {
+   "group": "media",
+   "name": "ABC Color",
+   "domain": "abc.com.py",
+   "country": "PY",
+   "notes": ""
+  },
+  {
+   "group": "settore",
+   "name": "Bichos de Campo",
+   "domain": "bichosdecampo.com",
+   "country": "AR",
+   "notes": "Agro"
+  },
+  {
+   "group": "settore",
+   "name": "Valor Carne",
+   "domain": "valorcarne.com.ar",
+   "country": "AR",
+   "notes": "Carne"
+  },
+  {
+   "group": "settore",
+   "name": "Coldiretti",
+   "domain": "coldiretti.it",
+   "country": "IT",
+   "notes": "Agricoltura italiana"
+  },
+  {
+   "group": "settore",
+   "name": "Confagricoltura",
+   "domain": "confagricoltura.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "settore",
+   "name": "Gambero Rosso",
+   "domain": "gamberorosso.it",
+   "country": "IT",
+   "notes": "Vino e alimenti"
+  },
+  {
+   "group": "settore",
+   "name": "WineNews",
+   "domain": "winenews.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "imprese",
+   "name": "Assocamerestero",
+   "domain": "assocamerestero.it",
+   "country": "IT",
+   "notes": "Rete CCIE"
+  },
+  {
+   "group": "imprese",
+   "name": "Camera di Commercio Italiana in Argentina",
+   "domain": "cciargentina.org.ar",
+   "country": "AR",
+   "notes": ""
+  },
+  {
+   "group": "imprese",
+   "name": "Camera di Commercio Italiana di Córdoba",
+   "domain": "",
+   "country": "AR",
+   "notes": "Dominio da completare"
+  },
+  {
+   "group": "imprese",
+   "name": "Camera di Commercio Italiana di Rosario",
+   "domain": "",
+   "country": "AR",
+   "notes": "Dominio da completare"
+  },
+  {
+   "group": "imprese",
+   "name": "Camera di Commercio Italiana di Mendoza",
+   "domain": "",
+   "country": "AR",
+   "notes": "Dominio da completare"
+  },
+  {
+   "group": "imprese",
+   "name": "Italcam · São Paulo",
+   "domain": "italcam.com.br",
+   "country": "BR",
+   "notes": ""
+  },
+  {
+   "group": "imprese",
+   "name": "Camera Italo-Brasiliana · Rio de Janeiro",
+   "domain": "",
+   "country": "BR",
+   "notes": "Dominio da completare"
+  },
+  {
+   "group": "imprese",
+   "name": "Camera Italiana · Minas Gerais",
+   "domain": "",
+   "country": "BR",
+   "notes": "Dominio da completare"
+  },
+  {
+   "group": "imprese",
+   "name": "Camera Italiana · Paraná",
+   "domain": "",
+   "country": "BR",
+   "notes": "Dominio da completare"
+  },
+  {
+   "group": "imprese",
+   "name": "Camera Italiana · Santa Catarina",
+   "domain": "",
+   "country": "BR",
+   "notes": "Dominio da completare"
+  },
+  {
+   "group": "imprese",
+   "name": "Camera Italiana · Rio Grande do Sul",
+   "domain": "",
+   "country": "BR",
+   "notes": "Dominio da completare"
+  },
+  {
+   "group": "imprese",
+   "name": "Camera di Commercio Italiana dell'Uruguay",
+   "domain": "",
+   "country": "UY",
+   "notes": "Dominio da completare"
+  },
+  {
+   "group": "imprese",
+   "name": "Camera di Commercio Italo-Paraguaiana",
+   "domain": "",
+   "country": "PY",
+   "notes": "Dominio da completare"
+  },
+  {
+   "group": "imprese",
+   "name": "Confindustria",
+   "domain": "confindustria.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "imprese",
+   "name": "Assolombarda · Desk Mercosur",
+   "domain": "assolombarda.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "imprese",
+   "name": "Confcommercio",
+   "domain": "confcommercio.it",
+   "country": "IT",
+   "notes": ""
+  },
+  {
+   "group": "comunita",
+   "name": "Italianismo",
+   "domain": "italianismo.com.br",
+   "country": "BR",
+   "notes": "Media comunità italiana in Brasile"
+  },
+  {
+   "group": "comunita",
+   "name": "Tribuna Italiana",
+   "domain": "tribunaitaliana.com.ar",
+   "country": "AR",
+   "notes": "Media comunità italiana in Argentina"
+  }
+ ]
+}
