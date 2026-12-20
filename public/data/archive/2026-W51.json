@@ -2,20 +2,104 @@
   "week": "2026-W51",
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "updated": "2026-12-19T20:30:00-03:00",
+  "updated": "2026-12-20T07:15:00-03:00",
   "summary": {
-    "it": "La Commissione europea ha presentato il rapporto sulle salvaguardie agricole: per diversi contingenti non ci sono state importazioni preferenziali dal Mercosur. Eni stima che il progetto di GNL con YPF possa coprire fino al 15% della domanda italiana di gas. Simest invita le imprese italiane a puntare sul Mercosur.",
-    "es": "La Comisión Europea presentó el informe sobre las salvaguardias agrícolas: en varios cupos no hubo importaciones preferenciales desde el Mercosur. Eni estima que el proyecto de GNL con YPF podría cubrir hasta el 15% de la demanda italiana de gas. Simest invita a las empresas italianas a apostar por el Mercosur.",
-    "pt": "A Comissão Europeia apresentou o relatório sobre as salvaguardas agrícolas: em várias cotas não houve importações preferenciais do Mercosul. A Eni estima que o projeto de GNL com a YPF possa cobrir até 15% da demanda italiana de gás. A Simest convida as empresas italianas a apostar no Mercosul."
+    "it": "La Commissione europea ha presentato il rapporto sulle salvaguardie agricole: per diversi contingenti non ci sono state importazioni preferenziali dal Mercosur. Alla Conferenza nazionale dell'export Tajani ha indicato una crescita del 6,5% dell'export italiano nei primi mesi dell'accordo, e Coldiretti lo ha definito un modello. Eni stima che il GNL con YPF possa coprire fino al 15% della domanda italiana di gas.",
+    "es": "La Comisión Europea presentó el informe sobre las salvaguardias agrícolas: en varios cupos no hubo importaciones preferenciales desde el Mercosur. En la Conferencia nacional de exportación, Tajani señaló un crecimiento del 6,5% de la exportación italiana en los primeros meses del acuerdo, y Coldiretti lo definió como un modelo. Eni estima que el GNL con YPF podría cubrir hasta el 15% de la demanda italiana de gas.",
+    "pt": "A Comissão Europeia apresentou o relatório sobre as salvaguardas agrícolas: em várias cotas não houve importações preferenciais do Mercosul. Na Conferência nacional de exportação, Tajani indicou um crescimento de 6,5% da exportação italiana nos primeiros meses do acordo, e a Coldiretti o definiu como um modelo. A Eni estima que o GNL com a YPF possa cobrir até 15% da demanda italiana de gás."
   },
   "items": [
+    {
+      "id": "tajani-export-mercosur-6-5",
+      "section": "pol",
+      "countries": [
+        "IT"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [],
+      "source": "Ore12",
+      "date": "2026-12-18",
+      "url": "https://www.ore12.net/export-tajani-obiettivo-700-mld-entro-fine-2027-e-raggiungibile/",
+      "title": {
+        "it": "Tajani: con l'accordo Mercosur l'export italiano torna a crescere del 6,5%",
+        "es": "Tajani: con el acuerdo con el Mercosur la exportación italiana vuelve a crecer un 6,5%",
+        "pt": "Tajani: com o acordo com o Mercosul a exportação italiana volta a crescer 6,5%"
+      },
+      "summary": {
+        "it": "A margine della Conferenza nazionale dell'export a Milano, il ministro degli Esteri Antonio Tajani ha detto che nei primi mesi di applicazione dell'accordo con il Mercosur l'export italiano è tornato a crescere del 6,5% e quello agricolo del 10%. Secondo Tajani, l'America Latina è un'opportunità anche per la presenza di comunità italiane in ogni Paese, e l'obiettivo di 700 miliardi di export entro il 2027 è raggiungibile.",
+        "es": "Al margen de la Conferencia nacional de exportación en Milán, el canciller Antonio Tajani afirmó que en los primeros meses de aplicación del acuerdo con el Mercosur la exportación italiana volvió a crecer un 6,5% y la agrícola un 10%. Según Tajani, América Latina es una oportunidad también por la presencia de comunidades italianas en cada país, y la meta de 700.000 millones de euros de exportación para 2027 es alcanzable.",
+        "pt": "À margem da Conferência nacional de exportação em Milão, o chanceler Antonio Tajani afirmou que nos primeiros meses de aplicação do acordo com o Mercosul a exportação italiana voltou a crescer 6,5% e a agrícola 10%. Segundo Tajani, a América Latina é uma oportunidade também pela presença de comunidades italianas em cada país, e a meta de 700 bilhões de euros de exportação até 2027 é alcançável."
+      }
+    },
+    {
+      "id": "coldiretti-prandini-mercosur-modello",
+      "section": "pol",
+      "countries": [
+        "IT",
+        "BR"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [],
+      "source": "Adnkronos (L'Eco del Sannio)",
+      "date": "2026-12-17",
+      "url": "https://ecodelsannio.it/2026/12/17/prandini-coldiretti-mercosur-modello-da-attuare-nei-mercati",
+      "title": {
+        "it": "Coldiretti: per Prandini il Mercosur è un modello per la reciprocità",
+        "es": "Coldiretti: para Prandini el Mercosur es un modelo de reciprocidad",
+        "pt": "Coldiretti: para Prandini o Mercosul é um modelo de reciprocidade"
+      },
+      "summary": {
+        "it": "Il presidente di Coldiretti, Ettore Prandini, ha definito l'accordo con il Mercosur un modello da applicare agli altri mercati, perché per la prima volta è stata ottenuta la reciprocità. Ha citato i blocchi alle carni rosse e al pollame per l'influenza aviaria e ha detto che l'Italia sta sbloccando l'export di Grana Padano e Parmigiano Reggiano verso il Brasile.",
+        "es": "El presidente de Coldiretti, Ettore Prandini, definió el acuerdo con el Mercosur como un modelo para aplicar en otros mercados, porque por primera vez se obtuvo la reciprocidad. Mencionó los bloqueos a la carne roja y al pollo por la gripe aviar y dijo que Italia está destrabando la exportación de Grana Padano y Parmigiano Reggiano a Brasil.",
+        "pt": "O presidente da Coldiretti, Ettore Prandini, definiu o acordo com o Mercosul como um modelo a aplicar em outros mercados, porque pela primeira vez se obteve a reciprocidade. Citou os bloqueios à carne vermelha e ao frango por causa da gripe aviária e disse que a Itália está destravando a exportação de Grana Padano e Parmigiano Reggiano para o Brasil."
+      }
+    },
+    {
+      "id": "confindustria-cimmino-integracion-industrial",
+      "section": "eco",
+      "countries": [
+        "IT",
+        "UE",
+        "UY"
+      ],
+      "sectors": [
+        "ind"
+      ],
+      "tags": [],
+      "source": "La Nación (Paraguay)",
+      "date": "2026-12-18",
+      "url": "https://lanacion.com.py/negocios/2026/12/18/empresas-europeas-ven-nuevas-oportunidades-de-integracion-industrial-con-el-acuerdo-mercosur-ue",
+      "title": {
+        "it": "Confindustria: con l'accordo serve un vero partenariato industriale UE–Mercosur",
+        "es": "Confindustria: con el acuerdo hace falta una verdadera alianza industrial UE–Mercosur",
+        "pt": "Confindustria: com o acordo é preciso uma verdadeira parceria industrial UE–Mercosul"
+      },
+      "summary": {
+        "it": "Un resoconto del primo Forum imprenditoriale UE–Mercosur di Punta del Este raccoglie le voci delle imprese europee. Barbara Cimmino, vicepresidente di Confindustria per export e attrazione degli investimenti, ha indicato come obiettivo l'integrazione e il passaggio dal commercio a un vero partenariato industriale. Sono intervenuti anche BusinessEurope, Airbus e Indra.",
+        "es": "Una reseña del primer Foro Empresarial UE–Mercosur de Punta del Este recoge las voces de las empresas europeas. Barbara Cimmino, vicepresidenta de Confindustria para exportación y atracción de inversiones, señaló como objetivo la integración y el paso del comercio a una verdadera alianza industrial. También intervinieron BusinessEurope, Airbus e Indra.",
+        "pt": "Uma resenha do primeiro Fórum Empresarial UE–Mercosul de Punta del Este reúne as vozes das empresas europeias. Barbara Cimmino, vice-presidente da Confindustria para exportação e atração de investimentos, apontou como objetivo a integração e a passagem do comércio para uma verdadeira parceria industrial. Também falaram BusinessEurope, Airbus e Indra."
+      }
+    },
     {
       "id": "eni-ypf-gnl-15-per-cento-gas-italia",
       "section": "imp",
       "lead": true,
-      "countries": ["IT", "AR"],
-      "flow": { "from": "IT", "to": "AR", "type": "inv" },
-      "sectors": ["ener"],
+      "countries": [
+        "IT",
+        "AR"
+      ],
+      "flow": {
+        "from": "IT",
+        "to": "AR",
+        "type": "inv"
+      },
+      "sectors": [
+        "ener"
+      ],
       "source": "La República (Reuters)",
       "date": "2026-12-09",
       "url": "https://www.larepublica.co/globoeconomia/proyecto-en-argentina-podria-cubrir-hasta-15-de-la-demanda-de-gas-de-italia-4543124",
@@ -33,9 +117,15 @@
     {
       "id": "salvaguardie-agricole-rapporto-commissione-dicembre-2026",
       "section": "pol",
-      "countries": ["UE"],
-      "sectors": ["agro"],
-      "tags": ["normas"],
+      "countries": [
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
       "source": "Consiglio dell'UE",
       "date": "2026-12-15",
       "url": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-INIT/it/pdf",
@@ -53,7 +143,9 @@
     {
       "id": "simest-cantalamessa-mercosur-india",
       "section": "eco",
-      "countries": ["IT"],
+      "countries": [
+        "IT"
+      ],
       "sectors": [],
       "source": "Adnkronos",
       "date": "2026-12-17",
@@ -72,7 +164,13 @@
     {
       "id": "confindustria-export-italia-mercosur-8-6",
       "section": "eco",
-      "countries": ["IT", "AR", "BR", "UY", "PY"],
+      "countries": [
+        "IT",
+        "AR",
+        "BR",
+        "UY",
+        "PY"
+      ],
       "sectors": [],
       "source": "Soldionline",
       "date": "2026-12-03",
@@ -91,7 +189,13 @@
     {
       "id": "primo-consiglio-commerciale-montevideo",
       "section": "pol",
-      "countries": ["UE", "UY", "AR", "BR", "PY"],
+      "countries": [
+        "UE",
+        "UY",
+        "AR",
+        "BR",
+        "PY"
+      ],
       "sectors": [],
       "source": "Centro de Despachantes de Aduana",
       "date": "2026-12-03",
@@ -110,7 +214,10 @@
     {
       "id": "tripodi-punta-del-este-forum-imprenditoriale",
       "section": "pol",
-      "countries": ["IT", "UY"],
+      "countries": [
+        "IT",
+        "UY"
+      ],
       "sectors": [],
       "source": "Farnesina",
       "date": "2026-12-02",
@@ -129,7 +236,11 @@
     {
       "id": "chatham-house-mercosur-copertura-dazi-usa-cina",
       "section": "ana",
-      "countries": ["UE", "BR", "AR"],
+      "countries": [
+        "UE",
+        "BR",
+        "AR"
+      ],
       "sectors": [],
       "source": "Chatham House",
       "date": "2026-12-01",
