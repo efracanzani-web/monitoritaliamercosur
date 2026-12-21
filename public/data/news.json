@@ -1,124 +1,47 @@
 {
-  "week": "2026-W51",
-  "start": "2026-12-14",
-  "end": "2026-12-20",
-  "updated": "2026-12-20T07:15:00-03:00",
+  "week": "2026-W52",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "updated": "2026-12-21T07:45:00-03:00",
   "summary": {
-    "it": "La Commissione europea ha presentato il rapporto sulle salvaguardie agricole: per diversi contingenti non ci sono state importazioni preferenziali dal Mercosur. Alla Conferenza nazionale dell'export Tajani ha indicato una crescita del 6,5% dell'export italiano nei primi mesi dell'accordo, e Coldiretti lo ha definito un modello. Eni stima che il GNL con YPF possa coprire fino al 15% della domanda italiana di gas.",
-    "es": "La Comisión Europea presentó el informe sobre las salvaguardias agrícolas: en varios cupos no hubo importaciones preferenciales desde el Mercosur. En la Conferencia nacional de exportación, Tajani señaló un crecimiento del 6,5% de la exportación italiana en los primeros meses del acuerdo, y Coldiretti lo definió como un modelo. Eni estima que el GNL con YPF podría cubrir hasta el 15% de la demanda italiana de gas.",
-    "pt": "A Comissão Europeia apresentou o relatório sobre as salvaguardas agrícolas: em várias cotas não houve importações preferenciais do Mercosul. Na Conferência nacional de exportação, Tajani indicou um crescimento de 6,5% da exportação italiana nos primeiros meses do acordo, e a Coldiretti o definiu como um modelo. A Eni estima que o GNL com a YPF possa cobrir até 15% da demanda italiana de gás."
+    "it": "Dal 1° gennaio 2027 scatta un nuovo taglio dei dazi per i prodotti con riduzione graduale previsti dall'accordo UE–Mercosur. Secondo i primi dati della Commissione, le quote di pollame del Mercosur sono state usate per meno della metà. Il Brasile resta escluso dall'export di pollame e miele verso l'UE: il dossier, su cui l'Italia si è astenuta, passa al comitato d'appello a gennaio.",
+    "es": "Desde el 1 de enero de 2027 rige una nueva rebaja arancelaria para los productos con desgravación gradual del acuerdo UE–Mercosur. Según los primeros datos de la Comisión, los cupos de carne aviar del Mercosur se usaron en menos de la mitad. Brasil sigue excluido de exportar carne aviar y miel a la UE: el caso, en el que Italia se abstuvo, pasa al comité de apelación en enero.",
+    "pt": "A partir de 1º de janeiro de 2027 vale um novo corte tarifário para os produtos com desgravação gradual do acordo UE–Mercosul. Segundo os primeiros dados da Comissão, as cotas de frango do Mercosul foram usadas em menos da metade. O Brasil segue excluído da exportação de frango e mel para a UE: o caso, em que a Itália se absteve, vai ao comitê de apelação em janeiro."
   },
   "items": [
     {
-      "id": "tajani-export-mercosur-6-5",
-      "section": "pol",
-      "countries": [
-        "IT"
-      ],
-      "sectors": [
-        "agro"
-      ],
-      "tags": [],
-      "source": "Ore12",
-      "date": "2026-12-18",
-      "url": "https://www.ore12.net/export-tajani-obiettivo-700-mld-entro-fine-2027-e-raggiungibile/",
-      "title": {
-        "it": "Tajani: con l'accordo Mercosur l'export italiano torna a crescere del 6,5%",
-        "es": "Tajani: con el acuerdo con el Mercosur la exportación italiana vuelve a crecer un 6,5%",
-        "pt": "Tajani: com o acordo com o Mercosul a exportação italiana volta a crescer 6,5%"
-      },
-      "summary": {
-        "it": "A margine della Conferenza nazionale dell'export a Milano, il ministro degli Esteri Antonio Tajani ha detto che nei primi mesi di applicazione dell'accordo con il Mercosur l'export italiano è tornato a crescere del 6,5% e quello agricolo del 10%. Secondo Tajani, l'America Latina è un'opportunità anche per la presenza di comunità italiane in ogni Paese, e l'obiettivo di 700 miliardi di export entro il 2027 è raggiungibile.",
-        "es": "Al margen de la Conferencia nacional de exportación en Milán, el canciller Antonio Tajani afirmó que en los primeros meses de aplicación del acuerdo con el Mercosur la exportación italiana volvió a crecer un 6,5% y la agrícola un 10%. Según Tajani, América Latina es una oportunidad también por la presencia de comunidades italianas en cada país, y la meta de 700.000 millones de euros de exportación para 2027 es alcanzable.",
-        "pt": "À margem da Conferência nacional de exportação em Milão, o chanceler Antonio Tajani afirmou que nos primeiros meses de aplicação do acordo com o Mercosul a exportação italiana voltou a crescer 6,5% e a agrícola 10%. Segundo Tajani, a América Latina é uma oportunidade também pela presença de comunidades italianas em cada país, e a meta de 700 bilhões de euros de exportação até 2027 é alcançável."
-      }
-    },
-    {
-      "id": "coldiretti-prandini-mercosur-modello",
-      "section": "pol",
-      "countries": [
-        "IT",
-        "BR"
-      ],
-      "sectors": [
-        "agro"
-      ],
-      "tags": [],
-      "source": "Adnkronos (L'Eco del Sannio)",
-      "date": "2026-12-17",
-      "url": "https://ecodelsannio.it/2026/12/17/prandini-coldiretti-mercosur-modello-da-attuare-nei-mercati",
-      "title": {
-        "it": "Coldiretti: per Prandini il Mercosur è un modello per la reciprocità",
-        "es": "Coldiretti: para Prandini el Mercosur es un modelo de reciprocidad",
-        "pt": "Coldiretti: para Prandini o Mercosul é um modelo de reciprocidade"
-      },
-      "summary": {
-        "it": "Il presidente di Coldiretti, Ettore Prandini, ha definito l'accordo con il Mercosur un modello da applicare agli altri mercati, perché per la prima volta è stata ottenuta la reciprocità. Ha citato i blocchi alle carni rosse e al pollame per l'influenza aviaria e ha detto che l'Italia sta sbloccando l'export di Grana Padano e Parmigiano Reggiano verso il Brasile.",
-        "es": "El presidente de Coldiretti, Ettore Prandini, definió el acuerdo con el Mercosur como un modelo para aplicar en otros mercados, porque por primera vez se obtuvo la reciprocidad. Mencionó los bloqueos a la carne roja y al pollo por la gripe aviar y dijo que Italia está destrabando la exportación de Grana Padano y Parmigiano Reggiano a Brasil.",
-        "pt": "O presidente da Coldiretti, Ettore Prandini, definiu o acordo com o Mercosul como um modelo a aplicar em outros mercados, porque pela primeira vez se obteve a reciprocidade. Citou os bloqueios à carne vermelha e ao frango por causa da gripe aviária e disse que a Itália está destravando a exportação de Grana Padano e Parmigiano Reggiano para o Brasil."
-      }
-    },
-    {
-      "id": "confindustria-cimmino-integracion-industrial",
+      "id": "mercosur-ue-nuovo-taglio-dazi-gennaio-2027",
       "section": "eco",
-      "countries": [
-        "IT",
-        "UE",
-        "UY"
-      ],
-      "sectors": [
-        "ind"
-      ],
-      "tags": [],
-      "source": "La Nación (Paraguay)",
-      "date": "2026-12-18",
-      "url": "https://lanacion.com.py/negocios/2026/12/18/empresas-europeas-ven-nuevas-oportunidades-de-integracion-industrial-con-el-acuerdo-mercosur-ue",
-      "title": {
-        "it": "Confindustria: con l'accordo serve un vero partenariato industriale UE–Mercosur",
-        "es": "Confindustria: con el acuerdo hace falta una verdadera alianza industrial UE–Mercosur",
-        "pt": "Confindustria: com o acordo é preciso uma verdadeira parceria industrial UE–Mercosul"
-      },
-      "summary": {
-        "it": "Un resoconto del primo Forum imprenditoriale UE–Mercosur di Punta del Este raccoglie le voci delle imprese europee. Barbara Cimmino, vicepresidente di Confindustria per export e attrazione degli investimenti, ha indicato come obiettivo l'integrazione e il passaggio dal commercio a un vero partenariato industriale. Sono intervenuti anche BusinessEurope, Airbus e Indra.",
-        "es": "Una reseña del primer Foro Empresarial UE–Mercosur de Punta del Este recoge las voces de las empresas europeas. Barbara Cimmino, vicepresidenta de Confindustria para exportación y atracción de inversiones, señaló como objetivo la integración y el paso del comercio a una verdadera alianza industrial. También intervinieron BusinessEurope, Airbus e Indra.",
-        "pt": "Uma resenha do primeiro Fórum Empresarial UE–Mercosul de Punta del Este reúne as vozes das empresas europeias. Barbara Cimmino, vice-presidente da Confindustria para exportação e atração de investimentos, apontou como objetivo a integração e a passagem do comércio para uma verdadeira parceria industrial. Também falaram BusinessEurope, Airbus e Indra."
-      }
-    },
-    {
-      "id": "eni-ypf-gnl-15-per-cento-gas-italia",
-      "section": "imp",
       "lead": true,
       "countries": [
-        "IT",
-        "AR"
+        "UE",
+        "AR",
+        "BR",
+        "UY",
+        "PY"
       ],
-      "flow": {
-        "from": "IT",
-        "to": "AR",
-        "type": "inv"
-      },
-      "sectors": [
-        "ener"
-      ],
-      "source": "La República (Reuters)",
-      "date": "2026-12-09",
-      "url": "https://www.larepublica.co/globoeconomia/proyecto-en-argentina-podria-cubrir-hasta-15-de-la-demanda-de-gas-de-italia-4543124",
+      "sectors": [],
+      "tags": [],
+      "source": "Infobae",
+      "date": "2026-12-20",
+      "url": "https://www.infobae.com/movant/2026/12/20/calendario-de-comercio-exterior-2027-las-fechas-clave-vencimientos-y-plazos-que-marcaran-el-ano/",
       "title": {
-        "it": "Eni: il GNL argentino con YPF potrà coprire fino al 15% del gas italiano",
-        "es": "Eni: el GNL argentino con YPF podría cubrir hasta el 15% del gas de Italia",
-        "pt": "Eni: o GNL argentino com a YPF poderá cobrir até 15% do gás italiano"
+        "it": "Dal 1° gennaio 2027 scatta il secondo taglio dei dazi dell'accordo UE–Mercosur",
+        "es": "Desde el 1 de enero de 2027 rige la segunda rebaja arancelaria del acuerdo UE–Mercosur",
+        "pt": "A partir de 1º de janeiro de 2027 entra em vigor o segundo corte tarifário do acordo UE–Mercosul"
       },
       "summary": {
-        "it": "L'amministratore delegato di Eni ha detto che il progetto di gas naturale liquefatto sviluppato con YPF in Argentina potrebbe coprire fino al 15% della domanda di gas dell'Italia. Il mese scorso YPF, Eni e l'emiratina XRG hanno confermato l'avvio del progetto, che punta a investimenti per decine di miliardi di dollari.",
-        "es": "El director ejecutivo de Eni dijo que el proyecto de gas natural licuado que desarrolla con YPF en Argentina podría cubrir hasta el 15% de la demanda de gas de Italia. El mes pasado YPF, Eni y la emiratí XRG confirmaron el avance del proyecto, que apunta a inversiones por decenas de miles de millones de dólares.",
-        "pt": "O CEO da Eni disse que o projeto de gás natural liquefeito desenvolvido com a YPF na Argentina poderia cobrir até 15% da demanda de gás da Itália. No mês passado, YPF, Eni e a emiradense XRG confirmaram o avanço do projeto, que prevê investimentos de dezenas de bilhões de dólares."
+        "it": "Nel calendario del commercio estero 2027 pubblicato da Infobae, gennaio segna il prossimo passo dell'accordo UE–Mercosur, applicato in via provvisoria dal 1° maggio 2026. Secondo l'allegato sull'eliminazione dei dazi, l'anno 1 inizia il 1° gennaio successivo all'entrata in vigore: da quella data si applica una nuova riduzione per i prodotti con taglio graduale. L'articolo non indica le aliquote per prodotto.",
+        "es": "En el calendario de comercio exterior 2027 publicado por Infobae, enero marca el próximo paso del acuerdo UE–Mercosur, aplicado en forma provisional desde el 1 de mayo de 2026. Según el anexo de eliminación arancelaria, el año 1 comienza el 1 de enero posterior a la entrada en vigor: desde esa fecha rige una nueva rebaja para los productos con desgravación gradual. La nota no detalla las alícuotas por producto.",
+        "pt": "No calendário de comércio exterior 2027 publicado pelo Infobae, janeiro marca o próximo passo do acordo UE–Mercosul, aplicado provisoriamente desde 1º de maio de 2026. Segundo o anexo de eliminação tarifária, o ano 1 começa em 1º de janeiro após a entrada em vigor: a partir dessa data vale uma nova redução para os produtos com desgravação gradual. A matéria não detalha as alíquotas por produto."
       }
     },
     {
-      "id": "salvaguardie-agricole-rapporto-commissione-dicembre-2026",
+      "id": "pollame-mercosur-primi-dati-quote",
       "section": "pol",
       "countries": [
-        "UE"
+        "UE",
+        "BR"
       ],
       "sectors": [
         "agro"
@@ -126,134 +49,18 @@
       "tags": [
         "normas"
       ],
-      "source": "Consiglio dell'UE",
-      "date": "2026-12-15",
-      "url": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-INIT/it/pdf",
+      "source": "Zootecnica",
+      "date": "2026-12-18",
+      "url": "https://zootecnica.it/2026/12/18/importazioni-avicole-ue-mercosur/",
       "title": {
-        "it": "Salvaguardie agricole: la Commissione presenta il rapporto di monitoraggio",
-        "es": "Salvaguardias agrícolas: la Comisión presenta el informe de seguimiento",
-        "pt": "Salvaguardas agrícolas: a Comissão apresenta o relatório de monitoramento"
+        "it": "Pollame dal Mercosur: usata meno della metà delle quote 2026",
+        "es": "Carne aviar del Mercosur: se usó menos de la mitad de los cupos de 2026",
+        "pt": "Carne de frango do Mercosul: usada menos da metade das cotas de 2026"
       },
       "summary": {
-        "it": "La Commissione ha trasmesso a Parlamento e Consiglio la relazione prevista dal regolamento sulle salvaguardie bilaterali per i prodotti agricoli. Il documento di accompagnamento rileva che per diversi contingenti, come latte in polvere e formaggi, nel periodo esaminato non ci sono state importazioni preferenziali dal Mercosur.",
-        "es": "La Comisión envió al Parlamento y al Consejo el informe previsto en el reglamento de salvaguardias bilaterales para productos agrícolas. El documento que lo acompaña señala que en varios cupos, como leche en polvo y quesos, no hubo importaciones preferenciales desde el Mercosur en el período analizado.",
-        "pt": "A Comissão enviou ao Parlamento e ao Conselho o relatório previsto no regulamento de salvaguardas bilaterais para produtos agrícolas. O documento que o acompanha indica que em várias cotas, como leite em pó e queijos, não houve importações preferenciais do Mercosul no período analisado."
-      }
-    },
-    {
-      "id": "simest-cantalamessa-mercosur-india",
-      "section": "eco",
-      "countries": [
-        "IT"
-      ],
-      "sectors": [],
-      "source": "Adnkronos",
-      "date": "2026-12-17",
-      "url": "https://www.adnkronos.com/economia/cantalamessa-simest-le-imprese-guardino-oltre-ue-accordi-con-india-mercosur-e-africa_1EeLzSec4kGN1JDUeuRoDZ",
-      "title": {
-        "it": "Simest: le imprese italiane guardino oltre l'UE, al Mercosur e all'India",
-        "es": "Simest: las empresas italianas deben mirar más allá de la UE, al Mercosur y la India",
-        "pt": "Simest: as empresas italianas devem olhar além da UE, para o Mercosul e a Índia"
-      },
-      "summary": {
-        "it": "Alla Conferenza nazionale dell'export, Marco Cantalamessa (Simest, gruppo Cassa depositi e prestiti) ha invitato le imprese a cercare mercati oltre l'Europa, dove oggi va più della metà dell'export italiano. Gli accordi dell'UE con India e Mercosur aprono opportunità importanti, e Simest sta aprendo presidi in quelle aree.",
-        "es": "En la Conferencia nacional de exportación, Marco Cantalamessa (Simest, grupo Cassa depositi e prestiti) invitó a las empresas a buscar mercados más allá de Europa, adonde hoy va más de la mitad de la exportación italiana. Los acuerdos de la UE con la India y el Mercosur abren oportunidades importantes, y Simest abre oficinas en esas regiones.",
-        "pt": "Na Conferência nacional de exportação, Marco Cantalamessa (Simest, grupo Cassa depositi e prestiti) convidou as empresas a buscar mercados além da Europa, para onde hoje vai mais da metade da exportação italiana. Os acordos da UE com a Índia e o Mercosul abrem oportunidades importantes, e a Simest abre escritórios nessas regiões."
-      }
-    },
-    {
-      "id": "confindustria-export-italia-mercosur-8-6",
-      "section": "eco",
-      "countries": [
-        "IT",
-        "AR",
-        "BR",
-        "UY",
-        "PY"
-      ],
-      "sectors": [],
-      "source": "Soldionline",
-      "date": "2026-12-03",
-      "url": "https://www.soldionline.it/notizie/economia-politica/export-italia-mercosur-86-cosa-ce-dietro-la-spinta-di-confindustria",
-      "title": {
-        "it": "Confindustria: export italiano verso il Mercosur +8,6% nei primi mesi dell'accordo",
-        "es": "Confindustria: la exportación italiana al Mercosur crece 8,6% en los primeros meses del acuerdo",
-        "pt": "Confindustria: exportação italiana para o Mercosul cresce 8,6% nos primeiros meses do acordo"
-      },
-      "summary": {
-        "it": "Secondo la vicepresidente di Confindustria Barbara Cimmino, nei primi cinque mesi di applicazione dell'accordo l'export italiano verso il Mercosur è cresciuto dell'8,6% e l'import del 34,5%. Dall'inizio del 2026 l'interscambio vale circa 12 miliardi di euro: 5,6 di export e 6,4 di import.",
-        "es": "Según la vicepresidenta de Confindustria Barbara Cimmino, en los primeros cinco meses de aplicación del acuerdo la exportación italiana al Mercosur creció 8,6% y la importación 34,5%. Desde inicios de 2026 el intercambio suma unos 12.000 millones de euros: 5.600 de exportación y 6.400 de importación.",
-        "pt": "Segundo a vice-presidente da Confindustria Barbara Cimmino, nos primeiros cinco meses de aplicação do acordo a exportação italiana para o Mercosul cresceu 8,6% e a importação 34,5%. Desde o início de 2026 o intercâmbio soma cerca de 12 bilhões de euros: 5,6 de exportação e 6,4 de importação."
-      }
-    },
-    {
-      "id": "primo-consiglio-commerciale-montevideo",
-      "section": "pol",
-      "countries": [
-        "UE",
-        "UY",
-        "AR",
-        "BR",
-        "PY"
-      ],
-      "sectors": [],
-      "source": "Centro de Despachantes de Aduana",
-      "date": "2026-12-03",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42901",
-      "title": {
-        "it": "A Montevideo il primo Consiglio commerciale UE–Mercosur",
-        "es": "Se reunió en Montevideo el primer Consejo de Comercio Mercosur–UE",
-        "pt": "Reuniu-se em Montevidéu o primeiro Conselho de Comércio Mercosul–UE"
-      },
-      "summary": {
-        "it": "Il Consiglio commerciale previsto dall'accordo interinale si è riunito per la prima volta il 3 dicembre a Montevideo. Ha esaminato il lavoro del semestre, compresa la prima riunione del Comitato commerciale del 9–10 novembre e quelle degli otto sottocomitati.",
-        "es": "El Consejo de Comercio previsto en el acuerdo interino se reunió por primera vez el 3 de diciembre en Montevideo. Repasó el trabajo del semestre, incluida la primera reunión del Comité de Comercio, el 9 y 10 de noviembre, y las de los ocho subcomités.",
-        "pt": "O Conselho de Comércio previsto no acordo interino reuniu-se pela primeira vez em 3 de dezembro, em Montevidéu. Revisou o trabalho do semestre, incluindo a primeira reunião do Comitê de Comércio, em 9 e 10 de novembro, e as dos oito subcomitês."
-      }
-    },
-    {
-      "id": "tripodi-punta-del-este-forum-imprenditoriale",
-      "section": "pol",
-      "countries": [
-        "IT",
-        "UY"
-      ],
-      "sectors": [],
-      "source": "Farnesina",
-      "date": "2026-12-02",
-      "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/12/sottosegretario-tripodi-in-uruguay-al-primo-forum-imprenditoriale-ue-mercosur/",
-      "title": {
-        "it": "La sottosegretaria Tripodi al primo Business Forum UE–Mercosur in Uruguay",
-        "es": "La subsecretaria Tripodi, en el primer Foro Empresarial UE–Mercosur en Uruguay",
-        "pt": "A subsecretária Tripodi no primeiro Fórum Empresarial UE–Mercosul no Uruguai"
-      },
-      "summary": {
-        "it": "A Punta del Este la sottosegretaria agli Esteri Maria Tripodi ha definito l'accordo un passo storico per le imprese. Ha citato i primi dati: tra maggio e settembre 2026 l'interscambio UE–Mercosur è cresciuto del 18% rispetto al 2025, con l'export europeo a +7% e l'import a +27%.",
-        "es": "En Punta del Este, la subsecretaria de Asuntos Exteriores Maria Tripodi calificó el acuerdo como un paso histórico para las empresas. Citó los primeros datos: entre mayo y septiembre de 2026 el intercambio UE–Mercosur creció 18% frente a 2025, con exportaciones europeas +7% e importaciones +27%.",
-        "pt": "Em Punta del Este, a subsecretária das Relações Exteriores Maria Tripodi chamou o acordo de passo histórico para as empresas. Citou os primeiros dados: entre maio e setembro de 2026 o intercâmbio UE–Mercosul cresceu 18% em relação a 2025, com exportações europeias +7% e importações +27%."
-      }
-    },
-    {
-      "id": "chatham-house-mercosur-copertura-dazi-usa-cina",
-      "section": "ana",
-      "countries": [
-        "UE",
-        "BR",
-        "AR"
-      ],
-      "sectors": [],
-      "source": "Chatham House",
-      "date": "2026-12-01",
-      "url": "https://www.chathamhouse.org/2026/12/eu-mercosur-deal-can-be-hedge-against-us-tariffs-and-chinas-dominance-if-access-europe",
-      "title": {
-        "it": "Chatham House: l'accordo come scudo contro i dazi USA e la dipendenza dalla Cina",
-        "es": "Chatham House: el acuerdo como resguardo frente a los aranceles de EE. UU. y la dependencia de China",
-        "pt": "Chatham House: o acordo como proteção contra as tarifas dos EUA e a dependência da China"
-      },
-      "summary": {
-        "it": "Secondo un'analisi del programma America Latina di Chatham House, le regole stabili dell'accordo possono aiutare i paesi del Mercosur a ridurre l'esposizione ai dazi statunitensi e alla dipendenza dalla Cina. Il beneficio dipende però dalla certezza dell'accesso al mercato europeo, oggi messa in dubbio da casi come le restrizioni su pollame e carne brasiliani.",
-        "es": "Según un análisis del programa de América Latina de Chatham House, las reglas estables del acuerdo pueden ayudar a los países del Mercosur a reducir su exposición a los aranceles de Estados Unidos y su dependencia de China. El beneficio depende de que el acceso al mercado europeo sea seguro, algo que hoy cuestionan casos como las restricciones a la carne y el pollo brasileños.",
-        "pt": "Segundo uma análise do programa de América Latina da Chatham House, as regras estáveis do acordo podem ajudar os países do Mercosul a reduzir a exposição às tarifas dos EUA e a dependência da China. O benefício depende, porém, da segurança no acesso ao mercado europeu, hoje questionada por casos como as restrições ao frango e à carne brasileiros."
+        "it": "Secondo il primo monitoraggio della Commissione, dal 1° maggio al 26 ottobre sono entrate nell'UE 4.896 tonnellate di pollame disossato e 2.265 con osso nelle quote Mercosur, di 10.000 tonnellate ciascuna per il 2026. Il Brasile è escluso dal 3 settembre: il 9 dicembre, con l'astensione dell'Italia, non c'è stata maggioranza per riammetterlo e il dossier passa al comitato d'appello a gennaio.",
+        "es": "Según el primer seguimiento de la Comisión, del 1 de mayo al 26 de octubre ingresaron a la UE 4.896 toneladas de carne aviar deshuesada y 2.265 con hueso en los cupos del Mercosur, de 10.000 toneladas cada uno para 2026. Brasil está excluido desde el 3 de septiembre: el 9 de diciembre, con la abstención de Italia, no hubo mayoría para readmitirlo y el caso pasa al comité de apelación en enero.",
+        "pt": "Segundo o primeiro monitoramento da Comissão, de 1º de maio a 26 de outubro entraram na UE 4.896 toneladas de frango desossado e 2.265 com osso nas cotas do Mercosul, de 10.000 toneladas cada uma para 2026. O Brasil está excluído desde 3 de setembro: em 9 de dezembro, com a abstenção da Itália, não houve maioria para readmiti-lo e o caso vai ao comitê de apelação em janeiro."
       }
     }
   ]

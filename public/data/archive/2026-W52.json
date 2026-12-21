@@ -1,0 +1,67 @@
+{
+  "week": "2026-W52",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "updated": "2026-12-21T07:45:00-03:00",
+  "summary": {
+    "it": "Dal 1° gennaio 2027 scatta un nuovo taglio dei dazi per i prodotti con riduzione graduale previsti dall'accordo UE–Mercosur. Secondo i primi dati della Commissione, le quote di pollame del Mercosur sono state usate per meno della metà. Il Brasile resta escluso dall'export di pollame e miele verso l'UE: il dossier, su cui l'Italia si è astenuta, passa al comitato d'appello a gennaio.",
+    "es": "Desde el 1 de enero de 2027 rige una nueva rebaja arancelaria para los productos con desgravación gradual del acuerdo UE–Mercosur. Según los primeros datos de la Comisión, los cupos de carne aviar del Mercosur se usaron en menos de la mitad. Brasil sigue excluido de exportar carne aviar y miel a la UE: el caso, en el que Italia se abstuvo, pasa al comité de apelación en enero.",
+    "pt": "A partir de 1º de janeiro de 2027 vale um novo corte tarifário para os produtos com desgravação gradual do acordo UE–Mercosul. Segundo os primeiros dados da Comissão, as cotas de frango do Mercosul foram usadas em menos da metade. O Brasil segue excluído da exportação de frango e mel para a UE: o caso, em que a Itália se absteve, vai ao comitê de apelação em janeiro."
+  },
+  "items": [
+    {
+      "id": "mercosur-ue-nuovo-taglio-dazi-gennaio-2027",
+      "section": "eco",
+      "lead": true,
+      "countries": [
+        "UE",
+        "AR",
+        "BR",
+        "UY",
+        "PY"
+      ],
+      "sectors": [],
+      "tags": [],
+      "source": "Infobae",
+      "date": "2026-12-20",
+      "url": "https://www.infobae.com/movant/2026/12/20/calendario-de-comercio-exterior-2027-las-fechas-clave-vencimientos-y-plazos-que-marcaran-el-ano/",
+      "title": {
+        "it": "Dal 1° gennaio 2027 scatta il secondo taglio dei dazi dell'accordo UE–Mercosur",
+        "es": "Desde el 1 de enero de 2027 rige la segunda rebaja arancelaria del acuerdo UE–Mercosur",
+        "pt": "A partir de 1º de janeiro de 2027 entra em vigor o segundo corte tarifário do acordo UE–Mercosul"
+      },
+      "summary": {
+        "it": "Nel calendario del commercio estero 2027 pubblicato da Infobae, gennaio segna il prossimo passo dell'accordo UE–Mercosur, applicato in via provvisoria dal 1° maggio 2026. Secondo l'allegato sull'eliminazione dei dazi, l'anno 1 inizia il 1° gennaio successivo all'entrata in vigore: da quella data si applica una nuova riduzione per i prodotti con taglio graduale. L'articolo non indica le aliquote per prodotto.",
+        "es": "En el calendario de comercio exterior 2027 publicado por Infobae, enero marca el próximo paso del acuerdo UE–Mercosur, aplicado en forma provisional desde el 1 de mayo de 2026. Según el anexo de eliminación arancelaria, el año 1 comienza el 1 de enero posterior a la entrada en vigor: desde esa fecha rige una nueva rebaja para los productos con desgravación gradual. La nota no detalla las alícuotas por producto.",
+        "pt": "No calendário de comércio exterior 2027 publicado pelo Infobae, janeiro marca o próximo passo do acordo UE–Mercosul, aplicado provisoriamente desde 1º de maio de 2026. Segundo o anexo de eliminação tarifária, o ano 1 começa em 1º de janeiro após a entrada em vigor: a partir dessa data vale uma nova redução para os produtos com desgravação gradual. A matéria não detalha as alíquotas por produto."
+      }
+    },
+    {
+      "id": "pollame-mercosur-primi-dati-quote",
+      "section": "pol",
+      "countries": [
+        "UE",
+        "BR"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
+      "source": "Zootecnica",
+      "date": "2026-12-18",
+      "url": "https://zootecnica.it/2026/12/18/importazioni-avicole-ue-mercosur/",
+      "title": {
+        "it": "Pollame dal Mercosur: usata meno della metà delle quote 2026",
+        "es": "Carne aviar del Mercosur: se usó menos de la mitad de los cupos de 2026",
+        "pt": "Carne de frango do Mercosul: usada menos da metade das cotas de 2026"
+      },
+      "summary": {
+        "it": "Secondo il primo monitoraggio della Commissione, dal 1° maggio al 26 ottobre sono entrate nell'UE 4.896 tonnellate di pollame disossato e 2.265 con osso nelle quote Mercosur, di 10.000 tonnellate ciascuna per il 2026. Il Brasile è escluso dal 3 settembre: il 9 dicembre, con l'astensione dell'Italia, non c'è stata maggioranza per riammetterlo e il dossier passa al comitato d'appello a gennaio.",
+        "es": "Según el primer seguimiento de la Comisión, del 1 de mayo al 26 de octubre ingresaron a la UE 4.896 toneladas de carne aviar deshuesada y 2.265 con hueso en los cupos del Mercosur, de 10.000 toneladas cada uno para 2026. Brasil está excluido desde el 3 de septiembre: el 9 de diciembre, con la abstención de Italia, no hubo mayoría para readmitirlo y el caso pasa al comité de apelación en enero.",
+        "pt": "Segundo o primeiro monitoramento da Comissão, de 1º de maio a 26 de outubro entraram na UE 4.896 toneladas de frango desossado e 2.265 com osso nas cotas do Mercosul, de 10.000 toneladas cada uma para 2026. O Brasil está excluído desde 3 de setembro: em 9 de dezembro, com a abstenção da Itália, não houve maioria para readmiti-lo e o caso vai ao comitê de apelação em janeiro."
+      }
+    }
+  ]
+}
