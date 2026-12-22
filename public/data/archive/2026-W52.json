@@ -2,11 +2,11 @@
   "week": "2026-W52",
   "start": "2026-12-21",
   "end": "2026-12-27",
-  "updated": "2026-12-21T07:45:00-03:00",
+  "updated": "2026-12-22T07:15:00-03:00",
   "summary": {
-    "it": "Dal 1° gennaio 2027 scatta un nuovo taglio dei dazi per i prodotti con riduzione graduale previsti dall'accordo UE–Mercosur. Secondo i primi dati della Commissione, le quote di pollame del Mercosur sono state usate per meno della metà. Il Brasile resta escluso dall'export di pollame e miele verso l'UE: il dossier, su cui l'Italia si è astenuta, passa al comitato d'appello a gennaio.",
-    "es": "Desde el 1 de enero de 2027 rige una nueva rebaja arancelaria para los productos con desgravación gradual del acuerdo UE–Mercosur. Según los primeros datos de la Comisión, los cupos de carne aviar del Mercosur se usaron en menos de la mitad. Brasil sigue excluido de exportar carne aviar y miel a la UE: el caso, en el que Italia se abstuvo, pasa al comité de apelación en enero.",
-    "pt": "A partir de 1º de janeiro de 2027 vale um novo corte tarifário para os produtos com desgravação gradual do acordo UE–Mercosul. Segundo os primeiros dados da Comissão, as cotas de frango do Mercosul foram usadas em menos da metade. O Brasil segue excluído da exportação de frango e mel para a UE: o caso, em que a Itália se absteve, vai ao comitê de apelação em janeiro."
+    "it": "Dal 1° gennaio 2027 scatta un nuovo taglio dei dazi per i prodotti con riduzione graduale previsti dall'accordo UE–Mercosur. Secondo i primi dati della Commissione, le quote di pollame del Mercosur sono state usate per meno della metà. Sul blocco UE a pollame e miele brasiliani, su cui l'Italia si è astenuta, il Senato del Brasile chiede al governo misure di reciprocità.",
+    "es": "Desde el 1 de enero de 2027 rige una nueva rebaja arancelaria para los productos con desgravación gradual del acuerdo UE–Mercosur. Según la Comisión, los cupos de carne aviar del Mercosur se usaron en menos de la mitad. Ante el bloqueo de la UE a la carne aviar y la miel de Brasil, en el que Italia se abstuvo, el Senado brasileño pide medidas de reciprocidad.",
+    "pt": "A partir de 1º de janeiro de 2027 vale um novo corte tarifário para os produtos com desgravação gradual do acordo UE–Mercosul. Segundo os primeiros dados da Comissão, as cotas de frango do Mercosul foram usadas em menos da metade. Diante do bloqueio da UE ao frango e ao mel do Brasil, em que a Itália se absteve, o Senado brasileiro pede ao governo medidas de reciprocidade."
   },
   "items": [
     {
@@ -61,6 +61,33 @@
         "it": "Secondo il primo monitoraggio della Commissione, dal 1° maggio al 26 ottobre sono entrate nell'UE 4.896 tonnellate di pollame disossato e 2.265 con osso nelle quote Mercosur, di 10.000 tonnellate ciascuna per il 2026. Il Brasile è escluso dal 3 settembre: il 9 dicembre, con l'astensione dell'Italia, non c'è stata maggioranza per riammetterlo e il dossier passa al comitato d'appello a gennaio.",
         "es": "Según el primer seguimiento de la Comisión, del 1 de mayo al 26 de octubre ingresaron a la UE 4.896 toneladas de carne aviar deshuesada y 2.265 con hueso en los cupos del Mercosur, de 10.000 toneladas cada uno para 2026. Brasil está excluido desde el 3 de septiembre: el 9 de diciembre, con la abstención de Italia, no hubo mayoría para readmitirlo y el caso pasa al comité de apelación en enero.",
         "pt": "Segundo o primeiro monitoramento da Comissão, de 1º de maio a 26 de outubro entraram na UE 4.896 toneladas de frango desossado e 2.265 com osso nas cotas do Mercosul, de 10.000 toneladas cada uma para 2026. O Brasil está excluído desde 3 de setembro: em 9 de dezembro, com a abstenção da Itália, não houve maioria para readmiti-lo e o caso vai ao comitê de apelação em janeiro."
+      }
+    },
+    {
+      "id": "senato-brasile-reciprocita-ue-carne-pollame-miele",
+      "section": "pol",
+      "countries": [
+        "BR",
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
+      "source": "Agência Senado",
+      "date": "2026-12-21",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/21/carne-brasileira-davi-envia-ao-governo-pedido-de-resposta-a-restricoes-da-ue",
+      "title": {
+        "it": "Il Senato brasiliano chiede al governo misure di reciprocità contro le restrizioni UE su carne, pollame e miele",
+        "es": "El Senado de Brasil pide al Gobierno medidas de reciprocidad ante las restricciones de la UE a carne, aves y miel",
+        "pt": "Senado pede ao governo medidas de reciprocidade contra restrições da UE a carne, aves e mel"
+      },
+      "summary": {
+        "it": "Il 21 dicembre il presidente del Senato, Davi Alcolumbre, ha inoltrato alla ministra della Casa Civil, Miriam Belchior, una lettera di Tereza Cristina e altri 11 senatori. Secondo i firmatari, la sospensione dell'export brasiliano verso l'UE ignora valutazioni tecniche favorevoli; chiedono di attivare i meccanismi di riequilibrio dell'accordo interinale UE–Mercosur e di valutare la Legge di reciprocità economica del 2025.",
+        "es": "El 21 de diciembre el presidente del Senado, Davi Alcolumbre, envió a la ministra de la Casa Civil, Miriam Belchior, una carta de Tereza Cristina y otros 11 senadores. Según los firmantes, la suspensión de las exportaciones brasileñas a la UE ignora evaluaciones técnicas favorables; piden activar los mecanismos de reequilibrio del acuerdo interino UE–Mercosur y evaluar la Ley de Reciprocidad Económica de 2025.",
+        "pt": "Em 21 de dezembro, o presidente do Senado, Davi Alcolumbre, encaminhou à ministra da Casa Civil, Miriam Belchior, um ofício de Tereza Cristina e outros 11 senadores. Segundo os signatários, a suspensão das exportações brasileiras para a UE ignora avaliações técnicas favoráveis; eles pedem acionar os mecanismos de reequilíbrio do acordo interino UE–Mercosul e avaliar a Lei de Reciprocidade Econômica de 2025."
       }
     }
   ]
