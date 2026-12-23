@@ -2,11 +2,11 @@
   "week": "2026-W52",
   "start": "2026-12-21",
   "end": "2026-12-27",
-  "updated": "2026-12-22T07:15:00-03:00",
+  "updated": "2026-12-23T07:15:00-03:00",
   "summary": {
-    "it": "Dal 1° gennaio 2027 scatta un nuovo taglio dei dazi per i prodotti con riduzione graduale previsti dall'accordo UE–Mercosur. Secondo i primi dati della Commissione, le quote di pollame del Mercosur sono state usate per meno della metà. Sul blocco UE a pollame e miele brasiliani, su cui l'Italia si è astenuta, il Senato del Brasile chiede al governo misure di reciprocità.",
-    "es": "Desde el 1 de enero de 2027 rige una nueva rebaja arancelaria para los productos con desgravación gradual del acuerdo UE–Mercosur. Según la Comisión, los cupos de carne aviar del Mercosur se usaron en menos de la mitad. Ante el bloqueo de la UE a la carne aviar y la miel de Brasil, en el que Italia se abstuvo, el Senado brasileño pide medidas de reciprocidad.",
-    "pt": "A partir de 1º de janeiro de 2027 vale um novo corte tarifário para os produtos com desgravação gradual do acordo UE–Mercosul. Segundo os primeiros dados da Comissão, as cotas de frango do Mercosul foram usadas em menos da metade. Diante do bloqueio da UE ao frango e ao mel do Brasil, em que a Itália se absteve, o Senado brasileiro pede ao governo medidas de reciprocidade."
+    "it": "Dal 1° gennaio 2027 scatta un nuovo taglio dei dazi previsto dall'accordo UE–Mercosur, mentre le quote di pollame del Mercosur risultano usate per meno della metà. Sul blocco UE a pollame e miele brasiliani, su cui l'Italia si è astenuta, il Senato del Brasile chiede misure di reciprocità. Il ministro Lollobrigida indica la tutela di 54 denominazioni italiane nell'accordo come modello di fronte al Farm Bill USA.",
+    "es": "Desde el 1 de enero de 2027 rige una nueva rebaja arancelaria del acuerdo UE–Mercosur; los cupos de carne aviar del Mercosur se usaron en menos de la mitad. Ante el bloqueo de la UE a la carne aviar y la miel de Brasil, el Senado brasileño pide reciprocidad. Lollobrigida destaca la protección de 54 denominaciones italianas en el acuerdo frente a la Farm Bill de EE. UU.",
+    "pt": "A partir de 1º de janeiro de 2027 vale um novo corte tarifário do acordo UE–Mercosul; as cotas de frango do Mercosul foram usadas em menos da metade. Diante do bloqueio da UE ao frango e ao mel do Brasil, o Senado brasileiro pede reciprocidade. Lollobrigida destaca a proteção de 54 denominações italianas no acordo diante da Farm Bill dos EUA."
   },
   "items": [
     {
@@ -88,6 +88,33 @@
         "it": "Il 21 dicembre il presidente del Senato, Davi Alcolumbre, ha inoltrato alla ministra della Casa Civil, Miriam Belchior, una lettera di Tereza Cristina e altri 11 senatori. Secondo i firmatari, la sospensione dell'export brasiliano verso l'UE ignora valutazioni tecniche favorevoli; chiedono di attivare i meccanismi di riequilibrio dell'accordo interinale UE–Mercosur e di valutare la Legge di reciprocità economica del 2025.",
         "es": "El 21 de diciembre el presidente del Senado, Davi Alcolumbre, envió a la ministra de la Casa Civil, Miriam Belchior, una carta de Tereza Cristina y otros 11 senadores. Según los firmantes, la suspensión de las exportaciones brasileñas a la UE ignora evaluaciones técnicas favorables; piden activar los mecanismos de reequilibrio del acuerdo interino UE–Mercosur y evaluar la Ley de Reciprocidad Económica de 2025.",
         "pt": "Em 21 de dezembro, o presidente do Senado, Davi Alcolumbre, encaminhou à ministra da Casa Civil, Miriam Belchior, um ofício de Tereza Cristina e outros 11 senadores. Segundo os signatários, a suspensão das exportações brasileiras para a UE ignora avaliações técnicas favoráveis; eles pedem acionar os mecanismos de reequilíbrio do acordo interino UE–Mercosul e avaliar a Lei de Reciprocidade Econômica de 2025."
+      }
+    },
+    {
+      "id": "lollobrigida-farm-bill-dop-mercosur",
+      "section": "pol",
+      "countries": [
+        "IT",
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
+      "source": "Teleborsa",
+      "date": "2026-12-22",
+      "url": "https://www.teleborsa.it/News/2026/12/22/farm-bill-lollobrigida-nessun-allarme-immediato-ma-l-europa-rafforzi-la-tutela-delle-eccellenze-agroalimentari-27.html",
+      "title": {
+        "it": "Lollobrigida sul Farm Bill USA: l'accordo con il Mercosur tutela 54 denominazioni italiane",
+        "es": "Lollobrigida ante la Farm Bill de EE. UU.: el acuerdo con el Mercosur protege 54 denominaciones italianas",
+        "pt": "Lollobrigida sobre a Farm Bill dos EUA: o acordo com o Mercosul protege 54 denominações italianas"
+      },
+      "summary": {
+        "it": "In un'intervista a La Stampa, il ministro dell'Agricoltura Francesco Lollobrigida afferma che il Farm Bill statunitense, con 545 milioni di dollari per promuovere i prodotti USA nei paesi terzi, non ha effetti immediati per l'Italia ma chiede all'UE una tutela commerciale più forte. Secondo il ministro, l'accordo UE–Mercosur, che protegge 54 denominazioni italiane su oltre 200 europee, è un segnale incoraggiante.",
+        "es": "En una entrevista con La Stampa, el ministro de Agricultura Francesco Lollobrigida sostiene que la Farm Bill de EE. UU., con 545 millones de dólares para promover productos estadounidenses en terceros países, no tiene efectos inmediatos para Italia, pero pide a la UE una protección comercial más fuerte. Según el ministro, el acuerdo UE–Mercosur, que protege 54 denominaciones italianas de más de 200 europeas, es una señal alentadora.",
+        "pt": "Em entrevista ao La Stampa, o ministro da Agricultura Francesco Lollobrigida afirma que a Farm Bill dos EUA, com 545 milhões de dólares para promover produtos americanos em países terceiros, não tem efeitos imediatos para a Itália, mas pede à UE uma proteção comercial mais forte. Segundo o ministro, o acordo UE–Mercosul, que protege 54 denominações italianas entre mais de 200 europeias, é um sinal encorajador."
       }
     }
   ]
