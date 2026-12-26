@@ -2,11 +2,11 @@
   "week": "2026-W52",
   "start": "2026-12-21",
   "end": "2026-12-27",
-  "updated": "2026-12-25T07:15:00-03:00",
+  "updated": "2026-12-26T07:15:00-03:00",
   "summary": {
-    "it": "Dal 1° gennaio 2027 scatta un nuovo taglio dei dazi previsto dall'accordo UE–Mercosur, mentre le quote di pollame del Mercosur risultano usate per meno della metà. Sul blocco UE a pollame e miele brasiliani, su cui l'Italia si è astenuta, il Senato del Brasile chiede misure di reciprocità. Il ministro Lollobrigida indica la tutela di 54 denominazioni italiane nell'accordo come modello di fronte al Farm Bill USA.",
-    "es": "Desde el 1 de enero de 2027 rige una nueva rebaja arancelaria del acuerdo UE–Mercosur; los cupos de carne aviar del Mercosur se usaron en menos de la mitad. Ante el bloqueo de la UE a la carne aviar y la miel de Brasil, el Senado brasileño pide reciprocidad. Lollobrigida destaca la protección de 54 denominaciones italianas en el acuerdo frente a la Farm Bill de EE. UU.",
-    "pt": "A partir de 1º de janeiro de 2027 vale um novo corte tarifário do acordo UE–Mercosul; as cotas de frango do Mercosul foram usadas em menos da metade. Diante do bloqueio da UE ao frango e ao mel do Brasil, o Senado brasileiro pede reciprocidade. Lollobrigida destaca a proteção de 54 denominações italianas no acordo diante da Farm Bill dos EUA."
+    "it": "Dal 1° gennaio 2027 scatta un nuovo taglio dei dazi UE–Mercosur; l'export agroindustriale argentino verso l'UE è salito del 21% e il Brasile stima 2,5 miliardi di reais di minor gettito nel 2027. Sul blocco UE a pollame e miele brasiliani, con l'astensione italiana, il Senato del Brasile chiede reciprocità. Lollobrigida cita le 54 denominazioni italiane tutelate come modello di fronte al Farm Bill USA.",
+    "es": "Desde el 1 de enero de 2027 rige una nueva rebaja arancelaria UE–Mercosur; la exportación agroindustrial argentina a la UE subió 21% y Brasil estima 2.500 millones de reales menos de recaudación en 2027. Ante el bloqueo de la UE a aves y miel de Brasil, con abstención italiana, el Senado brasileño pide reciprocidad. Lollobrigida destaca las 54 denominaciones italianas protegidas frente a la Farm Bill de EE. UU.",
+    "pt": "A partir de 1º de janeiro de 2027 vale um novo corte tarifário UE–Mercosul; a exportação agroindustrial argentina para a UE subiu 21% e o Brasil estima R$ 2,5 bilhões a menos de arrecadação em 2027. Diante do bloqueio da UE a frango e mel do Brasil, com abstenção italiana, o Senado brasileiro pede reciprocidade. Lollobrigida destaca as 54 denominações italianas protegidas diante da Farm Bill dos EUA."
   },
   "items": [
     {
@@ -115,6 +115,56 @@
         "it": "In un'intervista a La Stampa, il ministro dell'Agricoltura Francesco Lollobrigida afferma che il Farm Bill statunitense, con 545 milioni di dollari per promuovere i prodotti USA nei paesi terzi, non ha effetti immediati per l'Italia ma chiede all'UE una tutela commerciale più forte. Secondo il ministro, l'accordo UE–Mercosur, che protegge 54 denominazioni italiane su oltre 200 europee, è un segnale incoraggiante.",
         "es": "En una entrevista con La Stampa, el ministro de Agricultura Francesco Lollobrigida sostiene que la Farm Bill de EE. UU., con 545 millones de dólares para promover productos estadounidenses en terceros países, no tiene efectos inmediatos para Italia, pero pide a la UE una protección comercial más fuerte. Según el ministro, el acuerdo UE–Mercosur, que protege 54 denominaciones italianas de más de 200 europeas, es una señal alentadora.",
         "pt": "Em entrevista ao La Stampa, o ministro da Agricultura Francesco Lollobrigida afirma que a Farm Bill dos EUA, com 545 milhões de dólares para promover produtos americanos em países terceiros, não tem efeitos imediatos para a Itália, mas pede à UE uma proteção comercial mais forte. Segundo o ministro, o acordo UE–Mercosul, que protege 54 denominações italianas entre mais de 200 europeias, é um sinal encorajador."
+      }
+    },
+    {
+      "id": "argentina-sette-mesi-accordo-ue-mercosur-bilancio",
+      "section": "eco",
+      "lead": false,
+      "countries": [
+        "AR",
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [],
+      "source": "Escenario Mundial",
+      "date": "2026-12-25",
+      "url": "https://www.escenariomundial.com/2026/12/25/siete-meses-del-acuerdo-mercosur-ue-que-gano-la-argentina-que-sectores-enfrentan-riesgos-y-que-falta",
+      "title": {
+        "it": "Sette mesi di accordo UE–Mercosur: export agroindustriale argentino verso l'UE +21%",
+        "es": "Siete meses del acuerdo UE–Mercosur: la exportación agroindustrial argentina a la UE sube 21%",
+        "pt": "Sete meses de acordo UE–Mercosul: exportação agroindustrial argentina para a UE sobe 21%"
+      },
+      "summary": {
+        "it": "Secondo la Secretaría de Agricultura, tra maggio e agosto 2026 l'export agroindustriale argentino verso l'UE ha raggiunto 1.922 milioni di dollari, +21% rispetto alla media dei tre anni precedenti; +44% per i prodotti con nuovi tagli tariffari. Crescono pesca, carne bovina e agrumi; la quota iniziale di miele è usata oltre il 70%. Il bilancio segnala rischi di concorrenza per auto, componentistica, tessile e calzature, senza perdite di produzione finora documentate.",
+        "es": "Según la Secretaría de Agricultura, entre mayo y agosto de 2026 las exportaciones agroindustriales argentinas a la UE sumaron 1.922 millones de dólares, 21% más que el promedio de los tres años previos; 44% más en los productos con nuevas rebajas. Lideran pesca, carne vacuna y cítricos; el cupo inicial de miel ya se usó en más del 70%. El balance advierte riesgos para autos, autopartes, textiles y calzado, sin pérdidas comprobadas hasta ahora.",
+        "pt": "Segundo a Secretaría de Agricultura, entre maio e agosto de 2026 as exportações agroindustriais argentinas para a UE somaram US$ 1,922 bilhão, 21% acima da média dos três anos anteriores; 44% a mais nos produtos com novos cortes tarifários. Pesca, carne bovina e cítricos lideram; a cota inicial de mel já foi usada em mais de 70%. O balanço aponta riscos para automóveis, autopeças, têxteis e calçados, sem perdas comprovadas até agora."
+      }
+    },
+    {
+      "id": "camara-brasil-retrospettiva-2026-accordo-ue-mercosur-gettito",
+      "section": "pol",
+      "lead": false,
+      "countries": [
+        "BR",
+        "UE"
+      ],
+      "sectors": [],
+      "tags": [],
+      "source": "Agência Câmara (via Tribuna do Sertão)",
+      "date": "2026-12-23",
+      "url": "https://www.tribunadosertao.com.br/geral/2026/12/23/1051693-retrospectiva-2026-camara-aprova-acordo-mercosul-ue-ajuste-fiscal-gas-do-povo-e-desenrola-30",
+      "title": {
+        "it": "Brasile, il bilancio 2026 della Camera: l'accordo UE–Mercosur costerà 2,5 miliardi di reais di dazi nel 2027",
+        "es": "Brasil, balance 2026 de la Cámara: el acuerdo UE–Mercosur restará 2.500 millones de reales en aranceles en 2027",
+        "pt": "Retrospectiva 2026 da Câmara: acordo UE–Mercosul reduz arrecadação de imposto de importação em R$ 2,5 bi em 2027"
+      },
+      "summary": {
+        "it": "Nella retrospettiva di fine anno, la Camera dei deputati brasiliana ricorda l'approvazione dell'accordo commerciale provvisorio UE–Mercosur (PDL 41/26, Decreto legislativo 14/26, relatore Marcos Pereira). Secondo il governo, il minor gettito dei dazi d'importazione è stimato in 683 milioni di reais nel 2026, 2,5 miliardi nel 2027 e 3,7 miliardi nel 2028. Alcuni tagli si estendono fino a 18 anni e sono previste possibili salvaguardie.",
+        "es": "En su balance de fin de año, la Cámara de Diputados de Brasil recuerda la aprobación del acuerdo comercial provisional UE–Mercosur (PDL 41/26, Decreto Legislativo 14/26, relator Marcos Pereira). Según el Gobierno, la menor recaudación por aranceles de importación se estima en 683 millones de reales en 2026, 2.500 millones en 2027 y 3.700 millones en 2028. Algunas rebajas se extienden hasta 18 años y se prevén posibles salvaguardias.",
+        "pt": "Na retrospectiva de fim de ano, a Câmara dos Deputados lembra a aprovação do acordo comercial provisório UE–Mercosul (PDL 41/26, Decreto Legislativo 14/26, relator Marcos Pereira). Segundo o governo, a perda de arrecadação com imposto de importação é estimada em R$ 683 milhões em 2026, R$ 2,5 bilhões em 2027 e R$ 3,7 bilhões em 2028. Algumas desgravações chegam a 18 anos e podem ser aprovadas salvaguardas."
       }
     }
   ]
