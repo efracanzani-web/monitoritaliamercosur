@@ -2,11 +2,11 @@
   "week": "2026-W52",
   "start": "2026-12-21",
   "end": "2026-12-27",
-  "updated": "2026-12-26T07:15:00-03:00",
+  "updated": "2026-12-27T07:15:00-03:00",
   "summary": {
-    "it": "Dal 1° gennaio 2027 scatta un nuovo taglio dei dazi UE–Mercosur; l'export agroindustriale argentino verso l'UE è salito del 21% e il Brasile stima 2,5 miliardi di reais di minor gettito nel 2027. Sul blocco UE a pollame e miele brasiliani, con l'astensione italiana, il Senato del Brasile chiede reciprocità. Lollobrigida cita le 54 denominazioni italiane tutelate come modello di fronte al Farm Bill USA.",
-    "es": "Desde el 1 de enero de 2027 rige una nueva rebaja arancelaria UE–Mercosur; la exportación agroindustrial argentina a la UE subió 21% y Brasil estima 2.500 millones de reales menos de recaudación en 2027. Ante el bloqueo de la UE a aves y miel de Brasil, con abstención italiana, el Senado brasileño pide reciprocidad. Lollobrigida destaca las 54 denominaciones italianas protegidas frente a la Farm Bill de EE. UU.",
-    "pt": "A partir de 1º de janeiro de 2027 vale um novo corte tarifário UE–Mercosul; a exportação agroindustrial argentina para a UE subiu 21% e o Brasil estima R$ 2,5 bilhões a menos de arrecadação em 2027. Diante do bloqueio da UE a frango e mel do Brasil, com abstenção italiana, o Senado brasileiro pede reciprocidade. Lollobrigida destaca as 54 denominações italianas protegidas diante da Farm Bill dos EUA."
+    "it": "Dal 1° gennaio 2027 scatta un nuovo taglio dei dazi UE–Mercosur; l'export agroindustriale argentino verso l'UE è salito del 21% e il Brasile stima 2,5 miliardi di reais di minor gettito nel 2027. Sul blocco UE a pollame e miele brasiliani, con l'astensione italiana, il Senato del Brasile chiede reciprocità. Con la Farm Bill USA, Lollobrigida richiama le 54 denominazioni italiane tutelate dall'accordo, che il Brasile ha accettato.",
+    "es": "Desde el 1 de enero de 2027 rige una nueva rebaja arancelaria UE–Mercosur; la exportación agroindustrial argentina a la UE subió 21% y Brasil estima 2.500 millones de reales menos de recaudación en 2027. Ante el bloqueo de la UE a aves y miel de Brasil, con abstención italiana, el Senado brasileño pide reciprocidad. Frente a la Farm Bill, Lollobrigida destaca las 54 denominaciones italianas protegidas por el acuerdo.",
+    "pt": "A partir de 1º de janeiro de 2027 vale um novo corte tarifário UE–Mercosul; a exportação agroindustrial argentina para a UE subiu 21% e o Brasil estima R$ 2,5 bilhões a menos de arrecadação em 2027. Diante do bloqueio da UE a frango e mel do Brasil, com abstenção italiana, o Senado pede reciprocidade. Diante da Farm Bill, Lollobrigida destaca as 54 denominações italianas protegidas pelo acordo."
   },
   "items": [
     {
@@ -165,6 +165,57 @@
         "it": "Nella retrospettiva di fine anno, la Camera dei deputati brasiliana ricorda l'approvazione dell'accordo commerciale provvisorio UE–Mercosur (PDL 41/26, Decreto legislativo 14/26, relatore Marcos Pereira). Secondo il governo, il minor gettito dei dazi d'importazione è stimato in 683 milioni di reais nel 2026, 2,5 miliardi nel 2027 e 3,7 miliardi nel 2028. Alcuni tagli si estendono fino a 18 anni e sono previste possibili salvaguardie.",
         "es": "En su balance de fin de año, la Cámara de Diputados de Brasil recuerda la aprobación del acuerdo comercial provisional UE–Mercosur (PDL 41/26, Decreto Legislativo 14/26, relator Marcos Pereira). Según el Gobierno, la menor recaudación por aranceles de importación se estima en 683 millones de reales en 2026, 2.500 millones en 2027 y 3.700 millones en 2028. Algunas rebajas se extienden hasta 18 años y se prevén posibles salvaguardias.",
         "pt": "Na retrospectiva de fim de ano, a Câmara dos Deputados lembra a aprovação do acordo comercial provisório UE–Mercosul (PDL 41/26, Decreto Legislativo 14/26, relator Marcos Pereira). Segundo o governo, a perda de arrecadação com imposto de importação é estimada em R$ 683 milhões em 2026, R$ 2,5 bilhões em 2027 e R$ 3,7 bilhões em 2028. Algumas desgravações chegam a 18 anos e podem ser aprovadas salvaguardas."
+      }
+    },
+    {
+      "id": "farm-bill-usa-nomi-formaggi-brasile-mercosur",
+      "section": "pol",
+      "countries": [
+        "BR",
+        "UE",
+        "IT"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
+      "source": "TV Sim Brasil",
+      "date": "2026-12-26",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/26/eua-liberam-nomes-queijo-europeu-brasil-rejeitou-mesmo-pedido",
+      "title": {
+        "it": "Farm Bill USA e formaggi europei: il Brasile ha accettato nell'accordo con l'UE le tutele che aveva negato a Washington",
+        "es": "Farm Bill de EE. UU. y quesos europeos: Brasil aceptó en el acuerdo con la UE las protecciones que negó a Washington",
+        "pt": "Farm Bill dos EUA e queijos europeus: Brasil aceitou no acordo com a UE as proteções que negou a Washington"
+      },
+      "summary": {
+        "it": "La Farm Bill firmata da Trump consente ai produttori statunitensi di usare almeno 53 denominazioni alimentari europee, tra cui parmigiano, asiago e provolone. Nell'ottobre 2025 il Brasile aveva respinto una richiesta USA analoga, mentre nell'accordo UE–Mercosur, in vigore da maggio, ha accettato limiti sull'uso di nomi come parmesão, gorgonzola, fontina e grana, salvo per i produttori già attivi prima della firma.",
+        "es": "La Farm Bill firmada por Trump permite a los productores estadounidenses usar al menos 53 denominaciones alimentarias europeas, entre ellas parmesano, asiago y provolone. En octubre de 2025 Brasil había rechazado un pedido similar de EE. UU., mientras que en el acuerdo UE–Mercosur, vigente desde mayo, aceptó límites al uso de nombres como parmesão, gorgonzola, fontina y grana, salvo para los productores activos antes de la firma.",
+        "pt": "A Farm Bill assinada por Trump permite aos produtores norte-americanos usar ao menos 53 denominações alimentares europeias, entre elas parmesão, asiago e provolone. Em outubro de 2025 o Brasil rejeitou um pedido semelhante dos EUA, enquanto no acordo UE–Mercosul, em vigor desde maio, aceitou limites ao uso de nomes como parmesão, gorgonzola, fontina e grana, exceto para produtores ativos antes da assinatura."
+      }
+    },
+    {
+      "id": "alckmin-rafforzare-mercosur-accordo-ue",
+      "section": "pol",
+      "countries": [
+        "BR",
+        "AR",
+        "UE"
+      ],
+      "tags": [],
+      "source": "Estadão Conteúdo / Terra Brasil Notícias",
+      "date": "2026-12-26",
+      "url": "https://terrabrasilnoticias.com/2026/12/alckmin-defende-fortalecer-o-mercosul-apesar-de-divergencias-no-bloco-diz-estadao/",
+      "title": {
+        "it": "Alckmin difende il Mercosur unito e cita l'accordo con l'UE: export del blocco verso l'Europa +27%",
+        "es": "Alckmin defiende un Mercosur unido y cita el acuerdo con la UE: exportaciones del bloque a Europa +27%",
+        "pt": "Alckmin defende Mercosul unido e cita acordo com a UE: exportações do bloco à Europa +27%"
+      },
+      "summary": {
+        "it": "Il vicepresidente brasiliano Geraldo Alckmin ha sostenuto il rafforzamento del Mercosur e del commercio interno al blocco, indicando l'accordo con l'UE come esempio: secondo il Mercosur, l'export verso l'Europa è cresciuto del 27% dall'avvio. Al vertice di Montevideo del 4 dicembre Lula aveva criticato i negoziati separati, mentre Milei aveva contestato l'obbligo di accordi congiunti. L'Argentina presiede il blocco nel primo semestre 2027.",
+        "es": "El vicepresidente brasileño Geraldo Alckmin defendió fortalecer el Mercosur y el comercio intrabloque, y citó como ejemplo el acuerdo con la UE: según el Mercosur, las exportaciones a Europa crecieron 27% desde su inicio. En la cumbre de Montevideo del 4 de diciembre Lula criticó las negociaciones por separado, y Milei cuestionó que todos los acuerdos deban ser conjuntos. Argentina preside el bloque en el primer semestre de 2027.",
+        "pt": "O vice-presidente Geraldo Alckmin defendeu fortalecer o Mercosul e o comércio intrabloco, citando como exemplo o acordo com a UE: segundo o Mercosul, as exportações para a Europa cresceram 27% desde o início. Na cúpula de Montevidéu, em 4 de dezembro, Lula criticou negociações separadas, e Milei questionou que todos os acordos devam ser conjuntos. A Argentina preside o bloco no primeiro semestre de 2027."
       }
     }
   ]
