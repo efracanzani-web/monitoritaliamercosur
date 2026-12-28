@@ -1,4 +1,25 @@
 {
-  "updated": "2026-12-19",
-  "events": []
+  "updated": "2026-12-28",
+  "events": [
+    {
+      "date": "2026-12-30",
+      "title": {
+        "it": "Entra in applicazione il regolamento UE sulla deforestazione (EUDR) per medie e grandi imprese",
+        "es": "Empieza a aplicarse el reglamento de la UE contra la deforestación (EUDR) para medianas y grandes empresas",
+        "pt": "Começa a aplicação do regulamento da UE contra o desmatamento (EUDR) para médias e grandes empresas"
+      },
+      "place": "UE",
+      "url": "https://conjur.com.br/2026-dez-27/as-vesperas-do-eudr-o-que-muda-para-o-produtor-brasileiro-a-partir-de-30-de-dezembro-de-2026/"
+    },
+    {
+      "date": "2027-01-01",
+      "title": {
+        "it": "Seconda riduzione tariffaria dell'accordo UE–Mercosur e nuove quote annuali 2027",
+        "es": "Segunda rebaja arancelaria del acuerdo UE–Mercosur y nuevas cuotas anuales 2027",
+        "pt": "Segunda redução tarifária do acordo UE–Mercosul e novas cotas anuais de 2027"
+      },
+      "place": "UE – Mercosur",
+      "url": "https://atlaspublico.com.br/noticias/secex-fixa-cotas-de-exportacao-de-2027-do-mercosul-para-a-113787"
+    }
+  ]
 }
