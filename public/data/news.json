@@ -2,11 +2,11 @@
   "week": "2026-W53",
   "start": "2026-12-28",
   "end": "2027-01-03",
-  "updated": "2026-12-28T07:40:00-03:00",
+  "updated": "2026-12-29T07:45:00-03:00",
   "summary": {
-    "it": "Dal 1° gennaio 2027 il Brasile applica le quote di export verso l'UE fissate dalla Secex: 333.333 tonnellate di mais e sorgo e 150.000 di etanolo a dazio zero. Il 30 dicembre entra in vigore il regolamento UE sulla deforestazione, che riguarda anche prodotti con preferenze Mercosur. Il Brasile offre agli esportatori uno strumento gratuito di tracciabilità.",
-    "es": "Desde el 1 de enero de 2027 Brasil aplica las cuotas de exportación a la UE fijadas por la Secex: 333.333 toneladas de maíz y sorgo y 150.000 de etanol con arancel cero. El 30 de diciembre empieza a regir el reglamento de la UE contra la deforestación, que alcanza también a productos con preferencias del Mercosur. Brasil ofrece a los exportadores una herramienta gratuita de trazabilidad.",
-    "pt": "A partir de 1º de janeiro de 2027 o Brasil aplica as cotas de exportação para a UE fixadas pela Secex: 333.333 toneladas de milho e sorgo e 150.000 de etanol com tarifa zero. Em 30 de dezembro passa a valer o regulamento da UE contra o desmatamento, que alcança também produtos com preferências do Mercosul. O Brasil oferece aos exportadores uma ferramenta gratuita de rastreabilidade."
+    "it": "Dal 1° gennaio 2027 il Brasile applica le quote di export verso l'UE fissate dalla Secex, tra cui 333.333 tonnellate di mais e sorgo a dazio zero. Il 30 dicembre entra in vigore il regolamento UE sulla deforestazione, che riguarda anche prodotti con preferenze Mercosur. A novembre l'import italiano dai paesi Mercosur è cresciuto del 75,6% su base annua, secondo l'Istat.",
+    "es": "Desde el 1 de enero de 2027 Brasil aplica las cuotas de exportación a la UE fijadas por la Secex, entre ellas 333.333 toneladas de maíz y sorgo con arancel cero. El 30 de diciembre empieza a regir el reglamento de la UE contra la deforestación, que alcanza también a productos con preferencias del Mercosur. En noviembre la importación italiana desde el Mercosur creció 75,6% interanual, según el Istat.",
+    "pt": "A partir de 1º de janeiro de 2027 o Brasil aplica as cotas de exportação para a UE fixadas pela Secex, entre elas 333.333 toneladas de milho e sorgo com tarifa zero. Em 30 de dezembro passa a valer o regulamento da UE contra o desmatamento, que alcança também produtos com preferências do Mercosul. Em novembro a importação italiana do Mercosul cresceu 75,6% em um ano, segundo o Istat."
   },
   "items": [
     {
@@ -33,6 +33,56 @@
         "it": "La Portaria n. 559 della Secex, pubblicata il 22 dicembre, stabilisce le quote 2027 dell'accordo interinale UE–Mercosur, in vigore dal 1° gennaio. Le più ampie sono 333.333 tonnellate di mais e sorgo e 150.000 di etanolo industriale a dazio zero, con un limite di 7.000 tonnellate per operazione. Sono coperti anche carne bovina, suina e avicola, formaggi, riso, zucchero, miele e aglio.",
         "es": "La Portaria n.º 559 de la Secex, publicada el 22 de diciembre, fija las cuotas de 2027 del acuerdo interino UE–Mercosur, vigentes desde el 1 de enero. Las mayores son 333.333 toneladas de maíz y sorgo y 150.000 de etanol industrial con arancel cero, con un límite de 7.000 toneladas por operación. También abarca carne bovina, porcina y aviar, quesos, arroz, azúcar, miel y ajo.",
         "pt": "A Portaria nº 559 da Secex, publicada em 22 de dezembro, fixa as cotas de 2027 do acordo interino UE–Mercosul, válidas a partir de 1º de janeiro. As maiores são 333.333 toneladas de milho e sorgo e 150.000 de etanol industrial com tarifa zero, com limite de 7.000 toneladas por operação. Também abrange carne bovina, suína e de aves, queijos, arroz, açúcar, mel e alho."
+      }
+    },
+    {
+      "id": "istat-extra-ue-novembre-2026-import-mercosur",
+      "section": "eco",
+      "countries": [
+        "IT",
+        "BR",
+        "AR",
+        "UY",
+        "PY"
+      ],
+      "sectors": [],
+      "tags": [],
+      "source": "Agenzia Nova",
+      "date": "2026-12-23",
+      "url": "https://www.agenzianova.com/news/istat-avanzo-commerciale-extra-ue-a-44-miliardi-a-novembre/",
+      "title": {
+        "it": "Istat, a novembre l'import italiano dai paesi Mercosur cresce del 75,6%",
+        "es": "Istat: en noviembre la importación italiana desde el Mercosur crece 75,6%",
+        "pt": "Istat: em novembro a importação italiana do Mercosul cresce 75,6%"
+      },
+      "summary": {
+        "it": "Secondo i dati Istat sul commercio extra UE di novembre 2026, gli acquisti dai paesi Mercosur sono cresciuti del 75,6% su base annua, l'aumento più forte tra i principali partner. L'avanzo commerciale dell'Italia con i paesi extra UE è sceso a 4.407 milioni di euro, contro 6.768 milioni di un anno prima, per effetto del deficit energetico. Il dato sull'export verso il Mercosur non è riportato.",
+        "es": "Según los datos del Istat sobre el comercio extra UE de noviembre de 2026, las compras a los países del Mercosur crecieron 75,6% interanual, el mayor aumento entre los principales socios. El superávit comercial de Italia con los países extra UE bajó a 4.407 millones de euros, frente a 6.768 millones un año antes, por el déficit energético. El dato de exportación al Mercosur no se informa.",
+        "pt": "Segundo os dados do Istat sobre o comércio extra UE de novembro de 2026, as compras dos países do Mercosul cresceram 75,6% em relação ao ano anterior, o maior aumento entre os principais parceiros. O superávit comercial da Itália com países fora da UE caiu para 4.407 milhões de euros, ante 6.768 milhões um ano antes, devido ao déficit energético. O dado de exportação ao Mercosul não é informado."
+      }
+    },
+    {
+      "id": "huffpost-lite-brasile-argentina-accordo-mercosur",
+      "section": "ana",
+      "countries": [
+        "UE",
+        "BR",
+        "AR"
+      ],
+      "sectors": [],
+      "tags": [],
+      "source": "HuffPost Italia",
+      "date": "2026-12-28",
+      "url": "https://www.huffingtonpost.it/economia/2026/12/28/news/lue_in_mezzo_a_una_lite_sudamericana_dopo_5_mesi_il_patto_col_mercosur_gia_traballa-23801355/",
+      "title": {
+        "it": "HuffPost: le divisioni tra Brasile e Argentina mettono alla prova l'accordo UE–Mercosur",
+        "es": "HuffPost: las divisiones entre Brasil y Argentina ponen a prueba el acuerdo UE–Mercosur",
+        "pt": "HuffPost: as divisões entre Brasil e Argentina põem à prova o acordo UE–Mercosul"
+      },
+      "summary": {
+        "it": "Secondo HuffPost Italia, il contrasto tra Brasile e Argentina rischia di indebolire l'accordo UE–Mercosur pochi mesi dopo la sua entrata in vigore. Al vertice di Montevideo del 4 dicembre Lula ha difeso l'approccio comune del blocco, mentre Milei ha chiesto che i membri possano negoziare con paesi terzi senza il consenso dei partner. L'articolo ricorda anche i dubbi giuridici e le preoccupazioni del settore agricolo.",
+        "es": "Según HuffPost Italia, el enfrentamiento entre Brasil y Argentina puede debilitar el acuerdo UE–Mercosur pocos meses después de su entrada en vigor. En la cumbre de Montevideo del 4 de diciembre Lula defendió el enfoque común del bloque, mientras Milei pidió que los miembros puedan negociar con terceros países sin el consentimiento de los socios. El artículo recuerda además las dudas jurídicas y las preocupaciones del sector agrícola.",
+        "pt": "Segundo o HuffPost Italia, o embate entre Brasil e Argentina pode enfraquecer o acordo UE–Mercosul poucos meses após sua entrada em vigor. Na cúpula de Montevidéu de 4 de dezembro, Lula defendeu a abordagem comum do bloco, enquanto Milei pediu que os membros possam negociar com terceiros países sem o consentimento dos parceiros. O artigo lembra ainda as dúvidas jurídicas e as preocupações do setor agrícola."
       }
     },
     {
