@@ -2,11 +2,11 @@
  "week": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-30T07:45:00-03:00",
+ "updated": "2026-12-31T07:30:00-03:00",
  "summary": {
-  "it": "Il Brasile ha avviato la procedura di reciprocità contro il blocco Ue su pollame e miele; il comitato d'appello Ue deciderà a gennaio. Dal 30 dicembre si applica il regolamento Ue sulla deforestazione, che riguarda circa 18 miliardi di dollari di export brasiliano. Dal 1° gennaio 2027 valgono le quote brasiliane fissate dalla Secex; a novembre l'import italiano dal Mercosur è cresciuto del 75,6%.",
-  "es": "Brasil inició el proceso de reciprocidad contra el veto de la UE a su pollo y su miel; la UE decidirá la apelación en enero. Desde el 30 de diciembre rige la norma europea contra la deforestación, que alcanza unos 18.000 millones de dólares de exportaciones brasileñas. Desde 2027 se aplican las cuotas fijadas por la Secex; en noviembre la importación italiana desde el Mercosur creció 75,6%.",
-  "pt": "O Brasil iniciou o processo de reciprocidade contra o veto da UE a frango e mel; a UE decide a apelação em janeiro. Desde 30 de dezembro vale o regulamento europeu contra o desmatamento, que alcança cerca de US$ 18 bilhões em exportações brasileiras. Em 2027 valem as cotas fixadas pela Secex; em novembro a importação italiana do Mercosul cresceu 75,6%."
+  "it": "Il Brasile ha avviato la procedura di reciprocità contro il blocco Ue su pollame e miele; tra le opzioni figurano controlli su latticini, vini e olio d'oliva europei. Dal 30 dicembre si applica l'Eudr e l'Argentina punta sulla tracciabilità Visec. Dal 1° gennaio 2027 valgono le nuove quote; a novembre l'import italiano dal Mercosur è cresciuto del 75,6%.",
+  "es": "Brasil inició el proceso de reciprocidad contra el veto de la UE a su pollo y su miel; entre las opciones figuran controles a lácteos, vinos y aceite de oliva europeos. Desde el 30 de diciembre rige la EUDR y Argentina apuesta a la trazabilidad Visec. Desde 2027 rigen las nuevas cuotas; en noviembre la importación italiana desde el Mercosur creció 75,6%.",
+  "pt": "O Brasil iniciou o processo de reciprocidade contra o veto da UE a frango e mel; entre as opções estão controles sobre lácteos, vinhos e azeite europeus. Desde 30 de dezembro vale a EUDR e a Argentina aposta na rastreabilidade Visec. Em 2027 valem as novas cotas; em novembro a importação italiana do Mercosul cresceu 75,6%."
  },
  "items": [
   {
@@ -63,6 +63,89 @@
     "it": "Da oggi caffè, soia, cacao, olio di palma, carne bovina, gomma e legno importati nell'Ue devono provenire da terreni non deforestati dopo il 2020; le grandi e medie imprese presentano dichiarazioni con coordinate dei lotti, le piccole entro il 30 giugno 2027. Secondo l'articolo la norma riguarda circa 18 miliardi di dollari di export brasiliano; un'associazione di produttori di San Paolo afferma che i piccoli coltivatori non sono pronti.",
     "es": "Desde hoy café, soja, cacao, aceite de palma, carne vacuna, caucho y madera que ingresen a la UE deben provenir de tierras no deforestadas después de 2020; las empresas grandes y medianas declaran las coordenadas de los lotes, las pequeñas desde el 30 de junio de 2027. Según el artículo, la norma alcanza unos 18.000 millones de dólares de exportaciones brasileñas; productores de San Pablo afirman que los pequeños no están listos.",
     "pt": "A partir de hoje café, soja, cacau, óleo de palma, carne bovina, borracha e madeira importados pela UE devem vir de áreas não desmatadas após 2020; grandes e médias empresas apresentam declarações com coordenadas dos lotes, as pequenas até 30 de junho de 2027. Segundo o artigo, a regra alcança cerca de US$ 18 bilhões em exportações brasileiras; uma associação de produtores de São Paulo afirma que os pequenos não estão prontos."
+   }
+  },
+  {
+   "id": "brasile-reciprocita-ue-latticini-vino-olio",
+   "section": "pol",
+   "countries": [
+    "BR",
+    "UE",
+    "IT"
+   ],
+   "sectors": [
+    "agro"
+   ],
+   "tags": [
+    "normas"
+   ],
+   "source": "CNN Brasil",
+   "date": "2026-12-29",
+   "url": "https://www.cnnbrasil.com.br/blogs/isadora-camargo/agro/brasil-endurece-resposta-a-uniao-europeia-apos-pressao-do-agro-contra-protecionismo/",
+   "title": {
+    "it": "Reciprocità del Brasile verso l'Ue: tra le opzioni controlli più severi su latticini, vino e olio d'oliva",
+    "es": "Reciprocidad de Brasil ante la UE: entre las opciones, controles más estrictos a lácteos, vinos y aceite de oliva",
+    "pt": "Reciprocidade do Brasil contra a UE: entre as opções, controles mais rígidos sobre lácteos, vinhos e azeite"
+   },
+   "summary": {
+    "it": "Secondo CNN Brasil, la richiesta di contromisure presentata il 28 dicembre al comitato interministeriale del MDIC non indica ancora misure concrete contro prodotti europei; tra le opzioni discusse ci sono audit e controlli più stretti su latticini, vini e olio d'oliva dell'Ue. Il presidente dell'ABPA, Ricardo Santin, aveva detto che il Brasile non resterà in silenzio, mentre la senatrice Tereza Cristina ha chiesto di attivare la reciprocità.",
+    "es": "Según CNN Brasil, el pedido de contramedidas presentado el 28 de diciembre al comité interministerial del MDIC todavía no fija medidas concretas contra productos europeos; entre las opciones analizadas figuran auditorías y controles más estrictos a lácteos, vinos y aceite de oliva de la UE. El presidente de ABPA, Ricardo Santin, había advertido que Brasil no se quedará callado, y la senadora Tereza Cristina pidió activar la reciprocidad.",
+    "pt": "Segundo a CNN Brasil, o pedido de contramedidas apresentado em 28 de dezembro ao comitê interministerial do MDIC ainda não define medidas concretas contra produtos europeus; entre as opções discutidas estão auditorias e controles mais rígidos sobre lácteos, vinhos e azeite da UE. O presidente da ABPA, Ricardo Santin, disse que o Brasil não ficará quieto, e a senadora Tereza Cristina pediu o acionamento da reciprocidade."
+   }
+  },
+  {
+   "id": "carne-argentina-uruguay-ue-hilton-2027",
+   "section": "eco",
+   "countries": [
+    "AR",
+    "UY",
+    "BR",
+    "UE"
+   ],
+   "sectors": [
+    "agro"
+   ],
+   "tags": [],
+   "source": "Noticias de Campo",
+   "date": "2026-12-30",
+   "url": "https://www.noticiasdecampo.com/2026/12/30/carne-argentina-europa-brasil-eudr-2027/",
+   "title": {
+    "it": "Carne bovina: Argentina e Uruguay guadagnano spazio nell'Ue con il Brasile escluso",
+    "es": "Carne vacuna: Argentina y Uruguay ganan terreno en la UE con Brasil afuera",
+    "pt": "Carne bovina: Argentina e Uruguai ganham espaço na UE com o Brasil de fora"
+   },
+   "summary": {
+    "it": "Un'analisi di CREA indica Argentina e Uruguay come principali fornitori di carne bovina all'Ue mentre il Brasile, escluso dal 3 settembre per le norme sugli antimicrobici, potrebbe impiegare almeno due anni per rientrare. Con l'accordo la quota Hilton non paga più il dazio del 20% e la nuova quota Mercosur sale nel 2027 a 33.000 tonnellate con dazio del 7,5%.",
+    "es": "Un análisis de CREA señala a Argentina y Uruguay como principales proveedores de carne vacuna a la UE, mientras Brasil, excluido desde el 3 de septiembre por las normas sobre antimicrobianos, tardaría al menos dos años en volver. Con el acuerdo, la cuota Hilton dejó de pagar el arancel del 20% y la nueva cuota del Mercosur llega en 2027 a 33.000 toneladas con arancel del 7,5%.",
+    "pt": "Uma análise da CREA aponta Argentina e Uruguai como principais fornecedores de carne bovina à UE, enquanto o Brasil, excluído desde 3 de setembro pelas regras sobre antimicrobianos, levaria pelo menos dois anos para voltar. Com o acordo, a cota Hilton deixou de pagar a tarifa de 20% e a nova cota do Mercosul chega em 2027 a 33 mil toneladas com tarifa de 7,5%."
+   }
+  },
+  {
+   "id": "eudr-argentina-visec-soia",
+   "section": "pol",
+   "countries": [
+    "AR",
+    "PY",
+    "UE"
+   ],
+   "sectors": [
+    "agro"
+   ],
+   "tags": [
+    "normas"
+   ],
+   "source": "Bichos de Campo",
+   "date": "2026-12-30",
+   "url": "https://bichosdecampo.com/llego-el-dia-todo-lo-que-necesitas-saber-sobre-el-impacto-del-eudr-en-el-negocio-agropecuario",
+   "title": {
+    "it": "Eudr: l'Argentina punta sulla piattaforma Visec, premio di 8 dollari per la soia tracciata",
+    "es": "EUDR: Argentina apuesta a la plataforma Visec y la soja trazada cobra un premio de 8 dólares",
+    "pt": "EUDR: Argentina aposta na plataforma Visec e soja rastreada tem prêmio de US$ 8"
+   },
+   "summary": {
+    "it": "Con l'entrata in vigore dell'Eudr il 30 dicembre, l'Argentina conta sulla piattaforma di tracciabilità Visec, ma circa metà della superficie a soia non è registrata; secondo A3 Mercados la soia Visec a Rosario ottiene un premio di 8 dollari per tonnellata. Il Paraguay usa il proprio sistema SISE-UE. Pellet di girasole e farina di colza, esclusi dalla norma, potrebbero trovare più domanda nell'Ue.",
+    "es": "Con la entrada en vigor de la EUDR el 30 de diciembre, Argentina cuenta con la plataforma de trazabilidad Visec, aunque cerca de la mitad del área de soja no está registrada; según A3 Mercados, la soja Visec en Rosario cobra un premio de 8 dólares por tonelada. Paraguay usa su propio sistema SISE-UE. Pellets de girasol y harina de colza, fuera de la norma, podrían ganar demanda en la UE.",
+    "pt": "Com a entrada em vigor da EUDR em 30 de dezembro, a Argentina conta com a plataforma de rastreabilidade Visec, embora cerca de metade da área de soja não esteja registrada; segundo a A3 Mercados, a soja Visec em Rosário tem prêmio de US$ 8 por tonelada. O Paraguai usa seu próprio sistema SISE-UE. Pellets de girassol e farelo de canola, fora da norma, podem ganhar demanda na UE."
    }
   },
   {
