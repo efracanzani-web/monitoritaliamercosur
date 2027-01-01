@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "events": [
     {
       "date": "2026-12-30",
@@ -20,6 +20,16 @@
       },
       "place": "UE – Mercosur",
       "url": "https://atlaspublico.com.br/noticias/secex-fixa-cotas-de-exportacao-de-2027-do-mercosul-para-a-113787"
+    },
+    {
+      "date": "2027-01-11",
+      "title": {
+        "it": "Comitato d'appello UE sul ritorno del Brasile nella lista degli esportatori di pollame e miele",
+        "es": "Comité de apelación de la UE sobre el regreso de Brasil a la lista de exportadores de pollo y miel",
+        "pt": "Comitê de apelação da UE sobre a volta do Brasil à lista de exportadores de frango e mel"
+      },
+      "place": "Bruxelles",
+      "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2027/01/01/mercosul-uniao-europeia-dobram-cota-carne-embargo-resiste"
     }
   ]
 }

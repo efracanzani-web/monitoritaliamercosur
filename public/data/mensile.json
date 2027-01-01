@@ -1,3 +1,14 @@
 {
-  "months": []
+  "months": [
+    {
+      "month": "2026-12",
+      "stories": 29,
+      "files": {
+        "it": "/mensile/2026-12/monitor-italia-mercosur-2026-12-it.pdf",
+        "es": "/mensile/2026-12/monitor-italia-mercosur-2026-12-es.pdf",
+        "pt": "/mensile/2026-12/monitor-italia-mercosur-2026-12-pt.pdf"
+      },
+      "generated": "2027-01-01T07:17-03:00"
+    }
+  ]
 }

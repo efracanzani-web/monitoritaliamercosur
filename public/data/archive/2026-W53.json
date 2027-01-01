@@ -2,11 +2,11 @@
  "week": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-31T07:30:00-03:00",
+ "updated": "2027-01-01T07:30:00-03:00",
  "summary": {
-  "it": "Il Brasile ha avviato la procedura di reciprocità contro il blocco Ue su pollame e miele; tra le opzioni figurano controlli su latticini, vini e olio d'oliva europei. Dal 30 dicembre si applica l'Eudr e l'Argentina punta sulla tracciabilità Visec. Dal 1° gennaio 2027 valgono le nuove quote; a novembre l'import italiano dal Mercosur è cresciuto del 75,6%.",
-  "es": "Brasil inició el proceso de reciprocidad contra el veto de la UE a su pollo y su miel; entre las opciones figuran controles a lácteos, vinos y aceite de oliva europeos. Desde el 30 de diciembre rige la EUDR y Argentina apuesta a la trazabilidad Visec. Desde 2027 rigen las nuevas cuotas; en noviembre la importación italiana desde el Mercosur creció 75,6%.",
-  "pt": "O Brasil iniciou o processo de reciprocidade contra o veto da UE a frango e mel; entre as opções estão controles sobre lácteos, vinhos e azeite europeus. Desde 30 de dezembro vale a EUDR e a Argentina aposta na rastreabilidade Visec. Em 2027 valem as novas cotas; em novembro a importação italiana do Mercosul cresceu 75,6%."
+  "it": "Il Brasile ha avviato la procedura di reciprocità contro il blocco Ue su pollame e miele; il comitato d'appello UE decide l'11 gennaio. Dal 30 dicembre si applica l'Eudr. Dal 1° gennaio 2027 scatta la seconda fase dell'accordo: raddoppia la quota di carne bovina fresca e il Brasile apre quote per formaggi, cioccolato e veicoli europei.",
+  "es": "Brasil inició el proceso de reciprocidad contra el veto de la UE a su pollo y su miel; el comité de apelación de la UE decide el 11 de enero. Desde el 30 de diciembre rige la EUDR. Desde el 1 de enero de 2027 empieza la segunda etapa del acuerdo: se duplica la cuota de carne vacuna fresca y Brasil abre cuotas para quesos, chocolate y vehículos europeos.",
+  "pt": "O Brasil iniciou o processo de reciprocidade contra o veto da UE a frango e mel; o comitê de apelação da UE decide em 11 de janeiro. Desde 30 de dezembro vale a EUDR. Em 1º de janeiro de 2027 começa a segunda etapa do acordo: dobra a cota de carne bovina fresca e o Brasil abre cotas para queijos, chocolate e veículos europeus."
  },
  "items": [
   {
@@ -275,6 +275,57 @@
     "it": "Il 16 dicembre il ministero dell'Agricoltura brasiliano e Serpro hanno attivato in Agro Brasil + Sustentável un modulo che genera il rapporto RASOE, gratuito, volontario e riconosciuto dalla Camex. Serve a fornire agli acquirenti europei geolocalizzazione e prove di assenza di deforestazione dopo il 2020 per bovini, soia, caffè, cacao, gomma, palma e legno. Il rapporto non sostituisce la due diligence dell'operatore UE.",
     "es": "El 16 de diciembre el Ministerio de Agricultura de Brasil y Serpro activaron en Agro Brasil + Sustentável un módulo que genera el informe RASOE, gratuito, voluntario y reconocido por la Camex. Sirve para dar a los compradores europeos geolocalización y pruebas de ausencia de deforestación posterior a 2020 en ganado, soja, café, cacao, caucho, palma y madera. El informe no reemplaza la debida diligencia del operador de la UE.",
     "pt": "Em 16 de dezembro, o Mapa e o Serpro ativaram no Agro Brasil + Sustentável um módulo que gera o relatório RASOE, gratuito, voluntário e reconhecido pela Camex. Ele serve para fornecer a compradores europeus geolocalização e provas de ausência de desmatamento após 2020 para gado, soja, café, cacau, borracha, palma e madeira. O relatório não substitui a due diligence do operador da UE."
+   }
+  },
+  {
+   "id": "ue-mercosur-seconda-fase-quota-carne-raddoppia-2027",
+   "section": "eco",
+   "countries": [
+    "BR",
+    "UE"
+   ],
+   "sectors": [
+    "agro"
+   ],
+   "tags": [],
+   "source": "TV Sim Brasil",
+   "date": "2027-01-01",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2027/01/01/mercosul-uniao-europeia-dobram-cota-carne-embargo-resiste",
+   "title": {
+    "it": "Dal 1° gennaio raddoppia la quota di carne bovina fresca del Mercosur verso l'UE, ma resta il blocco su pollame e miele brasiliani",
+    "es": "Desde el 1 de enero se duplica la cuota de carne vacuna fresca del Mercosur hacia la UE, pero sigue el veto al pollo y la miel de Brasil",
+    "pt": "Desde 1º de janeiro dobra a cota de carne bovina fresca do Mercosul para a UE, mas segue o veto ao frango e ao mel do Brasil"
+   },
+   "summary": {
+    "it": "Con la seconda fase dell'accordo, la Portaria Secex n. 564 del 31 dicembre porta la quota di carne bovina fresca da 9.075 a 18.150 tonnellate al 7,5%, più 14.850 di congelata. Le quote di pollame (30.000 t) e miele (15.000 t) a dazio zero restano però inutilizzabili per il Brasile. Il comitato d'appello UE deve decidere l'11 gennaio sul ritorno del Paese nella lista dei fornitori autorizzati.",
+    "es": "Con la segunda etapa del acuerdo, la Portaria Secex n.º 564 del 31 de diciembre eleva la cuota de carne vacuna fresca de 9.075 a 18.150 toneladas al 7,5%, más 14.850 de congelada. Las cuotas de pollo (30.000 t) y miel (15.000 t) con arancel cero siguen sin poder usarse por Brasil. El comité de apelación de la UE debe decidir el 11 de enero si el país vuelve a la lista de proveedores habilitados.",
+    "pt": "Com a segunda etapa do acordo, a Portaria Secex nº 564, de 31 de dezembro, eleva a cota de carne bovina fresca de 9.075 para 18.150 toneladas a 7,5%, mais 14.850 de congelada. As cotas de frango (30.000 t) e mel (15.000 t) com tarifa zero seguem inutilizáveis pelo Brasil. O comitê de apelação da UE deve decidir em 11 de janeiro sobre a volta do país à lista de fornecedores habilitados."
+   }
+  },
+  {
+   "id": "secex-557-quote-import-2027-formaggi-cioccolato-veicoli-ue",
+   "section": "eco",
+   "countries": [
+    "BR",
+    "UE"
+   ],
+   "sectors": [
+    "agro",
+    "auto"
+   ],
+   "tags": [],
+   "source": "Atlas Público",
+   "date": "2026-12-23",
+   "url": "https://atlaspublico.com.br/noticias/secex-define-regras-de-alocacao-das-cotas-de-importacao-do-114482",
+   "title": {
+    "it": "Brasile, le quote 2027 per l'import dall'UE: 6.000 tonnellate di formaggi e 32.000 veicoli",
+    "es": "Brasil: las cuotas 2027 de importación desde la UE incluyen 6.000 toneladas de quesos y 32.000 vehículos",
+    "pt": "Brasil: cotas de importação de 2027 da UE incluem 6.000 toneladas de queijos e 32.000 veículos"
+   },
+   "summary": {
+    "it": "La Portaria Secex n. 557, pubblicata il 22 dicembre, regola l'assegnazione nel 2027 delle quote di import dall'UE previste dall'accordo interinale. Includono 6.000 tonnellate di formaggi, 2.000 di latte e panna in polvere, 7.500 di pomodori interi o a pezzi e oltre 8.600 di cioccolato e preparati. Per i veicoli la quota è di 32.000 unità al 50% del dazio, con 1.000 unità iniziali per impresa.",
+    "es": "La Portaria Secex n.º 557, publicada el 22 de diciembre, regula la asignación en 2027 de las cuotas de importación desde la UE previstas en el acuerdo interino. Incluyen 6.000 toneladas de quesos, 2.000 de leche y crema en polvo, 7.500 de tomates enteros o en trozos y más de 8.600 de chocolate y preparados. Para vehículos la cuota es de 32.000 unidades al 50% del arancel, con 1.000 iniciales por empresa.",
+    "pt": "A Portaria Secex nº 557, publicada em 22 de dezembro, regula a alocação em 2027 das cotas de importação da UE previstas no acordo interino. Incluem 6.000 toneladas de queijos, 2.000 de leite e creme em pó, 7.500 de tomates inteiros ou em pedaços e mais de 8.600 de chocolate e preparações. Para veículos a cota é de 32.000 unidades a 50% da tarifa, com 1.000 iniciais por empresa."
    }
   }
  ]
