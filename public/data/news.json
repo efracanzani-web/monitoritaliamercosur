@@ -1,332 +1,357 @@
 {
- "week": "2026-W53",
- "start": "2026-12-28",
- "end": "2027-01-03",
- "updated": "2027-01-01T07:30:00-03:00",
- "summary": {
-  "it": "Il Brasile ha avviato la procedura di reciprocità contro il blocco Ue su pollame e miele; il comitato d'appello UE decide l'11 gennaio. Dal 30 dicembre si applica l'Eudr. Dal 1° gennaio 2027 scatta la seconda fase dell'accordo: raddoppia la quota di carne bovina fresca e il Brasile apre quote per formaggi, cioccolato e veicoli europei.",
-  "es": "Brasil inició el proceso de reciprocidad contra el veto de la UE a su pollo y su miel; el comité de apelación de la UE decide el 11 de enero. Desde el 30 de diciembre rige la EUDR. Desde el 1 de enero de 2027 empieza la segunda etapa del acuerdo: se duplica la cuota de carne vacuna fresca y Brasil abre cuotas para quesos, chocolate y vehículos europeos.",
-  "pt": "O Brasil iniciou o processo de reciprocidade contra o veto da UE a frango e mel; o comitê de apelação da UE decide em 11 de janeiro. Desde 30 de dezembro vale a EUDR. Em 1º de janeiro de 2027 começa a segunda etapa do acordo: dobra a cota de carne bovina fresca e o Brasil abre cotas para queijos, chocolate e veículos europeus."
- },
- "items": [
-  {
-   "id": "brasile-reciprocita-ue-pollame-miele",
-   "section": "pol",
-   "lead": true,
-   "countries": [
-    "BR",
-    "UE",
-    "IT"
-   ],
-   "sectors": [
-    "agro"
-   ],
-   "tags": [
-    "normas"
-   ],
-   "source": "Il Politico Web",
-   "date": "2026-12-30",
-   "url": "https://www.ilpoliticoweb.it/brasile-contromisure-ue-pollame-miele/",
-   "title": {
-    "it": "Il Brasile avvia la procedura di reciprocità contro il blocco Ue su pollame e miele",
-    "es": "Brasil inicia el proceso de reciprocidad contra el veto de la UE a su pollo y su miel",
-    "pt": "Brasil inicia processo de reciprocidade contra o veto da UE a frango e mel"
-   },
-   "summary": {
-    "it": "Il 28 dicembre i ministeri degli Esteri e dell'Agricoltura brasiliani hanno chiesto al comitato interministeriale contromisure provvisorie in base alla legge di reciprocità 15.122/2025. L'Ue blocca dal 3 settembre i prodotti animali brasiliani; il 9 dicembre gli Stati membri non hanno raggiunto la maggioranza per riammettere pollame e miele, con l'astensione, tra gli altri, dell'Italia. Il comitato d'appello Ue deciderà a gennaio; per ora nessuna misura è in vigore.",
-    "es": "El 28 de diciembre la Cancillería y el Ministerio de Agricultura de Brasil pidieron contramedidas provisorias según la ley de reciprocidad 15.122/2025. La UE bloquea desde el 3 de septiembre los productos animales brasileños; el 9 de diciembre los Estados miembros no reunieron la mayoría para readmitir pollo y miel, con la abstención, entre otros, de Italia. El comité de apelación decidirá en enero; aún no rige ninguna medida.",
-    "pt": "Em 28 de dezembro o Itamaraty e o Ministério da Agricultura pediram ao comitê interministerial contramedidas provisórias com base na Lei de Reciprocidade 15.122/2025. A UE bloqueia desde 3 de setembro os produtos animais brasileiros; em 9 de dezembro os Estados-membros não alcançaram maioria para readmitir frango e mel, com a abstenção, entre outros, da Itália. O comitê de apelação da UE decide em janeiro; por ora nenhuma medida está em vigor."
-   }
+  "week": "2026-W53",
+  "start": "2026-12-28",
+  "end": "2027-01-03",
+  "updated": "2027-01-02T07:30:00-03:00",
+  "summary": {
+    "it": "Il Brasile ha avviato la procedura di reciprocità contro il blocco Ue su pollame e miele; l'UE decide l'11 gennaio. Dal 30 dicembre si applica l'Eudr. Dal 1° gennaio 2027 è partita la seconda fase dell'accordo: raddoppia la quota di carne bovina fresca, il Brasile apre quote ai prodotti europei e calano i dazi UE su gamberi, limoni e vino argentini.",
+    "es": "Brasil activó la reciprocidad contra el veto de la UE a su pollo y su miel; la UE decide el 11 de enero. Desde el 30 de diciembre rige la EUDR. El 1 de enero de 2027 empezó la segunda etapa del acuerdo: se duplica la cuota de carne vacuna fresca, Brasil abre cuotas a productos europeos y bajan los aranceles UE a langostinos, limones y vino argentinos.",
+    "pt": "O Brasil iniciou o processo de reciprocidade contra o veto da UE a frango e mel; a UE decide em 11 de janeiro. Desde 30 de dezembro vale a EUDR. Em 1º de janeiro de 2027 começou a segunda etapa do acordo: dobra a cota de carne bovina fresca, o Brasil abre cotas a produtos europeus e caem as tarifas da UE para camarões, limões e vinho argentinos."
   },
-  {
-   "id": "eudr-in-vigore-brasile-export",
-   "section": "pol",
-   "countries": [
-    "UE",
-    "BR"
-   ],
-   "sectors": [
-    "agro"
-   ],
-   "tags": [
-    "normas"
-   ],
-   "source": "Notizie Geopolitiche",
-   "date": "2026-12-30",
-   "url": "https://www.notiziegeopolitiche.net/entra-in-vigore-la-legge-ue-contro-la-deforestazione-importata-il-brasile-annuncia-ritorsioni-sulla-carne/",
-   "title": {
-    "it": "Eudr in vigore dal 30 dicembre: coinvolti circa 18 miliardi di dollari di export brasiliano",
-    "es": "La EUDR rige desde el 30 de diciembre: alcanza unos 18.000 millones de dólares de exportaciones brasileñas",
-    "pt": "EUDR em vigor desde 30 de dezembro: regra alcança cerca de US$ 18 bilhões em exportações brasileiras"
-   },
-   "summary": {
-    "it": "Da oggi caffè, soia, cacao, olio di palma, carne bovina, gomma e legno importati nell'Ue devono provenire da terreni non deforestati dopo il 2020; le grandi e medie imprese presentano dichiarazioni con coordinate dei lotti, le piccole entro il 30 giugno 2027. Secondo l'articolo la norma riguarda circa 18 miliardi di dollari di export brasiliano; un'associazione di produttori di San Paolo afferma che i piccoli coltivatori non sono pronti.",
-    "es": "Desde hoy café, soja, cacao, aceite de palma, carne vacuna, caucho y madera que ingresen a la UE deben provenir de tierras no deforestadas después de 2020; las empresas grandes y medianas declaran las coordenadas de los lotes, las pequeñas desde el 30 de junio de 2027. Según el artículo, la norma alcanza unos 18.000 millones de dólares de exportaciones brasileñas; productores de San Pablo afirman que los pequeños no están listos.",
-    "pt": "A partir de hoje café, soja, cacau, óleo de palma, carne bovina, borracha e madeira importados pela UE devem vir de áreas não desmatadas após 2020; grandes e médias empresas apresentam declarações com coordenadas dos lotes, as pequenas até 30 de junho de 2027. Segundo o artigo, a regra alcança cerca de US$ 18 bilhões em exportações brasileiras; uma associação de produtores de São Paulo afirma que os pequenos não estão prontos."
-   }
-  },
-  {
-   "id": "brasile-reciprocita-ue-latticini-vino-olio",
-   "section": "pol",
-   "countries": [
-    "BR",
-    "UE",
-    "IT"
-   ],
-   "sectors": [
-    "agro"
-   ],
-   "tags": [
-    "normas"
-   ],
-   "source": "CNN Brasil",
-   "date": "2026-12-29",
-   "url": "https://www.cnnbrasil.com.br/blogs/isadora-camargo/agro/brasil-endurece-resposta-a-uniao-europeia-apos-pressao-do-agro-contra-protecionismo/",
-   "title": {
-    "it": "Reciprocità del Brasile verso l'Ue: tra le opzioni controlli più severi su latticini, vino e olio d'oliva",
-    "es": "Reciprocidad de Brasil ante la UE: entre las opciones, controles más estrictos a lácteos, vinos y aceite de oliva",
-    "pt": "Reciprocidade do Brasil contra a UE: entre as opções, controles mais rígidos sobre lácteos, vinhos e azeite"
-   },
-   "summary": {
-    "it": "Secondo CNN Brasil, la richiesta di contromisure presentata il 28 dicembre al comitato interministeriale del MDIC non indica ancora misure concrete contro prodotti europei; tra le opzioni discusse ci sono audit e controlli più stretti su latticini, vini e olio d'oliva dell'Ue. Il presidente dell'ABPA, Ricardo Santin, aveva detto che il Brasile non resterà in silenzio, mentre la senatrice Tereza Cristina ha chiesto di attivare la reciprocità.",
-    "es": "Según CNN Brasil, el pedido de contramedidas presentado el 28 de diciembre al comité interministerial del MDIC todavía no fija medidas concretas contra productos europeos; entre las opciones analizadas figuran auditorías y controles más estrictos a lácteos, vinos y aceite de oliva de la UE. El presidente de ABPA, Ricardo Santin, había advertido que Brasil no se quedará callado, y la senadora Tereza Cristina pidió activar la reciprocidad.",
-    "pt": "Segundo a CNN Brasil, o pedido de contramedidas apresentado em 28 de dezembro ao comitê interministerial do MDIC ainda não define medidas concretas contra produtos europeus; entre as opções discutidas estão auditorias e controles mais rígidos sobre lácteos, vinhos e azeite da UE. O presidente da ABPA, Ricardo Santin, disse que o Brasil não ficará quieto, e a senadora Tereza Cristina pediu o acionamento da reciprocidade."
-   }
-  },
-  {
-   "id": "carne-argentina-uruguay-ue-hilton-2027",
-   "section": "eco",
-   "countries": [
-    "AR",
-    "UY",
-    "BR",
-    "UE"
-   ],
-   "sectors": [
-    "agro"
-   ],
-   "tags": [],
-   "source": "Noticias de Campo",
-   "date": "2026-12-30",
-   "url": "https://www.noticiasdecampo.com/2026/12/30/carne-argentina-europa-brasil-eudr-2027/",
-   "title": {
-    "it": "Carne bovina: Argentina e Uruguay guadagnano spazio nell'Ue con il Brasile escluso",
-    "es": "Carne vacuna: Argentina y Uruguay ganan terreno en la UE con Brasil afuera",
-    "pt": "Carne bovina: Argentina e Uruguai ganham espaço na UE com o Brasil de fora"
-   },
-   "summary": {
-    "it": "Un'analisi di CREA indica Argentina e Uruguay come principali fornitori di carne bovina all'Ue mentre il Brasile, escluso dal 3 settembre per le norme sugli antimicrobici, potrebbe impiegare almeno due anni per rientrare. Con l'accordo la quota Hilton non paga più il dazio del 20% e la nuova quota Mercosur sale nel 2027 a 33.000 tonnellate con dazio del 7,5%.",
-    "es": "Un análisis de CREA señala a Argentina y Uruguay como principales proveedores de carne vacuna a la UE, mientras Brasil, excluido desde el 3 de septiembre por las normas sobre antimicrobianos, tardaría al menos dos años en volver. Con el acuerdo, la cuota Hilton dejó de pagar el arancel del 20% y la nueva cuota del Mercosur llega en 2027 a 33.000 toneladas con arancel del 7,5%.",
-    "pt": "Uma análise da CREA aponta Argentina e Uruguai como principais fornecedores de carne bovina à UE, enquanto o Brasil, excluído desde 3 de setembro pelas regras sobre antimicrobianos, levaria pelo menos dois anos para voltar. Com o acordo, a cota Hilton deixou de pagar a tarifa de 20% e a nova cota do Mercosul chega em 2027 a 33 mil toneladas com tarifa de 7,5%."
-   }
-  },
-  {
-   "id": "eudr-argentina-visec-soia",
-   "section": "pol",
-   "countries": [
-    "AR",
-    "PY",
-    "UE"
-   ],
-   "sectors": [
-    "agro"
-   ],
-   "tags": [
-    "normas"
-   ],
-   "source": "Bichos de Campo",
-   "date": "2026-12-30",
-   "url": "https://bichosdecampo.com/llego-el-dia-todo-lo-que-necesitas-saber-sobre-el-impacto-del-eudr-en-el-negocio-agropecuario",
-   "title": {
-    "it": "Eudr: l'Argentina punta sulla piattaforma Visec, premio di 8 dollari per la soia tracciata",
-    "es": "EUDR: Argentina apuesta a la plataforma Visec y la soja trazada cobra un premio de 8 dólares",
-    "pt": "EUDR: Argentina aposta na plataforma Visec e soja rastreada tem prêmio de US$ 8"
-   },
-   "summary": {
-    "it": "Con l'entrata in vigore dell'Eudr il 30 dicembre, l'Argentina conta sulla piattaforma di tracciabilità Visec, ma circa metà della superficie a soia non è registrata; secondo A3 Mercados la soia Visec a Rosario ottiene un premio di 8 dollari per tonnellata. Il Paraguay usa il proprio sistema SISE-UE. Pellet di girasole e farina di colza, esclusi dalla norma, potrebbero trovare più domanda nell'Ue.",
-    "es": "Con la entrada en vigor de la EUDR el 30 de diciembre, Argentina cuenta con la plataforma de trazabilidad Visec, aunque cerca de la mitad del área de soja no está registrada; según A3 Mercados, la soja Visec en Rosario cobra un premio de 8 dólares por tonelada. Paraguay usa su propio sistema SISE-UE. Pellets de girasol y harina de colza, fuera de la norma, podrían ganar demanda en la UE.",
-    "pt": "Com a entrada em vigor da EUDR em 30 de dezembro, a Argentina conta com a plataforma de rastreabilidade Visec, embora cerca de metade da área de soja não esteja registrada; segundo a A3 Mercados, a soja Visec em Rosário tem prêmio de US$ 8 por tonelada. O Paraguai usa seu próprio sistema SISE-UE. Pellets de girassol e farelo de canola, fora da norma, podem ganhar demanda na UE."
-   }
-  },
-  {
-   "id": "secex-cuotas-2027-mercosur-ue",
-   "section": "eco",
-   "countries": [
-    "BR",
-    "UE"
-   ],
-   "sectors": [
-    "agro"
-   ],
-   "tags": [],
-   "source": "Atlas Público",
-   "date": "2026-12-22",
-   "url": "https://atlaspublico.com.br/noticias/secex-fixa-cotas-de-exportacao-de-2027-do-mercosul-para-a-113787",
-   "title": {
-    "it": "Brasile, la Secex fissa le quote di export 2027 verso l'UE previste dall'accordo con il Mercosur",
-    "es": "Brasil: la Secex fija las cuotas de exportación de 2027 hacia la UE previstas en el acuerdo con el Mercosur",
-    "pt": "Brasil: Secex fixa as cotas de exportação de 2027 para a UE previstas no acordo com o Mercosul"
-   },
-   "summary": {
-    "it": "La Portaria n. 559 della Secex, pubblicata il 22 dicembre, stabilisce le quote 2027 dell'accordo interinale UE–Mercosur, in vigore dal 1° gennaio. Le più ampie sono 333.333 tonnellate di mais e sorgo e 150.000 di etanolo industriale a dazio zero, con un limite di 7.000 tonnellate per operazione. Sono coperti anche carne bovina, suina e avicola, formaggi, riso, zucchero, miele e aglio.",
-    "es": "La Portaria n.º 559 de la Secex, publicada el 22 de diciembre, fija las cuotas de 2027 del acuerdo interino UE–Mercosur, vigentes desde el 1 de enero. Las mayores son 333.333 toneladas de maíz y sorgo y 150.000 de etanol industrial con arancel cero, con un límite de 7.000 toneladas por operación. También abarca carne bovina, porcina y aviar, quesos, arroz, azúcar, miel y ajo.",
-    "pt": "A Portaria nº 559 da Secex, publicada em 22 de dezembro, fixa as cotas de 2027 do acordo interino UE–Mercosul, válidas a partir de 1º de janeiro. As maiores são 333.333 toneladas de milho e sorgo e 150.000 de etanol industrial com tarifa zero, com limite de 7.000 toneladas por operação. Também abrange carne bovina, suína e de aves, queijos, arroz, açúcar, mel e alho."
-   }
-  },
-  {
-   "id": "istat-extra-ue-novembre-2026-import-mercosur",
-   "section": "eco",
-   "countries": [
-    "IT",
-    "BR",
-    "AR",
-    "UY",
-    "PY"
-   ],
-   "sectors": [],
-   "tags": [],
-   "source": "Agenzia Nova",
-   "date": "2026-12-23",
-   "url": "https://www.agenzianova.com/news/istat-avanzo-commerciale-extra-ue-a-44-miliardi-a-novembre/",
-   "title": {
-    "it": "Istat, a novembre l'import italiano dai paesi Mercosur cresce del 75,6%",
-    "es": "Istat: en noviembre la importación italiana desde el Mercosur crece 75,6%",
-    "pt": "Istat: em novembro a importação italiana do Mercosul cresce 75,6%"
-   },
-   "summary": {
-    "it": "Secondo i dati Istat sul commercio extra UE di novembre 2026, gli acquisti dai paesi Mercosur sono cresciuti del 75,6% su base annua, l'aumento più forte tra i principali partner. L'avanzo commerciale dell'Italia con i paesi extra UE è sceso a 4.407 milioni di euro, contro 6.768 milioni di un anno prima, per effetto del deficit energetico. Il dato sull'export verso il Mercosur non è riportato.",
-    "es": "Según los datos del Istat sobre el comercio extra UE de noviembre de 2026, las compras a los países del Mercosur crecieron 75,6% interanual, el mayor aumento entre los principales socios. El superávit comercial de Italia con los países extra UE bajó a 4.407 millones de euros, frente a 6.768 millones un año antes, por el déficit energético. El dato de exportación al Mercosur no se informa.",
-    "pt": "Segundo os dados do Istat sobre o comércio extra UE de novembro de 2026, as compras dos países do Mercosul cresceram 75,6% em relação ao ano anterior, o maior aumento entre os principais parceiros. O superávit comercial da Itália com países fora da UE caiu para 4.407 milhões de euros, ante 6.768 milhões um ano antes, devido ao déficit energético. O dado de exportação ao Mercosul não é informado."
-   }
-  },
-  {
-   "id": "huffpost-lite-brasile-argentina-accordo-mercosur",
-   "section": "ana",
-   "countries": [
-    "UE",
-    "BR",
-    "AR"
-   ],
-   "sectors": [],
-   "tags": [],
-   "source": "HuffPost Italia",
-   "date": "2026-12-28",
-   "url": "https://www.huffingtonpost.it/economia/2026/12/28/news/lue_in_mezzo_a_una_lite_sudamericana_dopo_5_mesi_il_patto_col_mercosur_gia_traballa-23801355/",
-   "title": {
-    "it": "HuffPost: le divisioni tra Brasile e Argentina mettono alla prova l'accordo UE–Mercosur",
-    "es": "HuffPost: las divisiones entre Brasil y Argentina ponen a prueba el acuerdo UE–Mercosur",
-    "pt": "HuffPost: as divisões entre Brasil e Argentina põem à prova o acordo UE–Mercosul"
-   },
-   "summary": {
-    "it": "Secondo HuffPost Italia, il contrasto tra Brasile e Argentina rischia di indebolire l'accordo UE–Mercosur pochi mesi dopo la sua entrata in vigore. Al vertice di Montevideo del 4 dicembre Lula ha difeso l'approccio comune del blocco, mentre Milei ha chiesto che i membri possano negoziare con paesi terzi senza il consenso dei partner. L'articolo ricorda anche i dubbi giuridici e le preoccupazioni del settore agricolo.",
-    "es": "Según HuffPost Italia, el enfrentamiento entre Brasil y Argentina puede debilitar el acuerdo UE–Mercosur pocos meses después de su entrada en vigor. En la cumbre de Montevideo del 4 de diciembre Lula defendió el enfoque común del bloque, mientras Milei pidió que los miembros puedan negociar con terceros países sin el consentimiento de los socios. El artículo recuerda además las dudas jurídicas y las preocupaciones del sector agrícola.",
-    "pt": "Segundo o HuffPost Italia, o embate entre Brasil e Argentina pode enfraquecer o acordo UE–Mercosul poucos meses após sua entrada em vigor. Na cúpula de Montevidéu de 4 de dezembro, Lula defendeu a abordagem comum do bloco, enquanto Milei pediu que os membros possam negociar com terceiros países sem o consentimento dos parceiros. O artigo lembra ainda as dúvidas jurídicas e as preocupações do setor agrícola."
-   }
-  },
-  {
-   "id": "conjur-eudr-produttori-brasiliani",
-   "section": "ana",
-   "countries": [
-    "BR",
-    "UE"
-   ],
-   "sectors": [
-    "agro"
-   ],
-   "tags": [
-    "normas"
-   ],
-   "source": "ConJur",
-   "date": "2026-12-27",
-   "url": "https://conjur.com.br/2026-dez-27/as-vesperas-do-eudr-o-que-muda-para-o-produtor-brasileiro-a-partir-de-30-de-dezembro-de-2026/",
-   "title": {
-    "it": "EUDR dal 30 dicembre: cosa cambia per i produttori brasiliani che esportano nell'UE",
-    "es": "EUDR desde el 30 de diciembre: qué cambia para los productores brasileños que exportan a la UE",
-    "pt": "EUDR a partir de 30 de dezembro: o que muda para o produtor brasileiro que exporta para a UE"
-   },
-   "summary": {
-    "it": "Due avvocati di BFSA Trade Law ricordano che il regolamento UE sulla deforestazione si applica dal 30 dicembre alle medie e grandi imprese e dal 30 giugno 2027 alle piccole. Secondo l'analisi, carne bovina e caffè che godono delle preferenze dell'accordo UE–Mercosur restano soggetti all'EUDR, e gli strumenti brasiliani attuali non bastano ancora per la geolocalizzazione degli appezzamenti richiesta.",
-    "es": "Dos abogados de BFSA Trade Law recuerdan que el reglamento de la UE contra la deforestación se aplica desde el 30 de diciembre a medianas y grandes empresas y desde el 30 de junio de 2027 a las pequeñas. Según el análisis, la carne bovina y el café que gozan de las preferencias del acuerdo UE–Mercosur siguen sujetos al EUDR, y las herramientas brasileñas actuales aún no alcanzan para la geolocalización de parcelas exigida.",
-    "pt": "Dois advogados do BFSA Trade Law lembram que o regulamento da UE contra o desmatamento vale a partir de 30 de dezembro para médias e grandes empresas e de 30 de junho de 2027 para as pequenas. Segundo a análise, carne bovina e café com preferências do acordo UE–Mercosul continuam sujeitos ao EUDR, e as ferramentas brasileiras atuais ainda não bastam para a geolocalização de talhões exigida."
-   }
-  },
-  {
-   "id": "mapa-serpro-rasoe-eudr",
-   "section": "pol",
-   "countries": [
-    "BR",
-    "UE"
-   ],
-   "sectors": [
-    "agro"
-   ],
-   "tags": [
-    "normas"
-   ],
-   "source": "Portal N10",
-   "date": "2026-12-21",
-   "url": "https://portaln10.com.br/economia/uniao-europeia-regra-antidesmatamento-cafe-soja-gado-361059/",
-   "title": {
-    "it": "Regola UE anti-deforestazione: il Brasile lancia uno strumento gratuito di tracciabilità per gli esportatori",
-    "es": "Norma antideforestación de la UE: Brasil lanza una herramienta gratuita de trazabilidad para exportadores",
-    "pt": "Regra antidesmatamento da UE: Brasil lança ferramenta gratuita de rastreabilidade para exportadores"
-   },
-   "summary": {
-    "it": "Il 16 dicembre il ministero dell'Agricoltura brasiliano e Serpro hanno attivato in Agro Brasil + Sustentável un modulo che genera il rapporto RASOE, gratuito, volontario e riconosciuto dalla Camex. Serve a fornire agli acquirenti europei geolocalizzazione e prove di assenza di deforestazione dopo il 2020 per bovini, soia, caffè, cacao, gomma, palma e legno. Il rapporto non sostituisce la due diligence dell'operatore UE.",
-    "es": "El 16 de diciembre el Ministerio de Agricultura de Brasil y Serpro activaron en Agro Brasil + Sustentável un módulo que genera el informe RASOE, gratuito, voluntario y reconocido por la Camex. Sirve para dar a los compradores europeos geolocalización y pruebas de ausencia de deforestación posterior a 2020 en ganado, soja, café, cacao, caucho, palma y madera. El informe no reemplaza la debida diligencia del operador de la UE.",
-    "pt": "Em 16 de dezembro, o Mapa e o Serpro ativaram no Agro Brasil + Sustentável um módulo que gera o relatório RASOE, gratuito, voluntário e reconhecido pela Camex. Ele serve para fornecer a compradores europeus geolocalização e provas de ausência de desmatamento após 2020 para gado, soja, café, cacau, borracha, palma e madeira. O relatório não substitui a due diligence do operador da UE."
-   }
-  },
-  {
-   "id": "ue-mercosur-seconda-fase-quota-carne-raddoppia-2027",
-   "section": "eco",
-   "countries": [
-    "BR",
-    "UE"
-   ],
-   "sectors": [
-    "agro"
-   ],
-   "tags": [],
-   "source": "TV Sim Brasil",
-   "date": "2027-01-01",
-   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2027/01/01/mercosul-uniao-europeia-dobram-cota-carne-embargo-resiste",
-   "title": {
-    "it": "Dal 1° gennaio raddoppia la quota di carne bovina fresca del Mercosur verso l'UE, ma resta il blocco su pollame e miele brasiliani",
-    "es": "Desde el 1 de enero se duplica la cuota de carne vacuna fresca del Mercosur hacia la UE, pero sigue el veto al pollo y la miel de Brasil",
-    "pt": "Desde 1º de janeiro dobra a cota de carne bovina fresca do Mercosul para a UE, mas segue o veto ao frango e ao mel do Brasil"
-   },
-   "summary": {
-    "it": "Con la seconda fase dell'accordo, la Portaria Secex n. 564 del 31 dicembre porta la quota di carne bovina fresca da 9.075 a 18.150 tonnellate al 7,5%, più 14.850 di congelata. Le quote di pollame (30.000 t) e miele (15.000 t) a dazio zero restano però inutilizzabili per il Brasile. Il comitato d'appello UE deve decidere l'11 gennaio sul ritorno del Paese nella lista dei fornitori autorizzati.",
-    "es": "Con la segunda etapa del acuerdo, la Portaria Secex n.º 564 del 31 de diciembre eleva la cuota de carne vacuna fresca de 9.075 a 18.150 toneladas al 7,5%, más 14.850 de congelada. Las cuotas de pollo (30.000 t) y miel (15.000 t) con arancel cero siguen sin poder usarse por Brasil. El comité de apelación de la UE debe decidir el 11 de enero si el país vuelve a la lista de proveedores habilitados.",
-    "pt": "Com a segunda etapa do acordo, a Portaria Secex nº 564, de 31 de dezembro, eleva a cota de carne bovina fresca de 9.075 para 18.150 toneladas a 7,5%, mais 14.850 de congelada. As cotas de frango (30.000 t) e mel (15.000 t) com tarifa zero seguem inutilizáveis pelo Brasil. O comitê de apelação da UE deve decidir em 11 de janeiro sobre a volta do país à lista de fornecedores habilitados."
-   }
-  },
-  {
-   "id": "secex-557-quote-import-2027-formaggi-cioccolato-veicoli-ue",
-   "section": "eco",
-   "countries": [
-    "BR",
-    "UE"
-   ],
-   "sectors": [
-    "agro",
-    "auto"
-   ],
-   "tags": [],
-   "source": "Atlas Público",
-   "date": "2026-12-23",
-   "url": "https://atlaspublico.com.br/noticias/secex-define-regras-de-alocacao-das-cotas-de-importacao-do-114482",
-   "title": {
-    "it": "Brasile, le quote 2027 per l'import dall'UE: 6.000 tonnellate di formaggi e 32.000 veicoli",
-    "es": "Brasil: las cuotas 2027 de importación desde la UE incluyen 6.000 toneladas de quesos y 32.000 vehículos",
-    "pt": "Brasil: cotas de importação de 2027 da UE incluem 6.000 toneladas de queijos e 32.000 veículos"
-   },
-   "summary": {
-    "it": "La Portaria Secex n. 557, pubblicata il 22 dicembre, regola l'assegnazione nel 2027 delle quote di import dall'UE previste dall'accordo interinale. Includono 6.000 tonnellate di formaggi, 2.000 di latte e panna in polvere, 7.500 di pomodori interi o a pezzi e oltre 8.600 di cioccolato e preparati. Per i veicoli la quota è di 32.000 unità al 50% del dazio, con 1.000 unità iniziali per impresa.",
-    "es": "La Portaria Secex n.º 557, publicada el 22 de diciembre, regula la asignación en 2027 de las cuotas de importación desde la UE previstas en el acuerdo interino. Incluyen 6.000 toneladas de quesos, 2.000 de leche y crema en polvo, 7.500 de tomates enteros o en trozos y más de 8.600 de chocolate y preparados. Para vehículos la cuota es de 32.000 unidades al 50% del arancel, con 1.000 iniciales por empresa.",
-    "pt": "A Portaria Secex nº 557, publicada em 22 de dezembro, regula a alocação em 2027 das cotas de importação da UE previstas no acordo interino. Incluem 6.000 toneladas de queijos, 2.000 de leite e creme em pó, 7.500 de tomates inteiros ou em pedaços e mais de 8.600 de chocolate e preparações. Para veículos a cota é de 32.000 unidades a 50% da tarifa, com 1.000 iniciais por empresa."
-   }
-  }
- ]
+  "items": [
+    {
+      "id": "brasile-reciprocita-ue-pollame-miele",
+      "section": "pol",
+      "lead": true,
+      "countries": [
+        "BR",
+        "UE",
+        "IT"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
+      "source": "Il Politico Web",
+      "date": "2026-12-30",
+      "url": "https://www.ilpoliticoweb.it/brasile-contromisure-ue-pollame-miele/",
+      "title": {
+        "it": "Il Brasile avvia la procedura di reciprocità contro il blocco Ue su pollame e miele",
+        "es": "Brasil inicia el proceso de reciprocidad contra el veto de la UE a su pollo y su miel",
+        "pt": "Brasil inicia processo de reciprocidade contra o veto da UE a frango e mel"
+      },
+      "summary": {
+        "it": "Il 28 dicembre i ministeri degli Esteri e dell'Agricoltura brasiliani hanno chiesto al comitato interministeriale contromisure provvisorie in base alla legge di reciprocità 15.122/2025. L'Ue blocca dal 3 settembre i prodotti animali brasiliani; il 9 dicembre gli Stati membri non hanno raggiunto la maggioranza per riammettere pollame e miele, con l'astensione, tra gli altri, dell'Italia. Il comitato d'appello Ue deciderà a gennaio; per ora nessuna misura è in vigore.",
+        "es": "El 28 de diciembre la Cancillería y el Ministerio de Agricultura de Brasil pidieron contramedidas provisorias según la ley de reciprocidad 15.122/2025. La UE bloquea desde el 3 de septiembre los productos animales brasileños; el 9 de diciembre los Estados miembros no reunieron la mayoría para readmitir pollo y miel, con la abstención, entre otros, de Italia. El comité de apelación decidirá en enero; aún no rige ninguna medida.",
+        "pt": "Em 28 de dezembro o Itamaraty e o Ministério da Agricultura pediram ao comitê interministerial contramedidas provisórias com base na Lei de Reciprocidade 15.122/2025. A UE bloqueia desde 3 de setembro os produtos animais brasileiros; em 9 de dezembro os Estados-membros não alcançaram maioria para readmitir frango e mel, com a abstenção, entre outros, da Itália. O comitê de apelação da UE decide em janeiro; por ora nenhuma medida está em vigor."
+      }
+    },
+    {
+      "id": "eudr-in-vigore-brasile-export",
+      "section": "pol",
+      "countries": [
+        "UE",
+        "BR"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
+      "source": "Notizie Geopolitiche",
+      "date": "2026-12-30",
+      "url": "https://www.notiziegeopolitiche.net/entra-in-vigore-la-legge-ue-contro-la-deforestazione-importata-il-brasile-annuncia-ritorsioni-sulla-carne/",
+      "title": {
+        "it": "Eudr in vigore dal 30 dicembre: coinvolti circa 18 miliardi di dollari di export brasiliano",
+        "es": "La EUDR rige desde el 30 de diciembre: alcanza unos 18.000 millones de dólares de exportaciones brasileñas",
+        "pt": "EUDR em vigor desde 30 de dezembro: regra alcança cerca de US$ 18 bilhões em exportações brasileiras"
+      },
+      "summary": {
+        "it": "Da oggi caffè, soia, cacao, olio di palma, carne bovina, gomma e legno importati nell'Ue devono provenire da terreni non deforestati dopo il 2020; le grandi e medie imprese presentano dichiarazioni con coordinate dei lotti, le piccole entro il 30 giugno 2027. Secondo l'articolo la norma riguarda circa 18 miliardi di dollari di export brasiliano; un'associazione di produttori di San Paolo afferma che i piccoli coltivatori non sono pronti.",
+        "es": "Desde hoy café, soja, cacao, aceite de palma, carne vacuna, caucho y madera que ingresen a la UE deben provenir de tierras no deforestadas después de 2020; las empresas grandes y medianas declaran las coordenadas de los lotes, las pequeñas desde el 30 de junio de 2027. Según el artículo, la norma alcanza unos 18.000 millones de dólares de exportaciones brasileñas; productores de San Pablo afirman que los pequeños no están listos.",
+        "pt": "A partir de hoje café, soja, cacau, óleo de palma, carne bovina, borracha e madeira importados pela UE devem vir de áreas não desmatadas após 2020; grandes e médias empresas apresentam declarações com coordenadas dos lotes, as pequenas até 30 de junho de 2027. Segundo o artigo, a regra alcança cerca de US$ 18 bilhões em exportações brasileiras; uma associação de produtores de São Paulo afirma que os pequenos não estão prontos."
+      }
+    },
+    {
+      "id": "brasile-reciprocita-ue-latticini-vino-olio",
+      "section": "pol",
+      "countries": [
+        "BR",
+        "UE",
+        "IT"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
+      "source": "CNN Brasil",
+      "date": "2026-12-29",
+      "url": "https://www.cnnbrasil.com.br/blogs/isadora-camargo/agro/brasil-endurece-resposta-a-uniao-europeia-apos-pressao-do-agro-contra-protecionismo/",
+      "title": {
+        "it": "Reciprocità del Brasile verso l'Ue: tra le opzioni controlli più severi su latticini, vino e olio d'oliva",
+        "es": "Reciprocidad de Brasil ante la UE: entre las opciones, controles más estrictos a lácteos, vinos y aceite de oliva",
+        "pt": "Reciprocidade do Brasil contra a UE: entre as opções, controles mais rígidos sobre lácteos, vinhos e azeite"
+      },
+      "summary": {
+        "it": "Secondo CNN Brasil, la richiesta di contromisure presentata il 28 dicembre al comitato interministeriale del MDIC non indica ancora misure concrete contro prodotti europei; tra le opzioni discusse ci sono audit e controlli più stretti su latticini, vini e olio d'oliva dell'Ue. Il presidente dell'ABPA, Ricardo Santin, aveva detto che il Brasile non resterà in silenzio, mentre la senatrice Tereza Cristina ha chiesto di attivare la reciprocità.",
+        "es": "Según CNN Brasil, el pedido de contramedidas presentado el 28 de diciembre al comité interministerial del MDIC todavía no fija medidas concretas contra productos europeos; entre las opciones analizadas figuran auditorías y controles más estrictos a lácteos, vinos y aceite de oliva de la UE. El presidente de ABPA, Ricardo Santin, había advertido que Brasil no se quedará callado, y la senadora Tereza Cristina pidió activar la reciprocidad.",
+        "pt": "Segundo a CNN Brasil, o pedido de contramedidas apresentado em 28 de dezembro ao comitê interministerial do MDIC ainda não define medidas concretas contra produtos europeus; entre as opções discutidas estão auditorias e controles mais rígidos sobre lácteos, vinhos e azeite da UE. O presidente da ABPA, Ricardo Santin, disse que o Brasil não ficará quieto, e a senadora Tereza Cristina pediu o acionamento da reciprocidade."
+      }
+    },
+    {
+      "id": "carne-argentina-uruguay-ue-hilton-2027",
+      "section": "eco",
+      "countries": [
+        "AR",
+        "UY",
+        "BR",
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [],
+      "source": "Noticias de Campo",
+      "date": "2026-12-30",
+      "url": "https://www.noticiasdecampo.com/2026/12/30/carne-argentina-europa-brasil-eudr-2027/",
+      "title": {
+        "it": "Carne bovina: Argentina e Uruguay guadagnano spazio nell'Ue con il Brasile escluso",
+        "es": "Carne vacuna: Argentina y Uruguay ganan terreno en la UE con Brasil afuera",
+        "pt": "Carne bovina: Argentina e Uruguai ganham espaço na UE com o Brasil de fora"
+      },
+      "summary": {
+        "it": "Un'analisi di CREA indica Argentina e Uruguay come principali fornitori di carne bovina all'Ue mentre il Brasile, escluso dal 3 settembre per le norme sugli antimicrobici, potrebbe impiegare almeno due anni per rientrare. Con l'accordo la quota Hilton non paga più il dazio del 20% e la nuova quota Mercosur sale nel 2027 a 33.000 tonnellate con dazio del 7,5%.",
+        "es": "Un análisis de CREA señala a Argentina y Uruguay como principales proveedores de carne vacuna a la UE, mientras Brasil, excluido desde el 3 de septiembre por las normas sobre antimicrobianos, tardaría al menos dos años en volver. Con el acuerdo, la cuota Hilton dejó de pagar el arancel del 20% y la nueva cuota del Mercosur llega en 2027 a 33.000 toneladas con arancel del 7,5%.",
+        "pt": "Uma análise da CREA aponta Argentina e Uruguai como principais fornecedores de carne bovina à UE, enquanto o Brasil, excluído desde 3 de setembro pelas regras sobre antimicrobianos, levaria pelo menos dois anos para voltar. Com o acordo, a cota Hilton deixou de pagar a tarifa de 20% e a nova cota do Mercosul chega em 2027 a 33 mil toneladas com tarifa de 7,5%."
+      }
+    },
+    {
+      "id": "eudr-argentina-visec-soia",
+      "section": "pol",
+      "countries": [
+        "AR",
+        "PY",
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
+      "source": "Bichos de Campo",
+      "date": "2026-12-30",
+      "url": "https://bichosdecampo.com/llego-el-dia-todo-lo-que-necesitas-saber-sobre-el-impacto-del-eudr-en-el-negocio-agropecuario",
+      "title": {
+        "it": "Eudr: l'Argentina punta sulla piattaforma Visec, premio di 8 dollari per la soia tracciata",
+        "es": "EUDR: Argentina apuesta a la plataforma Visec y la soja trazada cobra un premio de 8 dólares",
+        "pt": "EUDR: Argentina aposta na plataforma Visec e soja rastreada tem prêmio de US$ 8"
+      },
+      "summary": {
+        "it": "Con l'entrata in vigore dell'Eudr il 30 dicembre, l'Argentina conta sulla piattaforma di tracciabilità Visec, ma circa metà della superficie a soia non è registrata; secondo A3 Mercados la soia Visec a Rosario ottiene un premio di 8 dollari per tonnellata. Il Paraguay usa il proprio sistema SISE-UE. Pellet di girasole e farina di colza, esclusi dalla norma, potrebbero trovare più domanda nell'Ue.",
+        "es": "Con la entrada en vigor de la EUDR el 30 de diciembre, Argentina cuenta con la plataforma de trazabilidad Visec, aunque cerca de la mitad del área de soja no está registrada; según A3 Mercados, la soja Visec en Rosario cobra un premio de 8 dólares por tonelada. Paraguay usa su propio sistema SISE-UE. Pellets de girasol y harina de colza, fuera de la norma, podrían ganar demanda en la UE.",
+        "pt": "Com a entrada em vigor da EUDR em 30 de dezembro, a Argentina conta com a plataforma de rastreabilidade Visec, embora cerca de metade da área de soja não esteja registrada; segundo a A3 Mercados, a soja Visec em Rosário tem prêmio de US$ 8 por tonelada. O Paraguai usa seu próprio sistema SISE-UE. Pellets de girassol e farelo de canola, fora da norma, podem ganhar demanda na UE."
+      }
+    },
+    {
+      "id": "secex-cuotas-2027-mercosur-ue",
+      "section": "eco",
+      "countries": [
+        "BR",
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [],
+      "source": "Atlas Público",
+      "date": "2026-12-22",
+      "url": "https://atlaspublico.com.br/noticias/secex-fixa-cotas-de-exportacao-de-2027-do-mercosul-para-a-113787",
+      "title": {
+        "it": "Brasile, la Secex fissa le quote di export 2027 verso l'UE previste dall'accordo con il Mercosur",
+        "es": "Brasil: la Secex fija las cuotas de exportación de 2027 hacia la UE previstas en el acuerdo con el Mercosur",
+        "pt": "Brasil: Secex fixa as cotas de exportação de 2027 para a UE previstas no acordo com o Mercosul"
+      },
+      "summary": {
+        "it": "La Portaria n. 559 della Secex, pubblicata il 22 dicembre, stabilisce le quote 2027 dell'accordo interinale UE–Mercosur, in vigore dal 1° gennaio. Le più ampie sono 333.333 tonnellate di mais e sorgo e 150.000 di etanolo industriale a dazio zero, con un limite di 7.000 tonnellate per operazione. Sono coperti anche carne bovina, suina e avicola, formaggi, riso, zucchero, miele e aglio.",
+        "es": "La Portaria n.º 559 de la Secex, publicada el 22 de diciembre, fija las cuotas de 2027 del acuerdo interino UE–Mercosur, vigentes desde el 1 de enero. Las mayores son 333.333 toneladas de maíz y sorgo y 150.000 de etanol industrial con arancel cero, con un límite de 7.000 toneladas por operación. También abarca carne bovina, porcina y aviar, quesos, arroz, azúcar, miel y ajo.",
+        "pt": "A Portaria nº 559 da Secex, publicada em 22 de dezembro, fixa as cotas de 2027 do acordo interino UE–Mercosul, válidas a partir de 1º de janeiro. As maiores são 333.333 toneladas de milho e sorgo e 150.000 de etanol industrial com tarifa zero, com limite de 7.000 toneladas por operação. Também abrange carne bovina, suína e de aves, queijos, arroz, açúcar, mel e alho."
+      }
+    },
+    {
+      "id": "istat-extra-ue-novembre-2026-import-mercosur",
+      "section": "eco",
+      "countries": [
+        "IT",
+        "BR",
+        "AR",
+        "UY",
+        "PY"
+      ],
+      "sectors": [],
+      "tags": [],
+      "source": "Agenzia Nova",
+      "date": "2026-12-23",
+      "url": "https://www.agenzianova.com/news/istat-avanzo-commerciale-extra-ue-a-44-miliardi-a-novembre/",
+      "title": {
+        "it": "Istat, a novembre l'import italiano dai paesi Mercosur cresce del 75,6%",
+        "es": "Istat: en noviembre la importación italiana desde el Mercosur crece 75,6%",
+        "pt": "Istat: em novembro a importação italiana do Mercosul cresce 75,6%"
+      },
+      "summary": {
+        "it": "Secondo i dati Istat sul commercio extra UE di novembre 2026, gli acquisti dai paesi Mercosur sono cresciuti del 75,6% su base annua, l'aumento più forte tra i principali partner. L'avanzo commerciale dell'Italia con i paesi extra UE è sceso a 4.407 milioni di euro, contro 6.768 milioni di un anno prima, per effetto del deficit energetico. Il dato sull'export verso il Mercosur non è riportato.",
+        "es": "Según los datos del Istat sobre el comercio extra UE de noviembre de 2026, las compras a los países del Mercosur crecieron 75,6% interanual, el mayor aumento entre los principales socios. El superávit comercial de Italia con los países extra UE bajó a 4.407 millones de euros, frente a 6.768 millones un año antes, por el déficit energético. El dato de exportación al Mercosur no se informa.",
+        "pt": "Segundo os dados do Istat sobre o comércio extra UE de novembro de 2026, as compras dos países do Mercosul cresceram 75,6% em relação ao ano anterior, o maior aumento entre os principais parceiros. O superávit comercial da Itália com países fora da UE caiu para 4.407 milhões de euros, ante 6.768 milhões um ano antes, devido ao déficit energético. O dado de exportação ao Mercosul não é informado."
+      }
+    },
+    {
+      "id": "huffpost-lite-brasile-argentina-accordo-mercosur",
+      "section": "ana",
+      "countries": [
+        "UE",
+        "BR",
+        "AR"
+      ],
+      "sectors": [],
+      "tags": [],
+      "source": "HuffPost Italia",
+      "date": "2026-12-28",
+      "url": "https://www.huffingtonpost.it/economia/2026/12/28/news/lue_in_mezzo_a_una_lite_sudamericana_dopo_5_mesi_il_patto_col_mercosur_gia_traballa-23801355/",
+      "title": {
+        "it": "HuffPost: le divisioni tra Brasile e Argentina mettono alla prova l'accordo UE–Mercosur",
+        "es": "HuffPost: las divisiones entre Brasil y Argentina ponen a prueba el acuerdo UE–Mercosur",
+        "pt": "HuffPost: as divisões entre Brasil e Argentina põem à prova o acordo UE–Mercosul"
+      },
+      "summary": {
+        "it": "Secondo HuffPost Italia, il contrasto tra Brasile e Argentina rischia di indebolire l'accordo UE–Mercosur pochi mesi dopo la sua entrata in vigore. Al vertice di Montevideo del 4 dicembre Lula ha difeso l'approccio comune del blocco, mentre Milei ha chiesto che i membri possano negoziare con paesi terzi senza il consenso dei partner. L'articolo ricorda anche i dubbi giuridici e le preoccupazioni del settore agricolo.",
+        "es": "Según HuffPost Italia, el enfrentamiento entre Brasil y Argentina puede debilitar el acuerdo UE–Mercosur pocos meses después de su entrada en vigor. En la cumbre de Montevideo del 4 de diciembre Lula defendió el enfoque común del bloque, mientras Milei pidió que los miembros puedan negociar con terceros países sin el consentimiento de los socios. El artículo recuerda además las dudas jurídicas y las preocupaciones del sector agrícola.",
+        "pt": "Segundo o HuffPost Italia, o embate entre Brasil e Argentina pode enfraquecer o acordo UE–Mercosul poucos meses após sua entrada em vigor. Na cúpula de Montevidéu de 4 de dezembro, Lula defendeu a abordagem comum do bloco, enquanto Milei pediu que os membros possam negociar com terceiros países sem o consentimento dos parceiros. O artigo lembra ainda as dúvidas jurídicas e as preocupações do setor agrícola."
+      }
+    },
+    {
+      "id": "conjur-eudr-produttori-brasiliani",
+      "section": "ana",
+      "countries": [
+        "BR",
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
+      "source": "ConJur",
+      "date": "2026-12-27",
+      "url": "https://conjur.com.br/2026-dez-27/as-vesperas-do-eudr-o-que-muda-para-o-produtor-brasileiro-a-partir-de-30-de-dezembro-de-2026/",
+      "title": {
+        "it": "EUDR dal 30 dicembre: cosa cambia per i produttori brasiliani che esportano nell'UE",
+        "es": "EUDR desde el 30 de diciembre: qué cambia para los productores brasileños que exportan a la UE",
+        "pt": "EUDR a partir de 30 de dezembro: o que muda para o produtor brasileiro que exporta para a UE"
+      },
+      "summary": {
+        "it": "Due avvocati di BFSA Trade Law ricordano che il regolamento UE sulla deforestazione si applica dal 30 dicembre alle medie e grandi imprese e dal 30 giugno 2027 alle piccole. Secondo l'analisi, carne bovina e caffè che godono delle preferenze dell'accordo UE–Mercosur restano soggetti all'EUDR, e gli strumenti brasiliani attuali non bastano ancora per la geolocalizzazione degli appezzamenti richiesta.",
+        "es": "Dos abogados de BFSA Trade Law recuerdan que el reglamento de la UE contra la deforestación se aplica desde el 30 de diciembre a medianas y grandes empresas y desde el 30 de junio de 2027 a las pequeñas. Según el análisis, la carne bovina y el café que gozan de las preferencias del acuerdo UE–Mercosur siguen sujetos al EUDR, y las herramientas brasileñas actuales aún no alcanzan para la geolocalización de parcelas exigida.",
+        "pt": "Dois advogados do BFSA Trade Law lembram que o regulamento da UE contra o desmatamento vale a partir de 30 de dezembro para médias e grandes empresas e de 30 de junho de 2027 para as pequenas. Segundo a análise, carne bovina e café com preferências do acordo UE–Mercosul continuam sujeitos ao EUDR, e as ferramentas brasileiras atuais ainda não bastam para a geolocalização de talhões exigida."
+      }
+    },
+    {
+      "id": "mapa-serpro-rasoe-eudr",
+      "section": "pol",
+      "countries": [
+        "BR",
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [
+        "normas"
+      ],
+      "source": "Portal N10",
+      "date": "2026-12-21",
+      "url": "https://portaln10.com.br/economia/uniao-europeia-regra-antidesmatamento-cafe-soja-gado-361059/",
+      "title": {
+        "it": "Regola UE anti-deforestazione: il Brasile lancia uno strumento gratuito di tracciabilità per gli esportatori",
+        "es": "Norma antideforestación de la UE: Brasil lanza una herramienta gratuita de trazabilidad para exportadores",
+        "pt": "Regra antidesmatamento da UE: Brasil lança ferramenta gratuita de rastreabilidade para exportadores"
+      },
+      "summary": {
+        "it": "Il 16 dicembre il ministero dell'Agricoltura brasiliano e Serpro hanno attivato in Agro Brasil + Sustentável un modulo che genera il rapporto RASOE, gratuito, volontario e riconosciuto dalla Camex. Serve a fornire agli acquirenti europei geolocalizzazione e prove di assenza di deforestazione dopo il 2020 per bovini, soia, caffè, cacao, gomma, palma e legno. Il rapporto non sostituisce la due diligence dell'operatore UE.",
+        "es": "El 16 de diciembre el Ministerio de Agricultura de Brasil y Serpro activaron en Agro Brasil + Sustentável un módulo que genera el informe RASOE, gratuito, voluntario y reconocido por la Camex. Sirve para dar a los compradores europeos geolocalización y pruebas de ausencia de deforestación posterior a 2020 en ganado, soja, café, cacao, caucho, palma y madera. El informe no reemplaza la debida diligencia del operador de la UE.",
+        "pt": "Em 16 de dezembro, o Mapa e o Serpro ativaram no Agro Brasil + Sustentável um módulo que gera o relatório RASOE, gratuito, voluntário e reconhecido pela Camex. Ele serve para fornecer a compradores europeus geolocalização e provas de ausência de desmatamento após 2020 para gado, soja, café, cacau, borracha, palma e madeira. O relatório não substitui a due diligence do operador da UE."
+      }
+    },
+    {
+      "id": "ue-mercosur-seconda-fase-quota-carne-raddoppia-2027",
+      "section": "eco",
+      "countries": [
+        "BR",
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [],
+      "source": "TV Sim Brasil",
+      "date": "2027-01-01",
+      "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2027/01/01/mercosul-uniao-europeia-dobram-cota-carne-embargo-resiste",
+      "title": {
+        "it": "Dal 1° gennaio raddoppia la quota di carne bovina fresca del Mercosur verso l'UE, ma resta il blocco su pollame e miele brasiliani",
+        "es": "Desde el 1 de enero se duplica la cuota de carne vacuna fresca del Mercosur hacia la UE, pero sigue el veto al pollo y la miel de Brasil",
+        "pt": "Desde 1º de janeiro dobra a cota de carne bovina fresca do Mercosul para a UE, mas segue o veto ao frango e ao mel do Brasil"
+      },
+      "summary": {
+        "it": "Con la seconda fase dell'accordo, la Portaria Secex n. 564 del 31 dicembre porta la quota di carne bovina fresca da 9.075 a 18.150 tonnellate al 7,5%, più 14.850 di congelata. Le quote di pollame (30.000 t) e miele (15.000 t) a dazio zero restano però inutilizzabili per il Brasile. Il comitato d'appello UE deve decidere l'11 gennaio sul ritorno del Paese nella lista dei fornitori autorizzati.",
+        "es": "Con la segunda etapa del acuerdo, la Portaria Secex n.º 564 del 31 de diciembre eleva la cuota de carne vacuna fresca de 9.075 a 18.150 toneladas al 7,5%, más 14.850 de congelada. Las cuotas de pollo (30.000 t) y miel (15.000 t) con arancel cero siguen sin poder usarse por Brasil. El comité de apelación de la UE debe decidir el 11 de enero si el país vuelve a la lista de proveedores habilitados.",
+        "pt": "Com a segunda etapa do acordo, a Portaria Secex nº 564, de 31 de dezembro, eleva a cota de carne bovina fresca de 9.075 para 18.150 toneladas a 7,5%, mais 14.850 de congelada. As cotas de frango (30.000 t) e mel (15.000 t) com tarifa zero seguem inutilizáveis pelo Brasil. O comitê de apelação da UE deve decidir em 11 de janeiro sobre a volta do país à lista de fornecedores habilitados."
+      }
+    },
+    {
+      "id": "secex-557-quote-import-2027-formaggi-cioccolato-veicoli-ue",
+      "section": "eco",
+      "countries": [
+        "BR",
+        "UE"
+      ],
+      "sectors": [
+        "agro",
+        "auto"
+      ],
+      "tags": [],
+      "source": "Atlas Público",
+      "date": "2026-12-23",
+      "url": "https://atlaspublico.com.br/noticias/secex-define-regras-de-alocacao-das-cotas-de-importacao-do-114482",
+      "title": {
+        "it": "Brasile, le quote 2027 per l'import dall'UE: 6.000 tonnellate di formaggi e 32.000 veicoli",
+        "es": "Brasil: las cuotas 2027 de importación desde la UE incluyen 6.000 toneladas de quesos y 32.000 vehículos",
+        "pt": "Brasil: cotas de importação de 2027 da UE incluem 6.000 toneladas de queijos e 32.000 veículos"
+      },
+      "summary": {
+        "it": "La Portaria Secex n. 557, pubblicata il 22 dicembre, regola l'assegnazione nel 2027 delle quote di import dall'UE previste dall'accordo interinale. Includono 6.000 tonnellate di formaggi, 2.000 di latte e panna in polvere, 7.500 di pomodori interi o a pezzi e oltre 8.600 di cioccolato e preparati. Per i veicoli la quota è di 32.000 unità al 50% del dazio, con 1.000 unità iniziali per impresa.",
+        "es": "La Portaria Secex n.º 557, publicada el 22 de diciembre, regula la asignación en 2027 de las cuotas de importación desde la UE previstas en el acuerdo interino. Incluyen 6.000 toneladas de quesos, 2.000 de leche y crema en polvo, 7.500 de tomates enteros o en trozos y más de 8.600 de chocolate y preparados. Para vehículos la cuota es de 32.000 unidades al 50% del arancel, con 1.000 iniciales por empresa.",
+        "pt": "A Portaria Secex nº 557, publicada em 22 de dezembro, regula a alocação em 2027 das cotas de importação da UE previstas no acordo interino. Incluem 6.000 toneladas de queijos, 2.000 de leite e creme em pó, 7.500 de tomates inteiros ou em pedaços e mais de 8.600 de chocolate e preparações. Para veículos a cota é de 32.000 unidades a 50% da tarifa, com 1.000 iniciais por empresa."
+      }
+    },
+    {
+      "id": "argentina-seconda-riduzione-dazi-ue-gamberi-limoni-vino",
+      "section": "eco",
+      "countries": [
+        "AR",
+        "UE"
+      ],
+      "sectors": [
+        "agro"
+      ],
+      "tags": [],
+      "source": "Infobae",
+      "date": "2027-01-01",
+      "url": "https://www.infobae.com/movant/2027/01/01/acuerdo-mercosur-union-europea-que-productos-argentinos-pagan-menos-arancel-a-partir-de-hoy/",
+      "title": {
+        "it": "Argentina, dal 1° gennaio dazi UE più bassi per gamberi, limoni, vino e cuoio",
+        "es": "Argentina: desde el 1 de enero bajan los aranceles de la UE para langostinos, limones, vino y cuero",
+        "pt": "Argentina: desde 1º de janeiro caem as tarifas da UE para camarões, limões, vinho e couro"
+      },
+      "summary": {
+        "it": "Con il secondo taglio dell'accordo, i gamberi congelati argentini pagano nell'UE il 7,2% invece del 9,6%: l'Argentina ne esporta circa 433 milioni di dollari l'anno. Scendono anche i dazi su limoni, vino in bottiglia, arachidi, cuoio bovino e olio di girasole grezzo. Secondo Infobae calano circa 6.560 linee tariffarie; il prossimo taglio è previsto il 1° gennaio 2028.",
+        "es": "Con la segunda rebaja del acuerdo, los langostinos congelados argentinos pagan en la UE el 7,2% en lugar del 9,6%; Argentina exporta unos 433 millones de dólares al año de este producto. También bajan los aranceles de limones, vino embotellado, maní, cuero bovino y aceite de girasol crudo. Según Infobae bajan unas 6.560 líneas arancelarias; la próxima rebaja será el 1 de enero de 2028.",
+        "pt": "Com o segundo corte do acordo, os camarões congelados argentinos pagam na UE 7,2% em vez de 9,6%; a Argentina exporta cerca de 433 milhões de dólares por ano desse produto. Também caem as tarifas de limões, vinho engarrafado, amendoim, couro bovino e óleo de girassol bruto. Segundo a Infobae, caem cerca de 6.560 linhas tarifárias; o próximo corte será em 1º de janeiro de 2028."
+      }
+    }
+  ]
 }
